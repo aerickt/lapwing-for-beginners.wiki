@@ -101,7 +101,7 @@ It is very important that you understand when it is appropriate to use a suffix.
 
 The suffixes in this subsection contain the `EU` vowel and some consonant on the left hand. While you've learned that `EU` represents the "short i" vowel as in "kiss", `EU` is also used for the "long e" vowel as in "tee" under some circumstances.
 
-> This comes from Plover theory's main.json and it is unfortunately an arbitrary rule that would be difficult to change if Lapwing theory.
+> This comes from Plover theory's main.json and it is unfortunately an arbitrary rule that would be difficult to change Lapwing theory.
 
 One such circumstance where `EU` represents the "long e" sound is in the following suffixes:
 
@@ -140,7 +140,7 @@ The following suffixes all contain a single vowel key, an asterisk, and the `-R`
 | `A*R` | `{^ar}` | `KREL/A*R` | cellar |
 | `O*R` | `{^or}` | `ABGT/O*R` | actor |
 | `*ER` | `{^er}` | `TAOEFP/*ER` | teacher |
-| `A*L` | `{^al`  | `SPAOEUPB/A*L`|  spinal |
+| `A*L` | `{^al}`  | `SPAOEUPB/A*L`|  spinal |
 
 **These suffixes should only be used on root words that can exist on their own. The relation between the meanings of the root word and the full translation should also be clear!**
 

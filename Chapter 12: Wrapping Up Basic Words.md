@@ -65,7 +65,7 @@ If you encounter a word that has the "y" sound, only use `KWR*` if it is spelled
 
 ## Section practice
 
-[Left hand single syllable orthographic chords drill](practice/11-left-hand-single-syllable-orthographic-chords.txt)
+[Left hand single syllable orthographic chords drill](practice/12-left-hand-single-syllable-orthographic-chords.txt)
 
 **It's very recommended that you complete this drill.**
 

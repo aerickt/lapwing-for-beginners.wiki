@@ -199,7 +199,7 @@ Just like with `AEU`, `AOE` is the primarily chord for the "long e" sound (/i/) 
 **`AE` can also be used for "ea" spellings that conflict with short vowels.**
 
 * lead `HRAED` (homonym with "led")
-* bread `PWRAED` (homonym with "bread")
+* bread `PWRAED` (homonym with "bred")
 
 ## Section practice
 

@@ -39,7 +39,7 @@ So far, we have been looking at single sounds that make up single syllable words
 * motion `PHOEGS`
 * caution `KAUGS`
 * faction `TPA*BGS` (since `TPABGS` is already "fax")
-* section `S*EBGS` (since `SEBGS` is already "section")
+* section `S*EBGS` (since `SEBGS` is already "sex")
 * fax `TPABGS`
 * tex `TEBGS`
 
