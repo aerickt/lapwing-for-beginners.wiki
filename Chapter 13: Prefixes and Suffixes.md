@@ -63,15 +63,11 @@ Most prefix strokes are fairly intuitive and take precedence when they conflict 
 * sub- `SUB`
   - As in "**sub**way" `SUB/WAEU`
 
-## How do I know about prefix strokes ahead of time?
+## Prefix usage
 
-Let's say you are trying to write the word "confuse". Using this method alone, you would have to know if there is a "con-" prefix. To some, it might not even seem appropriate to have such a prefix—one might not typically think of "con" as a prefix. As it turns out, `KOPB` is actually defined as `{con^}` in lapwing-base.json and is therefore a prefix.
+Let's say you are trying to write the word "confuse". You may be tempted to write `KOPB/TPAOUS`, but you would have to know if `KOPB` is a prefix stroke. Even if it were, it wouldn't make sense to use it since "fuse" isn't the root word of "confuse"—the two words aren't related in meaning. Instead, you will later learn another method you should actually be using to write this word.
 
-Clearly, this prefix stroke that isn't very intuitive. It also wouldn't make sense to think of "fuse" as the root word of the word "confuse"; in these cases you should actually be using a different method of writing multisyllable outlines (to be discussed later). It just so happens that this other method writes "confuse" as `KOPB/TPAOUS`—thereby using the "con-" prefix implicitly.
-
-Another example of this occurring is in the word "direct". `TKAOEU` is, in fact, the "di-" prefix, but "di" + "rect" doesn't really make sense only in the context of prefix and root words; "rect" isn't really a word. While later you will learn to write this word as `TKAOEU/REBGT`, this is not something to worry about at this moment.
-
-**For now, only attempt to use prefix strokes on words made up of a prefix and a root word that can exist on its own.**
+**For now, only use prefix strokes to modify a root word that can exist on its own.**
 
 ## Prefixes with different pronunciations
 
@@ -96,7 +92,6 @@ Much like how a prefix stroke attaches to the next word, a suffix stroke attache
 
 It is very important that you understand when it is appropriate to use a suffix. Pay careful attention to the information in each subsection telling you when it is appropriate to use those suffix strokes.
 
-
 ## `EU` suffixes
 
 The suffixes in this subsection contain the `EU` vowel and some consonant on the left hand. While you've learned that `EU` represents the "short i" vowel as in "kiss", `EU` is also used for the "long e" vowel as in "tee" under some circumstances.
@@ -110,7 +105,7 @@ One such circumstance where `EU` represents the "long e" sound is in the followi
 | `KWREU` | `{^y}` | `KRAEUZ/KWREU` | crazy |
 | `HREU` | `{^ly}` | `TPEURPL/HREU` | firmly |
 
-**These suffixes should only be used on root words that can exist on their own. The relation between the meanings of the root word and the full translation should also be clear!**
+**Use these suffixes only to modify a root word. Ensure that the root word relates to the full word semantically.**
 
 ### Examples of correct usage
 
@@ -142,7 +137,7 @@ The following suffixes all contain a single vowel key, an asterisk, and the `-R`
 | `*ER` | `{^er}` | `TAOEFP/*ER` | teacher |
 | `A*L` | `{^al}`  | `SPAOEUPB/A*L`|  spinal |
 
-**These suffixes should only be used on root words that can exist on their own. The relation between the meanings of the root word and the full translation should also be clear!**
+**Use these suffixes only to modify a root word. Ensure that the root word relates to the full word semantically.**
 
 ### Examples of correct usage
 
@@ -187,7 +182,7 @@ These suffixes are composed entirely of consonant keys on the right hand.
 | `-FL` | `{^ful}` | `HEL/-P/-FL` | helpful |
 | `-PBS` | `{^ness}` | `EUL/-PBS` | illness |
 
-**These suffixes should only be used on root words that can exist on their own. The relation between the meanings of the root word and the full translation should also be clear!**
+**Use these suffixes only to modify a root word. Ensure that the root word relates to the full word semantically.**
 
 ### Examples of correct usage
 
@@ -213,7 +208,7 @@ Like the last subsection, these suffixes are also composed entirely of consonant
 | `-BL`  | `{^able}` | `PHRAEU/-BL` | playable |
 | `-LT` | `{^let}` | `EUPB/-LT` | inlet |
 
-**As these suffixes are also compound clusters, they should always be used!**
+**These suffixes can be used whenever as they are also compound clusters.**
 
 ### Examples: as a root word + suffix
 
@@ -291,7 +286,7 @@ The `KWR` chord has many uses in Lapwing theory, including being used in many su
 | `KWREUBG` | `{^ic}` | `PWAEUS/KWREUBG` | basic |
 | `KWREPB`  | `{^en}` | `SOFT/KWREPB` | soften |
 
-**These suffixes should only be used on root words that can exist on their own. The relation between the meanings of the root word and the full translation should also be clear!**
+**Use these suffixes only to modify a root word. Ensure that the root word relates to the full word semantically.**
 
 ### Examples of correct usage
 
