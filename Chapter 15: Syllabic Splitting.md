@@ -1,0 +1,189 @@
+# Recommended pace
+
+**Recommended time to spend on this chapter: 2–5 days.**
+
+1. Read [syllabic splitting basics](#syllabic-splitting-basics) and complete the drill (**20 minutes**)
+   - Repeat the drill as needed
+2. Read [`KWR` as a silent linker](#kwr-as-a-silent-linker) and complete the drill (**20 minutes**)
+   - Repeat the drill as needed
+3. Read [`KWR` as a vowel](#kwr-to-represent-a-vowel) and complete the drill (**20 minutes**)
+   - Repeat the drill as needed
+4. Attempt the [test](#chapter-15-test) (**20 minutes**)
+   * Practise as needed
+
+Remember to take breaks!
+
+# Useful links
+
+* [Basic syllabic splitting drill](practice/15-basics.txt)
+* [`KWR` as a silent consonant drill](practice/15-kwr-silent.txt)
+* [`KWR` as "y" drill](practice/15-kwr-y.txt)
+* [Chapter 15 test](practice/15-test.txt)
+
+# Syllabic splitting basics
+
+In earlier chapters, you learned how and when to use prefix strokes, suffix strokes, and also how to write compound words. Syllabic splitting is the last technique for multisyllable words that cannot be written in one stroke. The rules are fairly simple.
+
+1. Determine first if the word can be split using other methods—even just partially
+2. If, after attempting other methods, the remaining word cannot be written with one stroke, you may proceed with syllabic splitting
+3. Split the word by its syllables so that every stroke begins with a consonant
+   - An exception to this would be if the word starts with a vowel
+4. Make sure to not double consonants across separate strokes
+5. Try to split the word in a way that reflects the pronunciation.
+   - For example, the "cr" in "ludi**cr**ous" should be kept together
+
+## Basic examples and explanations
+
+### components
+
+1. Using rule 1 above, we first notice that this word can be split into a root word and a suffix "component/s".
+
+2. Rule 2 makes it clear that we should begin splitting "component" syllabically as it is not possible to split this into any more prefixes or suffixes.
+
+3. As rule 3 requires every stroke (apart from the first) to begin with a consonant, we identify the first syllable as "com" and therefore our first stroke is `KOPL`.
+   - "co/mponent" is not valid as there is no initial "mp" consonant for the next stroke to begin with
+   - "comp/onent" would require the next stroke to begin with a vowel, which is prohibited by rule 3
+
+4. We then apply rule 3 to the remaining "ponent" group. This results in our next two strokes being `POE` and `TPHEPBT`
+
+Full outline: `KOPL/POE/TPHEPBT/-Z`
+
+### shatterproof
+
+1. This word is clearly a compound of "shatter" and "proof". Our last stroke should therefore be `PRAO*F`.
+2. It wouldn't make sense to use a suffix stroke to split "shatter" into "shat/er" so we use syllabic splitting.
+3. If we want the second stroke to begin with a consonant, we must split this as "sha/ter".
+
+Full outline: `SHA/TER/PRAO*F`
+
+### simile
+
+1. This is not a compound word and does not contain any prefixes or suffixes.
+2. As we cannot start a stroke on a vowel, we must write this as "si/mi/le"
+
+Full outline: `SEU/PHEU/HRAOE`
+
+### dependent
+
+1. We can start by splitting this word into "depend" + "-ent"; thus, our last stroke is `KWREPBT`.
+2. Rule 3 again tells us that we must write "depend" as "de/pend".
+
+Full outline: `TKE/PEPBD/KWREPBT`
+
+### More examples
+
+* inadvertent `EUPB/AD/SRER/TEPBT`
+* reassured `RE/A/SHUR/-D`
+* parliament `PAR/HRAPLT`
+* dispatcher `TKEUS/PAFP/*ER`
+* occasion `OE/KAEUGS`
+* sentiment `SEPB/TEUPLT`
+* compromise `KOPL/PRO/PHAOEUS` or `KO*PL/RO/PHAOEUS`
+* demystify `TKAOE/PHEUS/TEU/TPAOEU`
+
+## Section practice
+
+[Basic syllabic splitting drill](practice/15-basics.txt)
+
+# `KWR` as a silent linker
+
+In single syllable words, the inclusion of the `-R` key can sometimes change the pronunciation of the vowel.
+
+In the following words, notice how the first word in each pair has a different vowel to the second word which includes the `-R` key.
+
+* car `KAR`
+* cat `KAT`
+* pay `PAEU`
+* pair `PAEUR`
+* cue `KAOU`
+* cure `KAOUR`
+* hem `HEPL`
+* her `HER`
+
+We also treat `-R` as a quasi-vowel key in multisyllable words where appropriate. For example, the word "carry" would be written in two strokes where the first contains the initial consonant, vowel, and `-R` key. However, this would leave the second stroke with no consonant to start with since; if we started the second stroke with `R`, we would be doubling the "r" consonant in violation of rule 4. Instead, we use `KWR` as a silent consonant in these situations.
+
+## Examples
+* carry `KAEUR/KWREU`
+* fury `TPAOUR/KWREU`
+* hurry `HUR/KWREU`
+* berry `PWER/KWREU`
+
+## Why the `EU` chord?
+
+The examples above all end in the "long e" sound (/i/) as in "tee"—so why `EU`? Well, to be quite honest, I'm not entirely sure myself. This is simply what Plover theory sometimes does and it's just what I've gotten used to. This does, unfortunately, mean that Lapwing theory has inherited the quirk.
+
+That being said, the usage of `EU` vs `AOE` is more defined in Lapwing theory and is less arbitrary than Plover theory. If a word has a "long e" sound, these are the rules you should follow for deciding between `EU` and `AOE`:
+
+1. If the vowel is spelled with a single "i", use `EU`
+   - petite `PE/TEUT`
+   - ski `SKEU`
+2. If the vowel is spelled with "ey" or "y", use `EU`
+   - city `SEU/TEU`
+   - key `KEU`
+3. If `EU` is already taken by another word, use `AOE`
+   - marine `PHAR/KWRAOEPB` (since `PHAR/KWREUPB` is marin)
+4. In all other situations, use `AOE` or `AE` as previously covered
+   - cookie `KAO/KAOE`
+   - spleen `SPHRAOEPB`
+   - here `HAOER`
+   - hear `HAER`
+
+## Section practice
+
+[`KWR` as a silent consonant drill](practice/15-kwr-silent.txt)
+
+# `KWR` as "y"
+
+## Between two vowels
+
+> Depending on your accent, reading this section may not be necessary—though, you should still do the practice!
+
+The `KWR` chord can also represent the "y" sound (glide? semivowel? linguists help me out) that occurs between two vowels. When I say "piano" or "aioli", my tongue in the second syllable makes the same shape as if I was to say a word starting with "y". For me, I associate this with a clear "y" sound.
+
+* piano `PEU/KWRA/TPHOE`
+* aioli `AOEU/KWROE/HREU`
+
+If this doesn't make sense to you, you can just instead imagine that `KWR` is a silent consonant just like in the previous section.
+
+**Essentially, if there are two distinct vowels next to each other that cannot be represented by a single vowel chord, use `KWR` to link them in separate strokes.**
+
+### Examples
+
+## As a diphthong
+
+How would you write the word "associate"? If you've made it this far, you actually have all the knowledge necessary to do so even if it's not so obvious. The most straightforward outline would probably be `A/SOE/SEU/KWRAEUT` or `A/SOE/SHEU/KWRAEUT` (depending on your pronunciation). However, in either case you are writing four strokes, which is a bit much.
+
+Instead, you can let the `KWR` chord do all the work for the last 1–2 vowels. Think about how you could say this word in regular speech—the "ia" in "assoc**ia**te" blend together somewhat. For me, this is a clear "y" sound. I could pronounce this word as "a-soes-yait" and it would sound exactly as it should. In steno, this would look something like the following:
+
+* associate `A/SOES/KWRAEUT`
+* associate `A/SOERB/KWRAEUT`
+
+Try to sound these outlines out loud and convince yourself that this makes sense. While outlines like `A/SOE/SEU/KWRAEUT` are valid and aren't against any rules, they are not guaranteed to be in the dictionary (as I may have been lazy when building `lapwing-base.json`) and they are rather slow.
+
+### Examples
+
+## Section practice
+
+[`KWR` as "y" drill](practice/15-kwr-y.txt)
+
+# Chapter 15 test
+
+This chapter's test consists of all the practice drills you have done in this chapter. Make sure your settings are configured as such:
+
+![](img/5-test-settings.png)
+
+* Limit word count: 45
+* Start from word: 1
+* Repetitions: 3
+* Sort: random
+* Show hint for every word: unchecked
+* Hide hint on last repetition: unchecked
+* Show hint on misstroke: checked
+
+[Click here to access the chapter 15 test](practice/15-test.txt)
+
+## Recommended completion goal
+
+**Aim for 30–50 WPM with 90% accuracy.**
+
+**You may use the test material as practice!**

@@ -1,0 +1,246 @@
+# Recommended pace
+
+**Recommended time to spend on this chapter: 2–5 days.**
+
+1. Set up [`lapwing-base.json`](#lapwing-dictionary) (**5 minutes**)
+2. Familiarize yourself with [Typey Type](#typey-type) (**5 minutes**)
+   * Play around with various settings if you'd like
+3. Read [Basic phonetics—single syllable words](#basic-phoneticssingle-syllable-words) and complete the drill (**20 minutes**)
+   * Repeat the drill as needed.
+4. Read [The missing short vowel](#the-missing-short-vowel) and complete the drill (**15 minutes**)
+   * Repeat the drill as needed
+5. Read [Left hand d, b, and l](#left-hand-d-b-and-l) and complete the drill (**20 minutes**)
+6. Attempt the [test](#chapter-5-test) (**20 minutes**)
+   * Practise as needed
+
+Remember to take breaks!
+
+# Useful links
+
+* [`lapwing-base.json`](https://raw.githubusercontent.com/aerickt/steno-dictionaries/main/lapwing-base.json)
+* [`lapwing-uk-additions.json`](https://raw.githubusercontent.com/aerickt/steno-dictionaries/main/lapwing-uk-additions.json)
+* [Typey Type custom lessons](https://didoesdigital.com/typey-type/lessons/custom/setup)
+* [Basic single syllable words drill](practice/5-cvc.txt)
+* [Basic left hand single syllable words drill](practice/5-single-syllable-basic-left-hand.txt)
+* [Single syllable words with `EU` drill](practice/5-single-syllable-EU.txt)
+* [Single syllable dbl words drill](practice/5-single-syllable-dbl.txt)
+* [Chapter 5 test](practice/5-test.txt)
+
+# Lapwing dictionary
+So far, we have just been using Plover as is, without adding our own dictionaries to it. As this series is about learning Lapwing theory, it's important that we add the correct dictionary.
+
+You can download the dictionary by right clicking [this link](https://raw.githubusercontent.com/aerickt/steno-dictionaries/main/lapwing-base.json) and selecting "save link" (or "download link" or something similar) and saving the dictionary to a convenient location on your computer.
+
+Next, in the Plover main window, click on the green plus button:
+
+![](img/5-load-dictionary.png)
+
+Select "Load dictionaries" and you will be greeted with a window to select the `lapwing-base.json` file that you downloaded earlier. Next, click on "main.json" and press the red X button to delete it from your dictionary stack. Do the same for commands.json.
+
+You should now only be left with `lapwing-base.json` and `user.json`. Select user.json and move it above `lapwing-base.json` using the blue arrow keys.
+
+You may also download the [uk-additions dictionary](https://raw.githubusercontent.com/aerickt/steno-dictionaries/main/lapwing-uk-additions.json) and add it **above** `lapwing-base.json` if you want alternative UK spellings.
+
+ > Note that lapwing is unfortunately North American centric and this dictionary does not do a great job at accounting for pronunciation differences, nor does it prioritize British spellings. This combination of the base dictionary and the UK additions is a good compromise for those who use both spellings frequently (for example, Canadians and Australians).
+
+## Optionally install the last_translation plugin
+
+ > This plugin allows you to repeat the last translation via a single-stroke outline. In `lapwing-base.json`, this outline is simply pressing the number key on its own: `#`.
+
+In Plover, go to tools → plugins manager, and install the "plover-last-translation" plugin. Once this is done, make sure to restart Plover by pressing the "restart" button.
+
+# Typey Type
+
+We will now use Typey Type for drilling. The benefit of Typey Type is that you can upload custom lessons with their own custom outlines.
+
+![](img/5-typeytype.png)
+
+[Click here to access Typey Type shown above](https://didoesdigital.com/typey-type/lessons/custom/setup)
+
+Lessons in this series will be provided as links to text files. Left clicking on these links will display the contents of each lesson. Copy and paste the entire file (`Ctrl + A` or `Cmd + A`  to select the whole page) into the text box above. After that, press "Start custom lesson".
+
+**Make sure to sort the words randomly on the right hand side.**
+
+![](img/5-tt-random.png)
+
+You may tweak additional settings to your liking, but the defaults are perfectly fine.
+
+If you would like to try this out, here is one example of a lesson:
+
+[Click here to access a sample lesson](practice/5-cvc.txt)
+
+# Basic phonetics—single syllable words
+
+In the previous chapter's test, you had to write all the different combinations of strokes that involve a left hand consonant, a vowel, and a right hand consonant. You may have noticed that some of these strokes actually resemble words like `POT`, `TAP`, and `HUT`. In Lapwing theory, this is exactly how you would write the words "pot", "tap", and "hat", respectively.
+
+The reason for this is:
+
+**Every key represents the sound it is labelled with (unless it is part of a chord).**
+
+> A chord refers to a group of letters that, together, represent a single consonant or vowel sound. `POT`, `TAP`, and `HUT` are strokes, not chords, since they contain more than a single consonant or a vowel.
+
+> NOTE: this definition of a chord isn't universal in steno theories or even learning resources within the same theory. This is not very important, but do keep it in mind if you encounter a disagreement with another fellow stenographer.
+
+Thus, here are some examples of some basic words you can write just by knowing the layout:
+
+* cat `KAT`
+* rub `RUB`
+* purr `PUR`
+* rough `RUF`
+
+Those last two words may have been a little bit tricky as they are spelled using multiple vowel letters. Here are some rules for dealing with short vowels:
+
+1. **If a word is spelled using a single vowel, simply use the vowel key that spells the word.**
+
+2. **If a word is spelled using multiple vowel letters that (together) are pronounced as a single short vowel, use the vowel key that corresponds to the sound.**
+
+> There are some exceptions to these rules, but try not to worry about this at the moment.
+
+## Different vowels with `-R`?
+
+The words "purr" and "rub" have phonetically different vowels and yet still use the same vowel keys.
+
+This is not limited to the `U` vowel; for example, we see this in:
+
+* `AR` as in "c**ar**"
+* `TOR` as in "t**or**e"
+* `ER` as in "p**er**"
+* `UR` as in "p**urr**"
+
+Remember that with short vowels, we care more about their spelling and not so much about how they are pronounced (rule 1 above). We essentially treat the `-R` as a consonant even though its inclusion with a vowel key subtly changes the sound.
+
+## Section practice material
+
+[Basic single syllable words drill](practice/5-cvc.txt)
+
+# Steno order
+
+Looking at the steno layout, why is it that you *must* write the word "car" using the left `K`, and the right hand `-R`?
+
+![](img/1-layout.png)
+
+The answer is **steno order**.
+
+![](img/5-order.png)
+
+Sounds you make on the layout are supposed to follow this order.
+
+#STKPWHRAO*EUFRPBLGTSDZ
+
+Therefore, the only correct way to write the word "car" would be  `KAR`.
+
+#ST**K**PWHR**A**OEUF**R**PBLGTSDZ
+
+The following would be incorrect:
+
+![](img/5-kra.png)
+
+This stroke above is actually `KRA`.
+
+> You'll learn later that it is okay to violate steno order as a briefing technique, but for now, treat steno order as something that should never be broken.
+
+While you don't have to memorize steno order explicitly, you should be able to break sounds into steno strokes that follow steno order. This may sound difficult, but with time and practice this will come quite naturally.
+
+## Impossible single syllable words
+
+Here are some examples of single syllable words that you cannot write in one stroke as the sounds do not fall in steno order.
+
+* trust
+   - Closest would be `TRUTS`
+   - #S**T**KPWH**R**AO*E**U**PBLG**TS**DZ
+* turf
+   - Closest would be `TUFR`
+   - #S**T**KPWHRAO*E**UFR**PBLGTSDZ
+
+Try to convince yourself that you cannot write these words in one stroke, despite the fact that all the sounds can be found on the layout (refer to the diagram above to see this more visually). Do not worry about how to actually write these words right now—you will later learn theory that covers these situations.
+
+# Combining single left hand keys
+
+Before even learning some of the more complicated chords, there are some sounds on the left hand that can be combined together quite intuitively.
+
+* `ST` as in "**st**op"
+* `SK` as in "**sc**ar"
+* `SP` as in "**sp**ot"
+* `SH` as in "**sh**op"
+* `TH` as in "**th**ug"
+* `TR` as in "**tr**ap"
+* `KH` as in "**ch**ug"
+* `KR` as in "**cr**op"
+* `PR` as in "**pr**at"
+
+> `KH` for "ch" might not be immediately obvious, but just remember that `K` is used for the "hard c" sound. Thus, if you accept that `K` can represent the letter "c", then combining it with the `H` key makes some sense.
+
+## Section practice
+
+[Basic left hand single syllable words](practice/5-single-syllable-basic-left-hand.txt)
+
+# The missing short vowel
+
+There are 5 short vowels, and you may have noticed that there is no "I" key. It's instead chorded with `EU`.
+
+![](img/5-eu.png)
+
+## Examples
+
+* pit `PEUT`
+* kill `KEUL`
+* fit `TPEUT`
+* lip `HREUP`
+* fir `TPEUR`
+
+> Again, with `TPEUR`, the addition of the `-R` key changes the vowel subtly, but that is accepted within our short vowel rules.
+
+## Section practice
+[Single syllable words with `EU`](practice/5-single-syllable-EU.txt)
+
+# Left hand d, b, and l
+
+* `TK` is "d" as in "**d**ab"
+* `PW` is "b" as in "**b**ot"
+* `HR` is "l" as in "**l**et"
+
+![](img/5-dbl.png)
+
+## Examples
+
+* dad `TKAD`
+* bar `PWAR`
+* lap `HRAP`
+* bled `PWHRED`
+
+## Mnemonics
+
+> Feel free to come up with your own or even suggest some!
+
+1. Each of these chords are simply two keys in a column
+   * `TK` is pressed by the left hand ring finger
+   * `PW` is pressed by the left hand middle finger
+   * `HR` is pressed by the left hand index finger
+2. Think "DBL"
+   * **d**eci**b**e**l**
+   * **d**ata**b**ase **l**over
+
+## Section practice
+[Single syllable dbl words](practice/5-single-syllable-dbl.txt)
+
+# Chapter 5 test
+
+This chapter's test consists of all the practice drills you have done so far in this chapter. Make sure your settings are configured as such:
+
+![](img/5-test-settings.png)
+
+* Limit word count: 45
+* Start from word: 1
+* Repetitions: 3
+* Sort: random
+* Show hint for every word: unchecked
+* Hide hint on last repetition: unchecked
+* Show hint on misstroke: checked
+
+[Click here to access the chapter 5 test](practice/5-test.txt)
+
+## Recommended completion goal
+
+**Aim for 10–20 WPM with 90% accuracy.**
+
+**You may use the test material as practice!**

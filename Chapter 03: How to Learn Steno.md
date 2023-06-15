@@ -1,0 +1,50 @@
+# Steno is difficult
+
+Before starting to learn steno, it is important to know that it is not something that can be easily picked up within a week. Personally, it took me about 3 months to achieve a consistent 30 WPM speed. While not nearly as difficult as learning a new language, the difficulty is definitely comparable to learning a musical instrument—I definitely agree with this as an individual who has learned several instruments in the past. Learning steno takes a lot of practice and a lot of patience. You should not be expecting to double your typing speed in a few months.
+
+It took me about 6 months to reach 150 WPM on some TypeRacer quotes, but my speed varied quite a lot as novel and unfamiliar words would throw me off (especially as I was using Plover theory). While my top speed was indeed quite fast during this period, my average speed of 90 WPM wasn't significantly faster than the average typist.
+
+After another 6 months I was at a consistent 180 WPM on most Monkeytype quotes. Another year and a half after that, I completely switched to steno for all computer tasks.
+
+I hope reading this has not discouraged you from picking up steno, but I do have to honest and straightforward. However, I do believe that having a strong mindset is really important in learning any skill.
+
+# Take steno as a challenge!
+
+When I first started learning stenography, I knew that people were saying it is very difficult to learn. Instead of being discouraged by this, it motivated me even more. In the back of my mind, I wanted to prove that steno wasn't that difficult and that maybe I could learn it faster than most people. While this is quite egotistical, I do think this mindset helped me along the way.
+
+If you're feeling like how I did when I first started and that you want to prove to yourself that you can learn such a difficult skill (maybe even easily!), then you probably will succeed!
+
+If you're not feeling this way, but still want to learn, try to convince yourself that you can do this! Compared to other skills or technical abilities, steno is something that I truly believe anyone can do. You don't have to necessarily have quick fingers and you don't have to have an exceptional memory. In my opinion, all you need is a lot of free time, some patience, and also a good steno board.
+
+Believe in yourself! Face learning steno as a challenge!
+
+# How do I learn?
+
+This series is aimed at being a complete guide to learning steno. While you will learn everything that you need to know to be fast at steno, practice and fluency is key.
+
+Each chapter in this series follows the same basic format: new theory and practice material introduced in subsections followed by a chapter test. The purpose of this test is to ensure that you have learned the material well enough. It is crucial that you are comfortable and well acquainted with each chapter before moving onto the next.
+
+Everyone's threshold of being "comfortable" differs and it is up to you to decide what this means for you. However, if you are unsure, the "recommended completion goal" is a good starting point.
+
+**As this series is very new, I have not been given any feedback. As such, it may be possible that the recommended completion goal is entirely unrealistic for each chapter. Please take it with a grain of salt!**
+
+## Chapter test recommendations
+
+* Before you attempt each chapter test, complete as much practice material as you can
+* Space your chapter test attempt at least 2 hours after any previous practice
+   * This ensures you are not simply testing your short-term memory
+* If you don't meet your completion goal, self-reflect on whether this was due to a one-time careless mistake or not enough practice
+   * If the former is the case, you may be ready to proceed to the next chapter
+   * If the latter is the case, take a break and come back to the chapter another time!
+
+# Cold turkey?
+
+In this context, going "cold turkey" with steno refers to throwing out your regular keyboard and switching to steno right away no matter how slow you are.
+
+**I would not recommend this at all**
+
+Going cold turkey might make sense if you're learning a new keyboard layout where you just have to learn the new key positions, but it doesn't work for steno. There are elements of theory that can only be learned from reading a textbook such as this one.
+
+Ultimately, if you go cold turkey, you will find yourself looking up words very frequently. As a result, you will only be learning words by memorizing their outlines. While it is possible to deduce theory from these look ups, you will likely be frustrated and confused when it comes to less intuitive theory principles.
+
+Instead, treat learning steno like a hobby on the side. Your ultimate goal may be to replace your regular keyboard with steno, but you need to at least be familiar with basic theory before doing so. Rushing will not get you anywhere in learning steno.
