@@ -1,4 +1,4 @@
-# Disclaimer: this series is work-in-progress
+> Disclaimer: this series is work-in-progress
 
 # Learning stenography with Lapwing theory?
 
