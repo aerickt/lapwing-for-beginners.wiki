@@ -4,6 +4,7 @@
 
 1. Read [suffix keys](#suffix-keys) and complete the drill (**20 minutes**)
    - Repeat the drill as needed
+2. Read [The `A` "prefix" key](#the-a-prefix-key) (**10 minutes**)
 2. Read [Compound words](#compound-words) and complete the drill (**20 minutes**)
    - Repeat the drill as needed
 
@@ -73,6 +74,17 @@ Folding only saves a minuscule amount of time as opposed to pressing the suffix 
 ## Section practice
 
 [Words with suffix keys drill](practice/14-suffix-keys.txt)
+
+# The `A` "prefix" key
+
+While not nearly treated as specially as the suffix keys, the `A` key on its own is a prefix stroke. Contrary to other prefixes that should be used to modify a root word, this stroke can be used entirely on its own without any regard to the semantic meanings of the strokes.
+
+## Examples
+
+* about `A/PWOUT`
+* accretion `A/KRAOEGS`
+* allow `A/HROU`
+* amend `A/PHEPBD`
 
 # Compound words
 
