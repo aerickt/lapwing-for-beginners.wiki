@@ -181,18 +181,24 @@ Words whose first outlines start with a prefix stroke are exempt from this ruleâ
 
 ## Between two vowels
 
-> Depending on your accent, reading this section may not be necessaryâ€”though, you should still do the practice!
+The `KWR` chord can also represent the "y" sound that occurs between two vowels. In saying the word "piano" or "aioli", my tongue in the second syllable makes the same shape and sound as if I were saying a word starting with "y".
 
-The `KWR` chord can also represent the "y" sound that occurs between two vowels (at least in my accent I speak). When I say the word "piano" or "aioli", my tongue in the second syllable makes the same shape and sound as if I was to say a word starting with "y". I associate this with a clear "y" sound.
+These two words words both contain two side-by-side vowel sounds joined together by a glide. In Lapwing, we represent this glide with the `KWR` chord. Thus, we would write these two words as:
 
 * piano `PEU/KWRA/TPHOE`
 * aioli `AOEU/KWROE/HREU`
 
-If this doesn't make sense to you, you can instead imagine `KWR` as a silent consonant just like in the previous section.
+If you're having trouble imagining this glide in your accent, you can also just treat `KWR` as a silent consonant just like in the previous section.
 
 **Essentially, if there are two distinct vowels next to each other that cannot be represented by a single vowel chord, use `KWR` to link them in separate strokes.**
 
 ### Examples
+
+* `KHAEU/KWROS` chaos
+* `TKAOEU/KWRA/KREU/TEUBG` diacritic
+* `AOEU/TKAOE/KWRA` idea
+* `PAEUR/KWRA/TKPWHRAOEUD/*ER` paraglider
+
 
 ## As a diphthong
 
