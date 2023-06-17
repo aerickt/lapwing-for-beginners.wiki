@@ -31,6 +31,7 @@ In earlier chapters, you learned how and when to use prefix strokes, suffix stro
 4. Make sure to not double consonants across separate strokes
 5. Try to split the word in a way that reflects the pronunciation.
    - For example, the "cr" in "ludi**cr**ous" should be kept together
+6. Do not use strokes that contain only a single vowel key (to be explained later).
 
 ## Basic examples and explanations
 
@@ -87,9 +88,11 @@ Full outline: `TKE/PEPBD/KWREPBT`
 
 # `KWR` as a silent linker
 
+## `KWR` with the `-R` key
+
 In single syllable words, the inclusion of the `-R` key can sometimes change the pronunciation of the vowel.
 
-In the following words, notice how the first word in each pair has a different vowel to the second word which includes the `-R` key.
+In the list below, notice how each pair of words has a different vowel sound due to the presence of the `-R` key.
 
 * car `KAR`
 * cat `KAT`
@@ -100,15 +103,19 @@ In the following words, notice how the first word in each pair has a different v
 * hem `HEPL`
 * her `HER`
 
-We also treat `-R` as a quasi-vowel key in multisyllable words where appropriate. For example, the word "carry" would be written in two strokes where the first contains the initial consonant, vowel, and `-R` key. However, this would leave the second stroke with no consonant to start with since; if we started the second stroke with `R`, we would be doubling the "r" consonant in violation of rule 4. Instead, we use `KWR` as a silent consonant in these situations.
+In multistroke words, we also treat `-R` as a quasi-vowel key when appropriate.
 
-## Examples
+For example, the word "carry" would be written in two strokes. As we must preserve the vowel sound, we have to include the `-R` key in the first stroke: `KAEUR`. To start the next stroke, we can't use the left hand `R` key so we must use a silent consonant instead: `KWR`.
+
+> This, of course, assumes you speak general North American English.
+
+### Examples
 * carry `KAEUR/KWREU`
 * fury `TPAOUR/KWREU`
 * hurry `HUR/KWREU`
 * berry `PWER/KWREU`
 
-## Why the `EU` chord?
+### Why the `EU` chord?
 
 The examples above all end in the "long e" sound (/i/) as in "tee"—so why `EU`? Well, to be quite honest, I'm not entirely sure myself. This is simply what Plover theory sometimes does and it's just what I've gotten used to. This does, unfortunately, mean that Lapwing theory has inherited the quirk.
 
@@ -128,9 +135,47 @@ That being said, the usage of `EU` vs `AOE` is more defined in Lapwing theory an
    - here `HAOER`
    - hear `HAER`
 
+## `KWR` with `-RB`
+
+If you encounter the "sh" sound and it is not spelled with "sh", try to keep this on the right hand with `-RB`. As such, you may not be able to start the next stroke with a consonant and must use `KWR`.
+
+### Examples
+
+* `AOE/TPEURB/KWREPBT` efficient
+* `TPARB/KWREUFPL` fascism
+* `SKWRAOU/TKEURB/KWRAL` judicial
+* `PRERB/KWRUR` pressure
+
+## `KWR` with short vowels
+
+In rule 6 of syllabic splitting, it is mentioned that single vowel keys are not valid strokes. As such, the following outlines would be incorrect:
+
+* `E/PEUBG` ❌
+* `O/TER` ❌
+* `O/KPAL` ❌
+* `U/TER` ❌
+
+Instead, you must include the next consonant with the vowel key and use `KWR` to start the next stroke:
+
+* `EP/KWREUBG` epic
+* `OT/KWRER` otter
+* `OBGS/KWRAL` oxal
+* `UT/KWRER` utter
+
+### Prefix exceptions
+
+Words whose first outlines start with a prefix stroke are exempt from this rule—in other words, the stroke after a prefix may start with a vowel if needed. However, you must use this prefix stroke appropriately; it should modify a root word that can exist on its own.
+
+#### Examples
+
+* `KOE/OR/TKEU/TPHAEUT` coordinate
+* `EUPB/AOE/KWAUL` inequal
+* `PRAOE/OR/TKAEUPB` preordain
+* `UPB/A/TAEUPB/-BL` unattainable
+
 ## Section practice
 
-[`KWR` as a silent consonant drill](practice/15-kwr-silent.txt)
+[`KWR` as a silent consonant drill (not ready)](practice/15-kwr-silent.txt)
 
 # `KWR` as "y"
 
@@ -138,12 +183,12 @@ That being said, the usage of `EU` vs `AOE` is more defined in Lapwing theory an
 
 > Depending on your accent, reading this section may not be necessary—though, you should still do the practice!
 
-The `KWR` chord can also represent the "y" sound (glide? semivowel? linguists help me out) that occurs between two vowels. When I say "piano" or "aioli", my tongue in the second syllable makes the same shape as if I was to say a word starting with "y". For me, I associate this with a clear "y" sound.
+The `KWR` chord can also represent the "y" sound that occurs between two vowels (at least in my accent I speak). When I say the word "piano" or "aioli", my tongue in the second syllable makes the same shape and sound as if I was to say a word starting with "y". I associate this with a clear "y" sound.
 
 * piano `PEU/KWRA/TPHOE`
 * aioli `AOEU/KWROE/HREU`
 
-If this doesn't make sense to you, you can just instead imagine that `KWR` is a silent consonant just like in the previous section.
+If this doesn't make sense to you, you can instead imagine `KWR` as a silent consonant just like in the previous section.
 
 **Essentially, if there are two distinct vowels next to each other that cannot be represented by a single vowel chord, use `KWR` to link them in separate strokes.**
 
@@ -151,20 +196,25 @@ If this doesn't make sense to you, you can just instead imagine that `KWR` is a 
 
 ## As a diphthong
 
-How would you write the word "associate"? If you've made it this far, you actually have all the knowledge necessary to do so even if it's not so obvious. The most straightforward outline would probably be `A/SOE/SEU/KWRAEUT` or `A/SOE/SHEU/KWRAEUT` (depending on your pronunciation). However, in either case you are writing four strokes, which is a bit much.
+How would you write the word "associate"? With everything we've learned so far, you may be tempted to use `A/SOE/SEU/KWRAEUT` or `A/SOERB/KWREU/KWRAEUT` (depending on your pronunciation). However, in either case you are writing four strokes, which is a bit much.
 
-Instead, you can let the `KWR` chord do all the work for the last 1–2 vowels. Think about how you could say this word in regular speech—the "ia" in "assoc**ia**te" blend together somewhat. For me, this is a clear "y" sound. I could pronounce this word as "a-soes-yait" and it would sound exactly as it should. In steno, this would look something like the following:
+Instead, you can let the `KWR` chord represent the "ia" sound, as in regular speech, the "ia" (assoc**ia**te) blend together somewhat. For me, this is a clear "y" sound. I could pronounce this word as "a-soes-yait" without changing its "true" pronunciation at all. In steno, this would look something like the following:
 
 * associate `A/SOES/KWRAEUT`
 * associate `A/SOERB/KWRAEUT`
 
-Try to sound these outlines out loud and convince yourself that this makes sense. While outlines like `A/SOE/SEU/KWRAEUT` are valid and aren't against any rules, they are not guaranteed to be in the dictionary (as I may have been lazy when building `lapwing-base.json`) and they are rather slow.
+Try to say these outlines out loud and convince yourself that this makes sense. While outlines like `A/SOE/SEU/KWRAEUT` are valid and aren't against any rules, they are not guaranteed to be in the dictionary. It is highly recommended that you not use them especially as they are quite slow.
 
 ### Examples
 
+* appreciate `A/PRAOERB/KWRAEUT`
+* aficionado `A/TPEURB/KWRO/TPHA/TKOE`
+* onion `OPB/KWROPB`
+* video `SREUD/KWROE`
+
 ## Section practice
 
-[`KWR` as "y" drill](practice/15-kwr-y.txt)
+[`KWR` as "y" drill (not ready)](practice/15-kwr-y.txt)
 
 # Chapter 15 test
 
@@ -180,7 +230,7 @@ This chapter's test consists of all the practice drills you have done in this ch
 * Hide hint on last repetition: unchecked
 * Show hint on misstroke: checked
 
-[Click here to access the chapter 15 test](practice/15-test.txt)
+[Click here to access the chapter 15 test (not ready)](practice/15-test.txt)
 
 ## Recommended completion goal
 
