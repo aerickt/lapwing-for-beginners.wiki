@@ -278,6 +278,8 @@ The `KWR` chord has many uses in Lapwing theory, including being used in many su
 | Stroke | Suffix | Example outline | Example translation |
 | ------ | -------| --------------- | ------------------- |
 | `KWRAPBT` | `{^ant}` | `SAOEL/KWRAPBT` | sealant |
+| `KWRAEUGS` | `{^ation}` | `TPHROET/KWRAEUGS` | flotation |
+| `KWRAOEUZ` | `{^ize}` | `PHOEBL/KWRAOEUZ` | mobilize |
 | `KWROUT` | `{^out}` | `HOELD/KWROUT` | holdout |
 | `KWREUF` | `{^ive}` | `TPEFT/KWREUF` | festive |
 | `KWREUFPL` | `{^ism}` | `TAOUR/KWREUFPL` | tourism |
@@ -291,6 +293,9 @@ The `KWR` chord has many uses in Lapwing theory, including being used in many su
 ### Examples of correct usage
 
 * coolant `KAOL/KWRAPBT`
+* bailout `PWAEUL/KWROUT`
+* flirtation `TPHREURT/KWRAEUGS`
+* stylize `STAOEUL/KWRAOEUZ`
 * active `ABGT/KWREUF`
 * realism `RAEL/KWREUFPL`
 * purist `PAOUR/KWREUFT`
