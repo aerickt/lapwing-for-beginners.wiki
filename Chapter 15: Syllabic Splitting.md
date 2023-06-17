@@ -29,9 +29,9 @@ In earlier chapters, you learned how and when to use prefix strokes, suffix stro
 3. Split the word by its syllables so that every stroke begins with a consonant
    - An exception to this would be if the word starts with a vowel
 4. Make sure to not double consonants across separate strokes
-5. Try to split the word in a way that reflects the pronunciation.
+5. Try to split the word in a way that reflects the pronunciation
    - For example, the "cr" in "ludi**cr**ous" should be kept together
-6. Do not use strokes that contain only a single vowel key (to be explained later).
+6. Do not use strokes that contain only a single vowel key (to be explained later)
 
 ## Basic examples and explanations
 
@@ -73,14 +73,14 @@ Full outline: `TKE/PEPBD/KWREPBT`
 
 ### More examples
 
-* inadvertent `EUPB/AD/SRER/TEPBT`
-* reassured `RE/A/SHUR/-D`
-* parliament `PAR/HRAPLT`
-* dispatcher `TKEUS/PAFP/*ER`
-* occasion `OE/KAEUGS`
-* sentiment `SEPB/TEUPLT`
 * compromise `KOPL/PRO/PHAOEUS` or `KO*PL/RO/PHAOEUS`
-* demystify `TKAOE/PHEUS/TEU/TPAOEU`
+* dispatcher `TKEUS/PAFP/*ER`
+* inadvertent `EUPB/AD/SRER/TEPBT`
+* ludicrous `HRAOU/TKEU/KRUS`
+* occasion `OE/KAEUGS`
+* parliament `PAR/HRAPLT`
+* reassured `RE/A/SHUR/-D`
+* sentiment `SEPB/TEUPLT`
 
 ## Section practice
 
