@@ -1,5 +1,4 @@
 starlet	STARLT
-galette	SKWRALT
 scarlet	SKARLT
 skillet	SKEULT
 violet	SRAOEULT
