@@ -22,7 +22,7 @@ Remember to take breaks!
 
 # Syllabic splitting basics
 
-In earlier chapters, you learned how and when to use prefix strokes, suffix strokes, and also how to write compound words. Syllabic splitting is the last technique for multisyllable words that cannot be written in one stroke. The rules are fairly simple.
+In earlier chapters, you learned how and when to use prefix strokes, suffix strokes, and also how to write compound words. Syllabic splitting is the last technique for writing multisyllable words that cannot be written in one stroke. The rules are fairly simple.
 
 1. Determine first if the word can be split using other methods—even just partially
 2. If, after attempting other methods, the remaining word cannot be written with one stroke, you may proceed with syllabic splitting
@@ -267,7 +267,7 @@ This chapter's test consists of all the practice drills you have done in this ch
 * Hide hint on last repetition: unchecked
 * Show hint on misstroke: checked
 
-[Click here to access the chapter 15 test (not ready)](practice/15-test.txt)
+[Click here to access the chapter 15 test](practice/15-test.txt)
 
 ## Recommended completion goal
 
