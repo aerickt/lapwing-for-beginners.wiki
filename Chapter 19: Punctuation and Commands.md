@@ -9,7 +9,7 @@ Remember to take breaks!
 
 # Useful links
 
-* [Punctuation graphic](#img/19-punctuation.png)
+* [Punctuation graphic](img/19-punctuation.png)
 
 # Intro
 In this chapter, we will look at punctuation and Plover commands which tend to be less intuitive. You will have to simply memorize many of these. There won't be any practice material for this chapter; instead, I encourage you to start using steno whenever you can and refer back to this page whenever you need to. This would also be a great time to start playing typing games like TypeRacer or Monkeytype if you are interested in that.

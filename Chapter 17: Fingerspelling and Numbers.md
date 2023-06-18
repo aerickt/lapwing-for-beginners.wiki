@@ -9,9 +9,9 @@ Remember to take breaks!
 
 # Useful links
 
-* [Fingerspelling graphic (lowercase)](#img/17-fingerspelling-lower.png)
-* [Fingerspelling graphic (uppercase)](#img/17-fingerspelling-upper.png)
-* [Numbers graphic](#Img/17-numbers.png)
+* [Fingerspelling graphic (lowercase)](img/17-fingerspelling-lower.png)
+* [Fingerspelling graphic (uppercase)](img/17-fingerspelling-upper.png)
+* [Numbers graphic](img/17-numbers.png)
 
 # Intro
 
