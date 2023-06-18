@@ -2,28 +2,46 @@
 
 **Recommended time to spend on this chapter: 2 days.**
 
-1. Read words [1–50](#150) (**20 minutes**)
-2. Read words [51–100](#51100) (**20 minutes**)
-3. Read words [101–150](#101150) (**20 minutes**)
-4. Read words [151–200](#151200) (**20 minutes**)
-5. Attempt the [test](#chapter-16-test) (**20 minutes**)
+1. Read the [introduction](#introduction) (**5 minutes**)
+3. Skim the rest of this page (**10 minutes**)
+2. Attempt the [test](#chapter-16-test) (**20 minutes**)
    * Practise as needed
 
 Remember to take breaks!
 
 # Useful links
 
-* [Chapter 17 test](practice/17-test.txt)
+* [Chapter 16 test](practice/16-test.txt)
 
 # Introduction
 
-It is said that the 200 most frequently used words account for 80% of all English. Unfortunately, because of this fact, these words tend to be briefed a lot. You'd be able to write most of the words on this page just fine, but it is recommended that you use shorter outlines for greater speed and comfort. Furthermore, some of these words can only be written using briefs and it is crucial that you learn these.
+In English, the 200 most frequently used words account for something like 80% of all writing. Because of this, these words tend to be briefed heavily for speed and comfort. About a third of the top 200 English words are briefed in Lapwing theory and cannot be written using theory principles. By the end of this chapter, you should be comfortable writing all of these words.
 
 ## Write-outs versus briefs
 
-A write-out refers to an outline that adheres to theory principles very closely. They are the "canonical" outline you would use if you never written the word before. On the other hand, a brief is an outline that doesn't necessarily follow theory.
+A write-out refers to an outline that adheres to theory principles very closely. They are the "canonical" outline you would use if you have never written the word before. On the other hand, a brief is an outline that doesn't necessarily follow theory. It is an abbreviated entry that is used for greater speed.
 
 Some words will list only a brief which you will have to memorize. On the other hand, some words may only have a write-out. Finally, some may also have a brief and a write-out. If no explanation is provided, you may use either one.
+
+## How to complete this chapter
+
+It would be extremely hard to memorize many of these briefs just by reading this page. Instead, first skim through this page and then use Typey Type to discover new words. Use these settings:
+
+![](img/16-practice.png)
+
+* Study type: Discover
+* Limit word count: 200
+* Repetitions: 1
+* Sort: Random
+* Hide hint on last repetition: unchecked
+
+This way, you can learn the words by simply reading the hints provided. If you come across a brief that is confusing, check back on this page to see if there is an explanation.
+
+
+## Practice material
+[Discover briefs](#practice/16-briefs.txt)
+
+[Discover all 200 words](#practice/16-test.txt)
 
 # 1–50
 
@@ -198,11 +216,11 @@ The brief is useful in phrases such as `WR-T` "were the" and `WRU` "were you".
 **Write-out: `AUL`**
 
 ## your
-**Brief: `KWROUR`**
+**Brief: `KWRAOUR` or `KWROR` or `KWROUR`**
 
 **Write-out: `KWRAO*UR`**
 
-The brief is recommended as the write-out is a somewhat awkward outline.
+The write-out is somewhat awkward so it is recommended you use one of the briefs.
 
 ## when
 **Brief: `WH`**
@@ -779,9 +797,9 @@ Remember to use `*F` when [ending a word](https://github.com/aerickt/lapwing-for
 
 **Write-out: `TPAU/THER`**
 
-# Chapter 17 test
+# Chapter 16 test
 
-This chapter's test consists of all the practice drills you have done in this chapter. Make sure your settings are configured as such:
+This chapter's test consists of the words listed on this page. Use the following settings:
 
 ![](img/5-test-settings.png)
 
@@ -793,7 +811,7 @@ This chapter's test consists of all the practice drills you have done in this ch
 * Hide hint on last repetition: unchecked
 * Show hint on misstroke: checked
 
-[Click here to access the chapter 17 test](practice/17-test.txt)
+[Click here to access the chapter 17 test](practice/16-test.txt)
 
 ## Recommended completion goal
 
