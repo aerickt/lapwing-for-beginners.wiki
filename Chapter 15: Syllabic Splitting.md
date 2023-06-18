@@ -57,6 +57,15 @@ Full outline: `KOPL/POE/TPHEPBT/-Z`
 
 Full outline: `SHA/TER/PRAO*F`
 
+### exam
+
+1. There are no prefixes or suffixes we can use here.
+2. Since there is no consonant after the "x", we have to split the "x" across the two strokes.
+
+Full outline: `EBG/SAPL`
+
+**Whenever "x" has to be split across two strokes, use `-BG` in the first stroke and `S` in the second.**
+
 ### simile
 
 1. This is not a compound word and does not contain any prefixes or suffixes.
@@ -81,6 +90,7 @@ Full outline: `TKE/PEPBD/KWREPBT`
 * parliament `PAR/HRAPLT`
 * reassured `RE/A/SHUR/-D`
 * sentiment `SEPB/TEUPLT`
+* example `EBG/SAPL/P-L`
 
 ## Section practice
 
@@ -179,43 +189,64 @@ Words whose first outlines start with a prefix stroke are exempt from this ruleâ
 
 # `KWR` as "y"
 
+## To start a vowel
+
+You've learned that `KWR*` is the beginning "y" consonant, but within multisyllable words, `KWR` itself can represent "y" as well.
+
+For completeness, here is a table listing the different situations involving the "y" sound:
+
+| Situation | Appropriate chord | Example | Example outline |
+| ---- | ---- | ---- | ---- |
+| Word begins with "y" | `KWR*` | yell | `KWR*EL` |
+| Word begins with "y" sound (not spelled) | ` ` | use | `AOUS` |
+| "y" sound within a word | `KWR` | union | `AOUPB/KWROPB`
+
+In the three situations above, only the last one should be new to you.
+
+### Examples
+* bunion `PWUPB/KWROPB`
+* excessive `EBG/SES/KWREUF`*
+* onion `OPB/KWROPB`
+* trunnion `TRUPB/KWROPB`
+
+> *also the "-ive" suffix.
+
 ## Between two vowels
 
-The `KWR` chord can also represent the "y" sound that occurs between two vowels. In saying the word "piano" or "aioli", my tongue in the second syllable makes the same shape and sound as if I were saying a word starting with "y".
+The `KWR` chord can also represent the "y" sound that occurs between two vowels. In my accent, the words "piano" or "aioli" have a subtle "y" sound in the second syllable ("pee-ya-no" and "ai-yo-lee").
 
-These two words words both contain two side-by-side vowel sounds joined together by a glide. In Lapwing, we represent this glide with the `KWR` chord. Thus, we would write these two words as:
+Linguistically, this sound is called a glide and is represented with `KWR` in Lapwing:
 
 * piano `PEU/KWRA/TPHOE`
 * aioli `AOEU/KWROE/HREU`
 
-If you're having trouble imagining this glide in your accent, you can also just treat `KWR` as a silent consonant just like in the previous section.
+If you're having trouble imagining this glide in your accent, you can also just treat `KWR` as a silent consonant.
 
-**Essentially, if there are two distinct vowels next to each other that cannot be represented by a single vowel chord, use `KWR` to link them in separate strokes.**
+**Essentially, if there are two distinct vowel sounds next to each other which cannot be represented by a single vowel chord, use `KWR` to link them in separate strokes.**
 
 ### Examples
 
 * `KHAEU/KWROS` chaos
 * `TKAOEU/KWRA/KREU/TEUBG` diacritic
 * `AOEU/TKAOE/KWRA` idea
-* `PAEUR/KWRA/TKPWHRAOEUD/*ER` paraglider
-
+* `SRAOEU/KWROELT` violet
 
 ## As a diphthong
 
-How would you write the word "associate"? With everything we've learned so far, you may be tempted to use `A/SOE/SEU/KWRAEUT` or `A/SOERB/KWREU/KWRAEUT` (depending on your pronunciation). However, in either case you are writing four strokes, which is a bit much.
+How would you write the word "associate"? With everything we've learned so far, you may be tempted to use `A/SOE/SEU/KWRAEUT` or `A/SOERB/KWREU/KWRAEUT` (two valid pronunciations). However, in either case you are writing four strokes, which is a bit much.
 
-Instead, you can let the `KWR` chord represent the "ia" sound, as in regular speech, the "ia" (assoc**ia**te) blend together somewhat. For me, this is a clear "y" sound. I could pronounce this word as "a-soes-yait" without changing its "true" pronunciation at all. In steno, this would look something like the following:
+Instead, you can let the `KWR` chord represent the "ia" sound as, in regular speech, the "ia" (assoc**ia**te) blend together somewhat. In my accent, this is also a subtle "y" sound. I could pronounce this word as "a-soes-yait" without changing its "true" pronunciation. In steno, this would look something like the following:
 
 * associate `A/SOES/KWRAEUT`
 * associate `A/SOERB/KWRAEUT`
 
-Try to say these outlines out loud and convince yourself that this makes sense. While outlines like `A/SOE/SEU/KWRAEUT` are valid and aren't against any rules, they are not guaranteed to be in the dictionary. It is highly recommended that you not use them especially as they are quite slow.
+Try to say these outlines out loud and convince yourself that this makes sense. While outlines like `A/SOE/SEU/KWRAEUT` are valid and aren't against any rules, they are quite long and are not guaranteed to be in the dictionary. Therefore, it is recommended that you not use these.
 
 ### Examples
 
 * appreciate `A/PRAOERB/KWRAEUT`
 * aficionado `A/TPEURB/KWRO/TPHA/TKOE`
-* onion `OPB/KWROPB`
+* nefarious `TPHE/TPAEUR/KWRUS`
 * video `SREUD/KWROE`
 
 ## Section practice
