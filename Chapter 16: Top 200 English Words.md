@@ -11,7 +11,8 @@ Remember to take breaks!
 
 # Useful links
 
-* [Chapter 16 test](practice/16-test.txt)
+* [All 200 words drill](practice/16-test.txt)
+* [Briefs only drill](practice/16-briefs.txt)
 
 # Introduction
 
@@ -811,7 +812,7 @@ This chapter's test consists of the words listed on this page. Use the following
 * Hide hint on last repetition: unchecked
 * Show hint on misstroke: checked
 
-[Click here to access the chapter 17 test](practice/16-test.txt)
+[Click here to access the chapter 16 test](practice/16-test.txt)
 
 ## Recommended completion goal
 
