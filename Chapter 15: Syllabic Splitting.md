@@ -185,7 +185,7 @@ Words whose first outlines start with a prefix stroke are exempt from this ruleâ
 
 ## Section practice
 
-[`KWR` as a silent consonant drill (not ready)](practice/15-kwr-silent.txt)
+[`KWR` as a silent consonant drill](practice/15-kwr-silent.txt)
 
 # `KWR` as "y"
 
@@ -251,7 +251,7 @@ Try to say these outlines out loud and convince yourself that this makes sense. 
 
 ## Section practice
 
-[`KWR` as "y" drill (not ready)](practice/15-kwr-y.txt)
+[`KWR` as "y" drill](practice/15-kwr-y.txt)
 
 # Chapter 15 test
 
