@@ -2,8 +2,8 @@
 
 **Recommended time to spend on this chapter: 1 day.**
 
-1. Read punctuation (**10 minutes**)
-2. Read commands (**10 minutes**)
+1. Read [punctuation](#punctuation) (**10 minutes**)
+2. Read [commands](#commands) (**10 minutes**)
 
 Remember to take breaks!
 
