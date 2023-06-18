@@ -76,7 +76,7 @@ turn	TURPB
 can	K
 why	KWR
 year	KWRAO*ER
-your	KWROUR
+your	KWRAOUR
 change	KHAEUPBG
 kind	KAOEUPBD
 came	KAEUPL

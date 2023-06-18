@@ -43,6 +43,16 @@ You may also download the [uk-additions dictionary](https://raw.githubuserconten
 
  > Note that lapwing is unfortunately North American centric and this dictionary does not do a great job at accounting for pronunciation differences, nor does it prioritize British spellings. This combination of the base dictionary and the UK additions is a good compromise for those who use both spellings frequently (for example, Canadians and Australians).
 
+## Change the top `S` key to the number key
+
+In the main window of Plover, go to configure → machine.
+
+Scroll down to the keymap, and change either `S1` or `q` to `#` depending on whether you are using Gemini PR or keyboard as the machine.
+
+![](img/5-top-s.png)
+
+Triple click on the cell next to the key to open the dropdown. From there, you will be able to change the action to `#`.
+
 ## Optionally install the last_translation plugin
 
  > This plugin allows you to repeat the last translation via a single-stroke outline. In `lapwing-base.json`, this outline is simply pressing the number key on its own: `#`.
