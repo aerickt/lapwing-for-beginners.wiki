@@ -21,7 +21,7 @@ In English, the 200 most frequently used words account for something like 80% of
 
 A write-out refers to an outline that adheres to theory principles very closely. They are the "canonical" outline you would use if you have never written the word before. On the other hand, a brief is an outline that doesn't necessarily follow theory. It is an abbreviated entry that is used for greater speed.
 
-Some words will list only a brief which you will have to memorize. On the other hand, some words may only have a write-out. Finally, some may also have a brief and a write-out. If no explanation is provided, you may use either one.
+Some words do not have a write-out entry and will only have a brief which needs to be memorized. On the other hand, some words may only have a write-out. Finally, some may also have a brief and a write-out. If no explanation is provided, you may use either one.
 
 ## How to complete this chapter
 
