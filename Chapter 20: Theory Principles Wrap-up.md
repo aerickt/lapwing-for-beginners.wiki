@@ -1,7 +1,7 @@
 # Intro
 This page serves as a reference for all the miscellaneous theory principles that only apply to a few words. It's not important to explicitly memorize the content on this page as you will likely encounter these situations in everyday writing.
 
-At this point, you will be familiar with most basic theory principles. As such, most of your learning may be the result of using the lookup tool. If you come across a word that doesn't make sense to you, check this page first. If there isn't an explanation, feel free to contact me on Discord (@aerick3063) so we can determine if there is mistake or if this page needs updating.
+At this point, you will be familiar with most basic theory principles. As such, most of your learning may be the result of using the lookup tool. If you come across a word that doesn't make sense to you, check this page first. If there isn't an explanation, feel free to contact me on Discord (@_aerick_) so we can determine if there is mistake or if this page needs updating.
 
 # `-RB` for "-rb" vs "-sh"
 
@@ -12,9 +12,9 @@ Sometimes it can be ambiguous whether `-RB` represents "-rb" or "-sh" as in the 
 
 In these cases, "-sh" gets precedence over "-rb" which is asterisked.
 
-# Disambiguating "our" with `OUR`
+# Disambiguating "ou" with `OU`
 
-Plover's `main.json` uses `OUR` for disambiguating between many words with the "or" sound. For example, `KORS` would be the word "cores" and therefore "course" would have to be `KOURS`. Lapwing doesn't do this as extensively; any "or" sound is represented by `OR` regardless of its spelling. Using `OUR` is only for exceptional circumstances.
+Plover's `main.json` uses `OU` for many words that are spelled with "ou" (especially when there is a conflict). For example, `KORS` would be the word "cores" and therefore "course" would have to be `KOURS`. Lapwing doesn't use this technique; it's preferred that you use `O` as much as possible and `OU` only when it's absolutely necessary.
 
 These are the following such cases to memorize or at least note:
 
@@ -22,6 +22,7 @@ These are the following such cases to memorize or at least note:
 2. `KWROUR` exists for "your" as a brief.
 3. The word "tour" can only be written as `TAOUR` even if that is not how you pronounce it (myself included).
 4. Similarly, the word "mourn" can only be written as `PHAOURPB`.
+5. The word "soul" can be written `SO*EL` or `SOUL`.
 
 ## UK spellings
 
@@ -135,9 +136,50 @@ This is simply just a briefing pattern. These outlines are much shorter than the
 
 # Ambiguous glide vowels
 
+In some words containing glides represented with `KWR` or `W`, the proceeding vowel sound is spelled with two vowels. In these cases, the sound itself is an unstressed schwa (a short vowel) and so the spelling determines the vowel key to use. In these cases, use the **second** vowel.
+
+Here are some examples to illustrate:
+
+* `KAF/KWRAT` cave**a**t
+* `KORPB/KWRAL` corne**a**l
+* `HRAOEPB/KWREPBS` leni**e**nce
+* `PHA/TREU/HREUPB/KWRAL` matriline**a**l
+
+Another way of thinking about this is that the `KWR` or the `W` glide represents the first vowel letter and the second vowel letter is represented by the vowel key in the steno stroke.
+
 # "-ual" words
+These words tend to be quite tricky as it's sometimes quite difficult to accurately reflect their pronunciations via sounds on the steno layout in outlines that aren't too long.
+
+## `WAL`
+
+You can use `WAL` to represent the "-ual" cluster like in the following examples:
+
+* `HA/PWEUFP/WAL` habitual
+* `PHAPB/WAL` manual
+* `PER/PEFP/WAL` perpetual
+* `AOURB/WAL` usual
+
+It can also be used a bit more like a suffix:
+
+* `KOPB/TRABGT/WAL` contractual
+* `KOPB/TEGT/WAL` contextual
+* `HA/PWEUT/WAL` habitual
+* `SEBGS/WAL` sexual
+
+## `TWAL`
+
+You can also use `TWAL` as the "chwal" cluster like in the following words:
+
+* `TPABG/TWAL` factual
+* `HA/PWEU/TWAL` habitual
+* `EUPB/TE/HREBG/TWAL` intellectual
+* `SREUR/TWAL` virtual
+
+I prefer using `TWAL` over `WAL` (when possible) as it more closely resembles the pronunciation it is supposed to represent.
 
 # "Improperly" used suffix strokes
+
+Sometimes, you may want to use a stroke that resembles a suffix stroke but isn't actually defined in the way that you intend to use it. For example, the word "hyphenate" is clearly related to "hyphen" and, therefore, it might make more sense to use a suffix rather than `HAOEU/TP*E/TPHAEUT`. While `KWRAEUT` is defined as `{^iate}`, it is acceptable to use this suffix stroke in this situation: `HAOEU/TP*EPB/KWRAEUT`.
 
 # Problematic words
 
@@ -151,4 +193,4 @@ This table contains words that are tricky to write from theory principles.
 | nought | `TPHA*UT` | `TPHAUT`, `TPHOT`, and `TPHO*T` are already used. |
 | poll + pole | `POL` + `POEL` | No real reason. If you would like, you can use `POEL` and `PO*EL`. |
 | scene | `SKAOEPB` | `SAOEPB` is already used so the `K` is used even though it is silent. |
-| wolf | `WOEFL` |
+| wolf | `WOEFL` or `WOFL` (depending on your pronunciation) | While you could write this as `WOEL/*F` or `WOL/*F`, it's just much faster to learn one of these briefs. |
