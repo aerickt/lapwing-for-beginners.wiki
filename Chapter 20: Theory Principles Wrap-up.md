@@ -1,7 +1,7 @@
 # Intro
 This page serves as a reference for all the miscellaneous theory principles that only apply to a few words. It's not important to explicitly memorize the content on this page as you will likely encounter these situations in everyday writing.
 
-At this point, you will be familiar with most basic theory principles. As such, most of your learning may be the result of using the lookup tool. If you come across a word that doesn't make sense to you, check this page first. If there isn't an explanation, feel free to contact me on Discord (@_aerick_) so we can determine if there is mistake or if this page needs updating.
+When you do find odd entries via the lookup tool, first consult this page. If you cannot find an explanation, free to contact me on Discord (@aerbg). It may be that I have not yet documented the oddity here or that the entry itself may be incorrect.
 
 # `-RB` for "-rb" vs "-sh"
 
@@ -136,7 +136,7 @@ This is simply just a briefing pattern. These outlines are much shorter than the
 
 # Ambiguous glide vowels
 
-In some words containing glides represented with `KWR` or `W`, the proceeding vowel sound is spelled with two vowels. In these cases, the sound itself is an unstressed schwa (a short vowel) and so the spelling determines the vowel key to use. In these cases, use the **second** vowel.
+In some words containing glides represented with `KWR` or `W`, the proceeding vowel sound is spelled with two letters. The sound itself is an unstressed schwa (a short vowel) and so the **second** vowel letter is what determines which key to use.
 
 Here are some examples to illustrate:
 
