@@ -22,4 +22,10 @@ You may have noticed that every single word you've written in the practice mater
 * `#PHAT` Mat
 * `#SRAPB/KAOU/SRER/AOEU/HRAPBD` Vancouver Island
 
+# Alternative proper nouns
+
+If you use `plover-stenotype-extended` or would instead like to have a proper noun prefix stroke, you can take a look the this resource: <https://github.com/AshenColors/lapwing-dict-converter/releases/tag/latest_update>
+
+User @ashen_blue has set up a nice script that automatically pulls out the proper nouns from the `lapwing-base.json` dictionary and converts them to use the `+` key. You can perform a find and replace to change this to a prefix stroke or some other custom key.
+
 # No test this chapter!
