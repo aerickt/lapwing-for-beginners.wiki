@@ -735,7 +735,7 @@ If you feel that "lite" should be written `HRAOEUT`, feel free to swap these aro
 **Write-out: `PEUBG/KHUR`**
 
 ## try
-**Brief: `TRAO*EU`**
+**Brief: `TREU`**
 
 `TRAOEU` is the "tri-" prefix.
 
