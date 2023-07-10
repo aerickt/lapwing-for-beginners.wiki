@@ -10,7 +10,7 @@ Sometimes it can be ambiguous whether `-RB` represents "-rb" or "-sh" as in the 
 * cash
 * carb
 
-In these cases, "-sh" gets precedence over "-rb" which is asterisked.
+In these cases, "-sh" gets precedence and the word with "-rb" is instead asterisked.
 
 # Disambiguating "ou" with `OU`
 
@@ -197,6 +197,7 @@ This table contains words that are tricky to write from theory principles.
 | Word | Recommended outline | Explanation |
 | ---- | ---- | ---- |
 | cache | `KAERB` | `KARB` and `KA*RB` are both already used so the `E` key is used for disambiguation. |
+| hi | `HEU` | `HAOEU` is the word "high" already. |
 | hour | `HOUR` | `OUR` is already used so the `H` key is added even though it is silent. |
 | lunch | `HRUFRPBLG` | `HRUFRPB` is already used so `-LG` is used as a disambiguation chord. This is recommended over `HR*UFRPB` as it is slightly easier to press.|
 | nought | `TPHA*UT` | `TPHAUT`, `TPHOT`, and `TPHO*T` are already used. |
