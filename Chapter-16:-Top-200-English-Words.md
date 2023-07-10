@@ -100,7 +100,7 @@ Useful in phrases such as `THAT` "that the" and `THAEU` "that I".
 `TPOR` is the "for-" prefix.
 
 ## on
-**Brief: `AUPB`**
+**Brief: `AUPB` or `O*PB`**
 
 `OPB` is the "on-" prefix.
 
@@ -163,7 +163,7 @@ Useful in phrases like `STH` "is this" and `TH-S` "this is".
 **Brief: `H`**
 
 ## by
-**Brief: `PWAO*EU`**
+**Brief: `PWEU`**
 
 `PWAOEU` is the "bi-" prefix.
 
@@ -195,7 +195,7 @@ To write the word "wee", use `WAO*E`.
 **Brief: `K`**
 
 ## out
-**Brief: `AOUT`**
+**Brief: `AOUT` or `O*UT`**
 
 `OUT` is the "out-" prefix.
 
@@ -229,9 +229,7 @@ The write-out is somewhat awkward so it is recommended you use one of the briefs
 Useful in phrases such as `WH-S` "when is" and `WHU` "when you".
 
 ## up
-**Brief: `AUP`**
-
-`UP` is the "up-" prefix.
+**Write-out: `UP`**
 
 ## use
 **Write-out: `AOUS`**
@@ -269,7 +267,7 @@ The awkward spelling of this word makes a write-out impractical.
 `TKAOU` and `TKAO*U` are the words "due" and "dew".
 
 ## their
-**Write-out/brief: `THAEUR`**
+**Write-out: `THAEUR`**
 
 ## time
 **Write-out: `TAOEUPL`**
@@ -386,9 +384,7 @@ Useful in phrases like `TK-T` "did the" and `TKU` "did you".
 `WHAOU` is the word "whew".
 
 ## over
-**Brief: `AUFR`**
-
-`OEFR` is the prefix "over-".
+**Write-out: `OE/SRER`**
 
 ## know
 **Write-out: `TPHOE`**
@@ -517,7 +513,7 @@ Useful in phrases like `TK-T` "did the" and `TKU` "did you".
 **Write-out: `OUR`**
 
 ## under
-**Brief: `TPH-PB`**
+**Brief: `TPH-PB` or `UPBD`**
 
 **Write-out: `UPB/TK*ER`**
 
@@ -727,9 +723,7 @@ If you feel that "lite" should be written `HRAOEUT`, feel free to swap these aro
 **Write-out: `KAOEUPBD`**
 
 ## off
-**Brief: `AUF`**
-
-`OF` is the "off-" prefix.
+**Write-out: `OF`**
 
 ## need
 **Write-out: `TPHAOED`**
