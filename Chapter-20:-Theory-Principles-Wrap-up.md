@@ -196,11 +196,11 @@ This table contains words that are tricky to write from theory principles.
 
 | Word | Recommended outline | Explanation |
 | ---- | ---- | ---- |
-| cache | `KAERB` | `KARB` and `KA*RB` are both already used so the `E` key is used for disambiguation. |
+| cache | `KAERB` | `KARB` and `KA*RB` are both already used as "cash" and "carb" so the `E` key is used to disambiguate. |
 | hi | `HEU` | `HAOEU` is the word "high" already. |
 | hour | `HOUR` | `OUR` is already used so the `H` key is added even though it is silent. |
 | lunch | `HRUFRPBLG` | `HRUFRPB` is already used so `-LG` is used as a disambiguation chord. This is recommended over `HR*UFRPB` as it is slightly easier to press.|
 | nought | `TPHA*UT` | `TPHAUT`, `TPHOT`, and `TPHO*T` are already used. |
 | poll + pole | `POL` + `POEL` | No real reason. If you would like, you can use `POEL` and `PO*EL`. |
-| scene | `SKAOEPB` | `SAOEPB` is already used so the `K` is used even though it is silent. |
-| wolf | `WOEFL` or `WOFL` (depending on your pronunciation) | While you could write this as `WOEL/*F` or `WOL/*F`, it's just much faster to learn one of these briefs. |
+| scene | `SKAOEPB` | `SAOEPB` is already the word "seen" so "scene" is written with the `K` to disambiguate. |
+| wolf | `WOEFL` or `WOFL` | While you could write this as `WOEL/*F` or `WOL/*F`, it's just much faster to learn one of these briefs. |
