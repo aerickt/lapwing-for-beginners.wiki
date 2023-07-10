@@ -686,11 +686,7 @@ If you're having trouble with the awkward write-out, use the brief instead.
 **Write-out: `PWEUG`**
 
 ## high
-**Write-out: `HAO*EU`**
-
-**Brief: `HAOEUG`**
-
-`HAOEU` is the word "hi".
+**Write-out: `HAOEU`**
 
 ## such
 **Write-out: `SUFP`**
