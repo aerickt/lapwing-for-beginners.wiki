@@ -66,7 +66,7 @@ think	THEU
 thing	THEUPBG
 then	THEPB
 them	THEPL
-try	TRAO*EU
+try	TREU
 too	TAO
 time	TAOEUPL
 take	TAEUBG
@@ -86,7 +86,7 @@ come	KOPL
 could	KUD
 people	P
 about	PW
-by	PWAO*EU
+by	PWEU
 back	PWABG
 boy	PWOEU
 build	PWEULD
@@ -172,10 +172,10 @@ out	AOUT
 use	AOUS
 a	AEU
 air	AEUR
-off	AUF
-over	AUFR
+off	OF
+over	OE/SRER
 or	AUR
-on	AUPB
+on	OPB
 all	AUL
 after	AF
 an	APB
