@@ -1,0 +1,235 @@
+# Intro
+This page serves as a reference for all the miscellaneous theory principles that only apply to a few words. It's not important to explicitly memorize the content on this page as you will likely encounter these situations in everyday writing.
+
+When you do find odd entries via the lookup tool, first consult this page. If you cannot find an explanation, free to contact me on Discord (@aerbg). It may be that I have not yet documented the oddity here or that the entry itself may be incorrect.
+
+# `-RB` for "-rb" vs "-sh"
+
+Sometimes it can be ambiguous whether `-RB` represents "-rb" or "-sh" as in the following pair of words:
+
+* cash
+* carb
+
+In these cases, "-sh" gets precedence and the word with "-rb" is instead asterisked.
+
+# Disambiguating "ou" with `OU`
+
+Plover's `main.json` uses `OU` for many words that are spelled with "ou" (especially when there is a conflict). For example, `KORS` would be the word "cores" and therefore "course" would have to be `KOURS`. Lapwing doesn't use this technique; it's preferred that you use `O` as much as possible and `OU` only when it's absolutely necessary.
+
+These are the following such cases to memorize or at least note:
+
+1. `TPOR` is already used so "four" is `TPOUR` or `TPO*R`.
+2. `KWROUR` exists for "your" as a brief.
+3. The word "tour" can only be written as `TAOUR` even if that is not how you pronounce it (myself included).
+4. Similarly, the word "mourn" can only be written as `PHAOURPB`.
+5. The word "soul" can be written `SO*EL` or `SOUL`.
+
+## UK spellings
+
+`OU` does have a use in disambiguating between British and American spellings. For example:
+
+* `KO/HROR` color
+* `KO/HROUR` colour
+* `HAR/PWOR` harbor
+* `HAR/PWOUR` harbour
+
+This is especially used in the `lapwing-uk-additions.json` dictionary (to be discussed in a later chapter).
+
+# `W` for glides
+
+For some words, using `W` for a glide might be closer phonetically:
+
+* `EBG/WEU/TEU` equity
+* `EBGS/TEPBG/WEURB` extinguish
+* `EUPB/TAOU/WEU/TEUF` intuitive
+* `AOU/PWEUBG/WEU/TEU` ubiquity
+
+# "-graph" words
+
+## "-graph"
+
+Write the first part as if it is its own standalone word and then use `TKPWRAF` to write the "-graph" part separately:
+
+* `AU/TOE/TKPWRAF` autograph
+* `PAEUR/KWRA/TKPWRAF` paragraph
+* `PHEUPL/KWROE/TKPWRAF` mimeograph
+* `TE/HRE/TKPWRAF` telegraph
+
+## "-graphy"
+
+Write the "-graph" part separately and then use the `KWREU` suffix to add the "-y":
+
+* `SKWRAOE/KWRO/TKPWRAF/KWREU` geography
+* `OR/THO/TKPWRAF/KWREU` orthography
+* `STE/TPHO/TKPWRAF/KWREU` stenography
+* `SREUD/KWRO/TKPWRAF/KWREU` videography
+
+## Alternative "-graphy" outline
+
+Instead of `TKPWRAF/KWREU`, you can also use `TKPWRAEF`:
+
+* `SKWRAOE/KWRO/TKPWRAEF` geography
+* `OR/THO/TKPWRAEF` orthography
+* `STE/TPHO/TKPWRAEF` stenography
+* `SREUD/KWRO/TKPWRAEF` videography
+
+This uses a briefing technique called "E-folding" where the `E` key represents another vowel and is "tucked" into a steno stroke. In this case, the `E` represents the "long e" sound. Often, this extra sound is phonetically at the end of the word. This is an example of when steno order can be violated in briefs.
+
+## "-grapher"
+
+Write the "-graph" part separately and then use the `*ER` suffix to add the "-er":
+
+* `KAR/TO/TKPWRAF/*ER` cartographer
+* `KHOR/KWRO/TKPWRAF/*ER` choreographer
+* `HREBG/SEU/KO/TKPWRAF/*ER` lexicographer
+* `OEGS/KWRO/TKPWRAF/*ER` oceanographer
+
+## Alternative "-grapher" outline
+
+Instead of `TKPWRAF/*ER`, you can also use `TKPWRAFR`:
+
+* `KAR/TO/TKPWRAFR` cartographer
+* `KHOR/KWRO/TKPWRAFR` choreographer
+* `HREBG/SEU/KO/TKPWRAFR` lexicographer
+* `OEGS/KWRO/TKPWRAFR` oceanographer
+
+This uses a briefing technique where `-FR` can represent the "fer" sound.
+
+## "-graphic"
+
+Write the "-graph" part separately and then use the `KWREUBG` suffix to add the "-ic":
+
+* `*ET/TPHOE/TKPWRAF/KWREUBG` ethnographic
+* `HO/HRO/TKPWRA*F/KWREUBG` holographic
+* `EUPB/TPOE/TKPWRAF/KWREUBG` infographic
+* `PEUBG/TO/TKPWRAF/KWREUBG` pictographic
+
+## Alternative "-graphic" outline
+
+Instead of `TKPWRAF/KWREUBG`, you can also use `TKPWRAFBG`:
+
+* `*ET/TPHOE/TKPWRAFBG` ethnographic
+* `HO/HRO/TKPWRAFBG` holographic
+* `EUPB/TPOE/TKPWRAFBG` infographic
+* `PEUBG/TO/TKPWRAFBG` pictographic
+
+This uses a briefing technique where you drop unstressed vowels such as the "i" in graph**i**c.
+
+# "-ology" words
+These are written using regular syllabic splitting:
+
+* `ARBG/KWRO/HRO/SKWREU` archaeology
+* `A/STRO/HRO/SKWREU` astrology
+* `AOE/KO/HRO/SKWREU` ecology
+* `OR/TPHEU/THO/HRO/SKWREU` ornithology
+
+## Alternative "-ology" chord
+
+Instead of writing the `O/HRO/SKWREU` cluster, you can instead use the `OLG` chord.
+
+* `ARBG/KWROLG` archaeology
+* `A/STROLG` astrology
+* `AOE/KOLG` ecology
+* `OR/TPHEU/THOLG` ornithology
+
+This is simply just a briefing pattern. These outlines are much shorter than the write-outs and are highly recommended.
+
+# Ambiguous glide vowels
+
+In some words containing glides represented with `KWR` or `W`, the proceeding vowel sound is spelled with two letters. The sound itself is an unstressed schwa (a short vowel) and so the **second** vowel letter is what determines which key to use.
+
+Here are some examples to illustrate:
+
+* `KAF/KWRAT` cave**a**t
+* `KORPB/KWRAL` corne**a**l
+* `HRAOEPB/KWREPBS` leni**e**nce
+* `PHA/TREU/HREUPB/KWRAL` matriline**a**l
+
+Another way of thinking about this is that the `KWR` or the `W` glide represents the first vowel letter and the second vowel letter is represented by the vowel key in the steno stroke.
+
+# "-ual" words
+These words tend to be quite tricky as it's sometimes quite difficult to accurately reflect their pronunciations via sounds on the steno layout in outlines that aren't too long.
+
+## `WAL`
+
+You can use `WAL` to represent the "-ual" cluster like in the following examples:
+
+* `HA/PWEUFP/WAL` habitual
+* `PHAPB/WAL` manual
+* `PER/PEFP/WAL` perpetual
+* `AOURB/WAL` usual
+
+It can also be used a bit more like a suffix:
+
+* `KOPB/TRABGT/WAL` contractual
+* `KOPB/TEGT/WAL` contextual
+* `HA/PWEUT/WAL` habitual
+* `SEBGS/WAL` sexual
+
+## `TWAL`
+
+You can also use `TWAL` as the "chwal" cluster like in the following words:
+
+* `TPABG/TWAL` factual
+* `HA/PWEU/TWAL` habitual
+* `EUPB/TE/HREBG/TWAL` intellectual
+* `SREUR/TWAL` virtual
+
+I prefer using `TWAL` over `WAL` (when possible) as it more closely resembles the pronunciation it is supposed to represent.
+
+# "Improperly" used suffix strokes
+
+Sometimes, you may want to use a stroke that resembles a suffix stroke but isn't actually defined in the way that you intend to use it. For example, the word "hyphenate" is clearly related to "hyphen" and, therefore, it might make more sense to use a suffix rather than `HAOEU/TP*E/TPHAEUT`. While `KWRAEUT` is defined as `{^iate}`, it is acceptable to use this suffix stroke in this situation: `HAOEU/TP*EPB/KWRAEUT`.
+
+# Splitting a sound at "ng"
+
+If you have to split a word into multiple syllables at "ng", use `...PBG/TKPW...`
+
+## Examples
+
+* bingo `PWEUPBG/TKPWOE`
+* tango `TAPBG/TKPWOE`
+
+# Prefix outline conflicts
+
+Lapwing will *generally* prefer the prefix variant of an outline if a complete word and a prefix exist. To write the complete word, use the asterisk key in the last stroke of the outline.
+
+These are some examples:
+
+| Prefix/word | Prefix Outline | Word outline |
+| ---- | ---- | ---- |
+| on | `OPB` | `O*PB` |
+| auto | `AU/TOE` | `AU/TO*E` |
+| intro | `EUPB/TROE` | `EUPB/TRO*E` |
+| over |`OE/SRER` or `OEFR` | `OE/SR*ER` or `O*EFR`|
+| under | `UPB/TKER` | `UPB/TK*ER` |
+
+## Special conflicts
+
+Another technique for disambiguating between prefixes and words is using alternative vowels. This is recommended over using the asterisk key when writing these words:
+
+| Prefix/word | Prefix Outline | Word outline |
+| ---- | ---- | ---- |
+| on | `OPB` | `AUPB` |
+| or | `OR` | `AUR` |
+| over | `OEFR` | `AUFR` |
+| off |`OF` | `AUF` |
+
+## Prefix strokes vs compound words
+
+Sometimes it can be arbitrary to determine whether you should write a word as a compound word rather than a word with a prefix. For example, the Lapwing dictionary by default treats words like "upright" and "downwards" as compound words as you can only write these as `UP/RAO*EUT` and `TKOUPB/WA*RD/-Z`. In these cases, it is perfectly reasonable to edit your dictionary and add prefix strokes that make sense to you.
+
+# Problematic words
+
+This table contains words that are tricky to write from theory principles.
+
+| Word | Recommended outline | Explanation |
+| ---- | ---- | ---- |
+| cache | `KAERB` | `KARB` and `KA*RB` are both already used as "cash" and "carb" so the `E` key is used to disambiguate. |
+| hi | `HEU` | `HAOEU` is the word "high" already. |
+| hour | `HOUR` | `OUR` is already used so the `H` key is added even though it is silent. |
+| lunch | `HRUFRPBLG` | `HRUFRPB` is already used so `-LG` is used as a disambiguation chord. This is recommended over `HR*UFRPB` as it is slightly easier to press.|
+| nought | `TPHA*UT` | `TPHAUT`, `TPHOT`, and `TPHO*T` are already used. |
+| poll + pole | `POL` + `POEL` | No real reason. If you would like, you can use `POEL` and `PO*EL`. |
+| scene | `SKAOEPB` | `SAOEPB` is already the word "seen" so "scene" is written with the `K` to disambiguate. |
+| wolf | `WOEFL` or `WOFL` | While you could write this as `WOEL/*F` or `WOL/*F`, it's just much faster to learn one of these briefs. |
