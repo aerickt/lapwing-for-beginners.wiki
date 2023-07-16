@@ -33,7 +33,7 @@ These are the following such cases to memorize or at least note:
 * `HAR/PWOR` harbor
 * `HAR/PWOUR` harbour
 
-This is especially used in the `lapwing-uk-additions.json` dictionary (to be discussed in a later chapter).
+This is especially used in the `lapwing-uk-additions.json` dictionary discussed next chapter.
 
 # `W` for glides
 
@@ -221,7 +221,7 @@ Sometimes it can be arbitrary to determine whether you should write a word as a 
 
 # Problematic words
 
-This table contains words that are tricky to write from theory principles.
+This table contains words that don't quite follow main theory principles.
 
 | Word | Recommended outline | Explanation |
 | ---- | ---- | ---- |
@@ -232,6 +232,6 @@ This table contains words that are tricky to write from theory principles.
 | hour | `HOUR` | `OUR` is already used so the `H` key is added even though it is silent. |
 | lunch | `HRUFRPBLG` | `HRUFRPB` is already used so `-LG` is used as a disambiguation chord. This is recommended over `HR*UFRPB` as it is slightly easier to press.|
 | nought | `TPHA*UT` | `TPHAUT`, `TPHOT`, and `TPHO*T` are already used. |
-| poll + pole | `POL` + `POEL` | No real reason. If you would like, you can use `POEL` and `PO*EL`. |
+| poll/pole | `POL`/`POEL` | No real reason. Feel free to change things around and/or use the asterisk key for disambiguation. |
 | scene | `SKAOEPB` | `SAOEPB` is already the word "seen" so "scene" is written with the `K` to disambiguate. |
 | wolf | `WOEFL` or `WOFL` | While you could write this as `WOEL/*F` or `WOL/*F`, it's just much faster to learn one of these briefs. |
