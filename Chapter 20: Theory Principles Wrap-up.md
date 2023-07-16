@@ -226,6 +226,8 @@ This table contains words that are tricky to write from theory principles.
 | Word | Recommended outline | Explanation |
 | ---- | ---- | ---- |
 | cache | `KAERB` | `KARB` and `KA*RB` are both already used as "cash" and "carb" so the `E` key is used to disambiguate. |
+| fore | `TPOER` | `TPOR` and `TPO*R` are already used so we use the `E` as a disambiguation key. |
+| herein | `HAOER/KWREUPB` or `HAOERPB` | It's not recommended to treat this as a compound word as it would use a fingerspelling stroke: `HAOER/TPH*`.
 | hi | `HEU` | `HAOEU` is the word "high" already. |
 | hour | `HOUR` | `OUR` is already used so the `H` key is added even though it is silent. |
 | lunch | `HRUFRPBLG` | `HRUFRPB` is already used so `-LG` is used as a disambiguation chord. This is recommended over `HR*UFRPB` as it is slightly easier to press.|
