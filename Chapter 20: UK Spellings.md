@@ -35,7 +35,7 @@ The recommended way to switch from an American word to its British form is by us
 
 ## Dealing with suffixes
 
-If you are writing a word with a suffix, you have to switch the word into its British form **first** before using the 
+If you are writing a word with a suffix, you have to switch the word into its British form **first** before writing the suffix.
 
 ### Examples
 * organising `OR/TKPWA/TPHAOEUZ/#TPH/-G`
@@ -100,7 +100,7 @@ If adding the asterisk into a brief or other outline exists, then chances are it
 
 ## Examples
 * metre `PHAO*ERT`
-* organise `*ORG`
+* organise `O*RG`
 * neighbour `TPHA*EURB`
 
 # No test this chapter!

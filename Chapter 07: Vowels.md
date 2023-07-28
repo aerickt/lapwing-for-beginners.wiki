@@ -102,7 +102,7 @@ I'm making an effort to include IPA with the hopes that they will be useful for 
 
 * `AOU` represents two different sounds:
    1. The "long u" sound as in "c**u**be"
-      - /yu/
+      - /ju/
    2. The "long oo" sound as in "gl**u**e"
       - /u/
       - **Only when the sound is not spelled with "oo"**

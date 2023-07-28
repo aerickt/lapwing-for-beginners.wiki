@@ -74,7 +74,7 @@ This outline will insert a space before the last stroke.
 
 **NOTE: this doesn't work with multistroke outlines.**
 
-You can't use this technique to write the phrase "core nettle", for example. What's happening is that when you write `KOR/TPHET/SPAES/-L`, Plover interprets the second word as `TPHET/SPAES/-L` which, of course, isn't defined in the dictionary.
+You can't use this technique to write the phrase "core nettle", for example. What's happening is that when you write `KOR/TPHET/S-PD/-L`, Plover interprets the second word as `TPHET/S-PD/-L` which, of course, isn't defined in the dictionary.
 
 ## Suppress the next space
 ### Outline: `SP-S`

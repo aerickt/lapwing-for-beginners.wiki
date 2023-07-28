@@ -732,6 +732,8 @@ If you feel that "lite" should be written `HRAOEUT`, feel free to swap these aro
 **Write-out: `HOUS`**
 
 ## picture
+**Brief: `P*EUFP` **
+
 **Write-out: `PEUBG/KHUR`**
 
 ## try

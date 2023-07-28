@@ -81,7 +81,7 @@ If you would like to try this out, here is one example of a lesson:
 
 # Basic phonetics—single syllable words
 
-In the previous chapter's test, you had to write all the different combinations of strokes that involve a left hand consonant, a vowel, and a right hand consonant. You may have noticed that some of these strokes actually resemble words like `POT`, `TAP`, and `HUT`. In Lapwing theory, this is exactly how you would write the words "pot", "tap", and "hat", respectively.
+In the previous chapter's test, you had to write all the different combinations of strokes that involve a left hand consonant, a vowel, and a right hand consonant. You may have noticed that some of these strokes actually resemble words like `POT`, `TAP`, and `HUT`. In Lapwing theory, this is exactly how you would write the words "pot", "tap", and "hut", respectively.
 
 The reason for this is:
 
@@ -227,6 +227,8 @@ There are 5 short vowels, and you may have noticed that there is no "I" key. It'
    * `PW` is pressed by the left hand middle finger
    * `HR` is pressed by the left hand index finger
 2. Think "DBL"
+   * **d**ou**bl**e (these are *double* keys)
+     * From [Art of Chording](https://www.artofchording.com)
    * **d**eci**b**e**l**
    * **d**ata**b**ase **l**over
 
