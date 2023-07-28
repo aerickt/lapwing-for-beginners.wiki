@@ -3,6 +3,26 @@ This page serves as a reference for all the miscellaneous theory principles that
 
 When you do find odd entries via the lookup tool, first consult this page. If you cannot find an explanation, free to contact me on Discord (@aerbg). It may be that I have not yet documented the oddity here or that the entry itself may be incorrect.
 
+# Contractions
+
+Contractions are written with theory rules, but use the asterisk key.
+
+Here are some common contractions.
+
+| Contraction | Outline |
+| ---- | ---- |
+| he's | `HAO*ES` |
+| he'll | `HAO*EL` |
+| we're | `WAO*ER` |
+| who's | `WHO*S` |
+
+Some contractions that are based off of common words that are briefed in Lapwing are written a bit less intuitively:
+
+| Contraction | Outline |
+| ---- | ---- |
+| what's | `WHA*S` |
+| that's | `THA*S` |
+
 # `-RB` for "-rb" vs "-sh"
 
 Sometimes it can be ambiguous whether `-RB` represents "-rb" or "-sh" as in the following pair of words:
