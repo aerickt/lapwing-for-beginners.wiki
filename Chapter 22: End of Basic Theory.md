@@ -18,7 +18,7 @@ English is a complicated language and it would be very difficult to create a the
 
 As such, you may come across words that are just impossible to write using the default Lapwing dictionary. This may be because it does not exist in the dictionary, or the theory is lacking rules that dictate how it should be written.
 
-This is where Plover's lookup tool comes in handy. If you are struggling to write a tricky word, don't be afraid to just look it up. If several outlines show up in the lookup tool, I would first recommend trying the write-out entry. This is typically the longest one and is the outline given by the theory rules in Lapwing. I will discuss later why you might want to look at any of the shorter outlines later.
+This is where Plover's lookup tool comes in handy. If you are struggling to write a tricky word, don't be afraid to just look it up. If several outlines show up in the lookup tool, I would first recommend trying the write-out entry which is usually the longest outline available. You can also identify the write-out entry as the one that follows theory rules. I will discuss later why you might want to look at any of the shorter outlines later.
 
 ## Adding new words
 
@@ -28,7 +28,33 @@ However, it is possible that these outlines aren't covered under basic Lapwing t
 
 To add your own entry, stroke `TKUPT` to bring up the add translation tool. In the strokes field, start writing the outline you want to add. Then, move to the translation field by pressing `TA*B` and fingerspelling the word you want to add.
 
+![](img/22-add-translation.png)
 
+**It is also very important that you don't add new outlines to `lapwing-base.json`. If you intend to update the Lapwing dictionary, you will have to replace this entire file which will throw away any edits you have made.**
+
+## An example of a theory gap
+
+We know that prefix strokes generally take precedence over word strokes when there is a conflict. However, sometimes there are more than just one conflicting entry. Here are some examples:
+
+| Word/prefix | Outline |
+| ---- | ---- |
+| bi- | `PWAOEU` |
+| buy | `PWAO*EU` |
+| by | `PWEU` |
+| bye | `PW*EU` |
+
+| Word/prefix | Outline |
+| ---- | ---- |
+| di- | `TKAOEU` or `TKEU` |
+| die | `TKAO*EU` |
+| dye | `TK*EU` |
+
+| Word/prefix | Outline |
+| ---- | ---- |
+| tri- | `TRAOEU` |
+| try | `TREU`  or `TRAO*EU` |
+
+At the moment, I have not thought of a consistent way of resolving these conflicts. This is one area where you may want to move around some outlines or come up with your own.
 
 # How do I build speed?
 
@@ -40,11 +66,13 @@ Using these sites are a great way of increasing your finger speed. If you would 
 
 You can then gradually increase the tempo of the metronome until you find your maximum stroke speed. For me, I find this to be where going any faster results in a drop in accuracy. Three to four strokes per second (180 to 240 BPM) is quite fast and adequate for most hobbyists, though professional stenographers often reach five.
 
+Some people have also found listening to music and stroking on beat quite effective. If you're familiar with subdivision, you could get some effective practice even from slow songs.
+
 ## Learning briefs
 
 The other way of writing faster is by learning briefs. These abbreviated outlines are very nice because they allow you to increase your speed without having to move your fingers any quicker—you just have to be able to remember them! Obviously, it's impossible to learn a brief for every single word, so how do you decide when you want to learn a brief? 
 
-This is highly personal, but I think a good starting point is whenever you run into a word that is awkward to write. To me, this includes words that have long outlines requiring your fingers to move a lot, or just long words that require one stroke per syllable.
+This is highly personal, but I think a good starting point is whenever you run into a word that is awkward to write. To me, this includes words that have long outlines requiring your fingers to move a lot.
 
 Here are some of the briefs I used in the last paragraph:
 
@@ -52,7 +80,7 @@ Here are some of the briefs I used in the last paragraph:
 | ---- | ---- | ---- |
 | personal | `PERPBL` | **per**so**n**a**l** |
 | I think | `SWR-PBG` | Uses Jeff's phrasing |
-| whenever | `WH-FR` | **wh**ene**v**e**r** |
+| whenever | `WH-FR` | The briefs of "when" +  "ever" |
 | you | `U` |  |
 | that is | `THAS` | |
 | this | `TH` | |
@@ -61,8 +89,8 @@ Here are some of the briefs I used in the last paragraph:
 | finger | `TPEURPBG` | `-R` folding |
 | syllable | `SEUBL` | **sy**lla**bl**e |
 
-Many of these might seem quite arbitrary, but that's because they kind of are! In later chapters, you will learn some briefing techniques that explain some of these outlines.
+Many of these might seem quite arbitrary, but that's only because the you have not learned some of the techniques yet! Also, the process of memorizing briefs is quite a lot easier than you might think. Compared to, say, learning vocabulary of another language, learning briefs is much easier.
 
 ### How to learn briefs
 
-The easiest way to learn briefs is just by looking them up with Plover's lookup tool. Whenever you feel like a word or phrase should be briefed, just look it up!
+The easiest way to learn briefs is just by looking them up with Plover's lookup tool. Whenever you feel like a word or phrase should be briefed, just look it up! Some people also like to learn briefs using [Anki](https://github.com/openstenoproject/plover/wiki/Using-Anki-for-Learning-Stenography) and plugins like plover-clippy-2.
