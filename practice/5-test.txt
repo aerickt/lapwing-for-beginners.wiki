@@ -243,7 +243,7 @@ press	PRES
 rad	RAD
 pos	POS
 car	KAR
-cud	cud
+could KUD
 tar	TAR
 roll	ROL
 head	HED

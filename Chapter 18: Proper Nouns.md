@@ -22,6 +22,27 @@ You may have noticed that every single word you've written in the practice mater
 * `#PHAT` Mat
 * `#SRAPB/KAOU/SRER/AOEU/HRAPBD` Vancouver Island
 
+## Number key entries in Plover dictionaries
+
+In traditional steno machines, every stroke you wrote would be outputted as one line on a paper tape. On these machines, the number key acted as a shift key and allowed you to write numbers directly on the paper tape for readability. Thus, stroking `#STPH`, for example, would write `1234` on the paper tape.
+
+Plover treats number key entries similarly, and converts `STPHAOFPLT` into numbers when the number key is pressed.
+
+| Key | Number |
+| ---- | ---- |
+| `S` | 1 |
+| `T` | 2 |
+| `P` | 3 |
+| `H` | 4 |
+| `A` | 5 |
+| `O` | 0 |
+| `-F` | 6 |
+| `-P` | 7 |
+| `-L` | 8 |
+| `-T` | 9 |
+
+For example, the stroke `#STKPWOPB` is stored as `12K3W07B` in the Lapwing dictionary. Unfortunately, there is no way to change this behaviour in Plover. If you were to look up a proper noun with the lookup tool, outlines would show up like this.
+
 # Alternative proper nouns
 
 If you use `plover-stenotype-extended` or would instead like to have a proper noun prefix stroke, you can take a look the this resource: <https://github.com/AshenColors/lapwing-dict-converter/releases/tag/latest_update>
