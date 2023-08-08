@@ -24,7 +24,6 @@ scud	SKUD
 spar	SPAR
 spag	SPAG
 spat	SPAT
-spas	SPAS
 spazz	SPAZ
 spore	SPOR
 spot	SPOT

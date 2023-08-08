@@ -7,7 +7,6 @@ skip	SKEUP
 skill	SKEUL
 skiing	SKEUG
 skit	SKEUT
-skis	SKEUS
 skid	SKEUD
 spiff	SPEUF
 spill	SPEUL
@@ -95,7 +94,6 @@ bluff	PWHRUF
 blur	PWHRUR
 blup	PWHRUP
 blub	PWHRUB
-blues	PWHRUS
 bar	PWAR
 bab	PWAB
 bag	PWAG
@@ -181,7 +179,6 @@ scud	SKUD
 spar	SPAR
 spag	SPAG
 spat	SPAT
-spas	SPAS
 spazz	SPAZ
 spore	SPOR
 spot	SPOT
@@ -301,7 +298,6 @@ sol	SOL
 rag	RAG
 rudd	RUD
 pal	PAL
-suss	SUS
 pod	POD
 wop	WOP
 well	WEL
@@ -337,7 +333,6 @@ cur	KUR
 red	RED
 cut	KUT
 rar	RAR
-sub	SUB
 roar	ROR
 rob	ROB
 ker	KER

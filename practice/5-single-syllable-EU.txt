@@ -7,7 +7,6 @@ skip	SKEUP
 skill	SKEUL
 skiing	SKEUG
 skit	SKEUT
-skis	SKEUS
 skid	SKEUD
 spiff	SPEUF
 spill	SPEUL

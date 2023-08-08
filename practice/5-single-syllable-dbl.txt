@@ -37,7 +37,6 @@ bluff	PWHRUF
 blur	PWHRUR
 blup	PWHRUP
 blub	PWHRUB
-blues	PWHRUS
 bar	PWAR
 bab	PWAB
 bag	PWAG

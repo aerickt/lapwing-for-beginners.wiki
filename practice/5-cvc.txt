@@ -1,7 +1,7 @@
 rad	RAD
 pos	POS
 car	KAR
-cud	cud
+cud	KD
 tar	TAR
 roll	ROL
 head	HED
@@ -59,7 +59,6 @@ sol	SOL
 rag	RAG
 rudd	RUD
 pal	PAL
-suss	SUS
 pod	POD
 wop	WOP
 well	WEL
@@ -95,7 +94,6 @@ cur	KUR
 red	RED
 cut	KUT
 rar	RAR
-sub	SUB
 roar	ROR
 rob	ROB
 ker	KER
