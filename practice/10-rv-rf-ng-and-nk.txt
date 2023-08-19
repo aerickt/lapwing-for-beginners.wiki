@@ -11,7 +11,7 @@ scurf	SK*UFRB
 smurf	SPH*UFRB
 serf	S*EFRB
 surf	S*UFRB
-dwarf	TKA*FRB
+dwarf	TKWA*FRB
 nerf	TPH*EFRB
 turf	T*UFRB
 morph	PHO*FRB

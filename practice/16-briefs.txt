@@ -42,7 +42,7 @@ before	PW-FR
 been	PW-PB
 many	PHA*EPB
 animal	PHAPBL
-mother	PHOER
+mother	PHO*RT
 with	W
 when	WH
 what	WHA

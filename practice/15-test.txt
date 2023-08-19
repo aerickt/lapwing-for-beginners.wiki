@@ -2,8 +2,8 @@ sprinklers	SPR*EUPBG/HRER/-Z
 sponsors	SPOPB/SOR/-Z
 vibrator	SRAOEU/PWRAEUT/O*R
 vesical	SRE/SEU/KAL
-solicit	SO/HREU/SEUFT
-solicitor	SO/HREU/SEUFT/O*R
+solicit	SO/HREU/SEUT
+solicitor	SO/HREU/SEUT/O*R
 sedatives	SE/TKA/TEUF/-Z
 semantics	SE/PHAPB/TEUBG/-Z
 subsists	SUB/SEUFT/-Z
@@ -40,9 +40,9 @@ revalue	RAOE/SRA/HRAOU
 redirect	RAOE/TKAOEU/REBGT
 reproduce	RAOE/PRO/TKAOUS
 reestablish	RAOE/ES/TAB/HREURB
-reupholster	RAOE/UP/HOELS/TER
+reupholster	RAOE/UP/HO*EL/STER
 rapture	RAP/KHUR
-reciprocation	RE/SEU/PROE/KAEUGS
+reciprocation	RE/SEUP/ROE/KAEUGS
 reluctant	RE/HRUBG/TAPBT
 attribution	A/TREU/PWAOUGS
 alluding	A/HRAOUD/-G
@@ -61,8 +61,8 @@ ignoring	EUG/TPHOR/-G
 entails	EPB/TAEUL/-Z
 expense	EBGS/PEPBS
 tulip	TAOU/HREUP
-expentable	EBGS/PEPBD/-BL
-insatiable	EUPB/SRAEURB/-BL
+expendable	EBGS/PEPBD/-BL
+insatiable	EUPB/SAEURB/-BL
 connect	KO/TPHEBGT
 industry	EUPB/TKUS/TREU
 adventure	AD/SREPB/KHUR

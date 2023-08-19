@@ -99,7 +99,7 @@ fun	TPUPB
 twine	TWAOEUPB
 twain	TWAEUPB
 twin	TWEUPB
-thrown	THROEPB
+throne	THROEPB
 thine	THAOEUPB
 than	THAPB
 thin	THEUPB

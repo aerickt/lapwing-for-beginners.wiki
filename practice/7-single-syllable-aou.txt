@@ -5,7 +5,6 @@ sluice	SHRAOUS
 shrewd	SHRAOUD
 sure	SHAOUR
 chute	SHAOUT
-shoes	SHAOUS
 sewer	SAOUR
 soup	SAOUP
 suit	SAOUT

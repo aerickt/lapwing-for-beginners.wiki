@@ -9,7 +9,6 @@ style	STAOEUL
 jibe	SKWRAOEUB
 squire	SKWAOEUR
 scribe	SKRAOEUB
-skies	SKAOEUS
 splice	SPHRAOEUS
 smile	SPHAOEUL
 smite	SPHAOEUT

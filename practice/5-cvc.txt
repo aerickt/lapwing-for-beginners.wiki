@@ -1,7 +1,7 @@
 rad	RAD
 pos	POS
 car	KAR
-cud	KD
+cud	KUD
 tar	TAR
 roll	ROL
 head	HED

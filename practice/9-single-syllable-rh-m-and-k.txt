@@ -187,8 +187,8 @@ tuck	TUBG
 yike	KWRAO*EUBG
 yam	KWRA*PL
 yak	KWRA*BG
-yolk	KWRO*EBG
 yuck	KWR*UBG
+yoke	KWRO*EBG
 quake	KWAEUBG
 qualm	KWAUPL
 quack	KWABG

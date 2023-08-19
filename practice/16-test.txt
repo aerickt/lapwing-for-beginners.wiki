@@ -172,10 +172,10 @@ out	AOUT
 use	AOUS
 a	AEU
 air	AEUR
-off	OF
-over	OE/SRER
+off	AUF
+over	AUFR
 or	AUR
-on	OPB
+on	AUPB
 all	AUL
 after	AF
 an	APB

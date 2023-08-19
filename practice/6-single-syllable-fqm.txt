@@ -30,7 +30,6 @@ map	PHAP
 mat	PHAT
 mass	PHAS
 mad	PHAD
-move	PHOF
 more	PHOR
 mop	PHOP
 mob	PHOB

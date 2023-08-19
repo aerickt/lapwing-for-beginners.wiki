@@ -280,7 +280,7 @@ fun	TPUPB
 twine	TWAOEUPB
 twain	TWAEUPB
 twin	TWEUPB
-thrown	THROEPB
+throne	THROEPB
 thine	THAOEUPB
 than	THAPB
 thin	THEUPB
@@ -446,7 +446,7 @@ scurf	SK*UFRB
 smurf	SPH*UFRB
 serf	S*EFRB
 surf	S*UFRB
-dwarf	TKA*FRB
+dwarf	TKWA*FRB
 nerf	TPH*EFRB
 turf	T*UFRB
 morph	PHO*FRB
@@ -600,4 +600,3 @@ hunk	H*UPBG
 rank	RA*PBG
 rink	R*EUPBG
 ink	*EUPBG
-

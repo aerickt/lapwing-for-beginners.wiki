@@ -2,7 +2,6 @@ snout	STPHOUT
 strobe	STROEB
 stroll	STROEL
 stole	STOEL
-stows	STOES
 stout	STOUT
 jowl	SKWROUL
 scope	SKOEP
@@ -60,7 +59,6 @@ crowd	KROUD
 code	KOED
 cower	KOUR
 cowl	KOUL
-cows	KOUS
 bloat	PWHROET
 blouse	PWHROUS
 broil	PWROEUL
@@ -116,4 +114,3 @@ oaf	OEF
 oat	OET
 our	OUR
 owl	OUL
-out	OUT
