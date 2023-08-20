@@ -107,7 +107,7 @@ made	PHAED
 man	PHAPB
 animal	PHAPBL
 most	PHOEFT
-mother	PHOER
+mother	PHO*RT
 more	PHOR
 men	PHEPB
 much	PHUFP
