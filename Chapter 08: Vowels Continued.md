@@ -162,7 +162,7 @@ The first two are spelled differently, but are pronounced exactly the same. Ther
      - care `KAEUR`
      - tare `TAEUR`
    - If no, proceed to the next question
-4. Is this word a homonym with another word that is spelled with "a*r"?
+4. Is this word a homonym with another word that is spelled with "a*e"?
    - If yes, use `AE`
      - tear `TAER` (is a homonym with "tare")
    - If no, use `AEU`
