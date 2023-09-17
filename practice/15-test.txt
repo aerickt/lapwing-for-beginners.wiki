@@ -145,7 +145,6 @@ irritate	EUR/KWREU/TAEUT
 interrupt	EUPB/TER/KWRUPT
 inherit	EUPB/HER/KWREUT
 immense	EUPL/KWREPBS
-immobile	EUPL/PHOEBL
 illusion	EUL/KWRAOUGS
 ignorance	EUG/TPHOR/KWRAPBS
 effect	EF/KWREBGT
