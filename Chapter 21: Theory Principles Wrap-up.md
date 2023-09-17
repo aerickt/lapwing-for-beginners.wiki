@@ -201,6 +201,16 @@ I prefer using `TWAL` over `WAL` (when possible) as it more closely resembles th
 
 Sometimes, you may want to use a stroke that resembles a suffix stroke but isn't actually defined in the way that you intend to use it. For example, the word "hyphenate" is clearly related to "hyphen" and, therefore, it might make more sense to use a suffix rather than `HAOEU/TP*E/TPHAEUT`. While `KWRAEUT` is defined as `{^iate}`, it is acceptable to use this suffix stroke in this situation: `HAOEU/TP*EPB/KWRAEUT`.
 
+# Doubling consonants with prefixes
+
+With prefix strokes, you are allowed to double consonants between two strokes if it makes sense to do so. This is entirely up to your discretion. Here are some examples you can find in the default Lapwing dictionary:
+
+- `EUPL/PHOE/PWAOEUL` immobile
+   - `EUPL` is the "im-" prefix
+- need more examples
+
+There can also be alternative strokes that exist in the dictionary (for example, `EUPL/KWROE/PWAOEUL`). Use whichever makes the most sense to you, or add your own!
+
 # Splitting a sound at "ng"
 
 If you have to split a word into multiple syllables at "ng", use `...PBG/TKPW...`
