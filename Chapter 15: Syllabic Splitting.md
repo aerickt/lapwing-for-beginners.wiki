@@ -26,8 +26,7 @@ In earlier chapters, you learned how and when to use prefix strokes, suffix stro
 
 1. Determine first if the word can be split using other methods—even just partially
 2. If, after attempting other methods, the remaining word cannot be written with one stroke, you may proceed with syllabic splitting
-3. Split the word by its syllables so that every stroke begins with a consonant
-   - An exception to this would be if the word starts with a vowel
+3. Split the word by its syllables so that every stroke after the first begins with a consonant (`KWR` counts
 4. Make sure to not double consonants across separate strokes
 5. Try to split the word in a way that reflects the pronunciation
    - For example, the "cr" in "ludi**cr**ous" should be kept together
@@ -98,6 +97,24 @@ Full outline: `TKE/PEPBD/KWREPBT`
 
 # `KWR` as a silent linker
 
+Sometimes when employing the rules above, you run out of consonants to start a stroke with. In these cases, use `KWR` as a sort of "silent consonant" to begin a stroke.
+
+## `KWR` with short vowels
+
+In rule 6 of syllabic splitting, it is mentioned that single vowel keys are not valid strokes. As such, the following outlines would be incorrect:
+
+* `E/PEUBG` ❌
+* `O/TER` ❌
+* `O/KPAL` ❌
+* `U/TER` ❌
+
+Instead, you must include the next consonant with the vowel key and use `KWR` to start the next stroke:
+
+* `EP/KWREUBG` epic
+* `OT/KWRER` otter
+* `OBGS/KWRAL` oxal
+* `UT/KWRER` utter
+
 ## `KWR` with the `-R` key
 
 In single syllable words, the inclusion of the `-R` key can sometimes change the pronunciation of the vowel.
@@ -155,22 +172,6 @@ If you encounter the "sh" sound and it is not spelled with "sh", try to keep thi
 * `TPARB/KWREUFPL` fascism
 * `SKWRAOU/TKEURB/KWRAL` judicial
 * `PRERB/KWRUR` pressure
-
-## `KWR` with short vowels
-
-In rule 6 of syllabic splitting, it is mentioned that single vowel keys are not valid strokes. As such, the following outlines would be incorrect:
-
-* `E/PEUBG` ❌
-* `O/TER` ❌
-* `O/KPAL` ❌
-* `U/TER` ❌
-
-Instead, you must include the next consonant with the vowel key and use `KWR` to start the next stroke:
-
-* `EP/KWREUBG` epic
-* `OT/KWRER` otter
-* `OBGS/KWRAL` oxal
-* `UT/KWRER` utter
 
 ### Prefix exceptions
 
