@@ -130,73 +130,76 @@ These words will not be tested as there are so few of them; it would be pointles
 
 [Single syllable `AU` words drill](practice/8-single-syllable-au.txt)
 
-# `AE`
+# `AE` for `AEU`
 
 ![](img/8-ae.png)
 
-This chord can used for sounds as in "b**ea**r" and "b**ea**t". However, it is a chord used for **disambiguation** and therefore does not represent any particular sound on its own.
-
-To explain, take a look at the following homonyms:
+Take a look at the following homonym pair:
 
 * pair
 * pear
-* feet
-* feat
 
-The first two are spelled differently, but are pronounced exactly the same. Therefore, we have to assign one of them to `AEU` and another to some other chord. The same thing is happening with the second two; "feet" and "feat" are pronounced identically, but only one can get the `AOE` chord. This is where `AE` is used.
+We can't assign the outline `PAEUR` to both of these words, so we will need a different vowel chord to differentiate the two. This is where `AE` comes into play. It is a secondary chord that can represent the same vowel as `AEU` when there is an existing homonym.
 
-**To decide between `AEU` and `AE`, you must first ask a few questions:**
+When you encounter a homonym pair, one word will use `AEU`. This is the word with higher priority. The other word will use `AE`; this is the word with lower priority. We use spellings to determine the priority to assign to a word.
 
-1. Is this word spelled with "ai" or "ei"?
-   - If yes, use `AEU`
-     - pair `PAEUR`
-     - eight `AEUT`
-   - If no, proceed to the next question
-2. Is this word a homonym with another word that is spelled with "ai" or "ei"?
-   - If yes, use `AE`
-     - pear `PAER` (is a homonym with "pair")
-     - fare `TPAER`  (is a homonym with "fair")
-   - If no, proceed to the next question
-3. Is this word spelled with "a*e"?
-   - If yes, use `AEU`
-     - care `KAEUR`
-     - tare `TAEUR`
-   - If no, proceed to the next question
-4. Is this word a homonym with another word that is spelled with "a*e"?
-   - If yes, use `AE`
-     - tear `TAER` (is a homonym with "tare")
-   - If no, use `AEU`
+## Highest priority: "ai" spellings
 
-In essence, `AEU` is the primary chord for the "long a" sound (/eɪ/) while `AE` is the secondary chord if there is a conflict. Words spelled with "ai" or "ei" have high priority, words spelled with "a*e" have medium priority, and words spelled with "ea" have low priority.
+Words spelled with "ai" get the highest priority, and are always written using `AEU`:
 
-**To decide between `AOE` and `AE`, you must first ask a few questions:**
+* `TPAEUR` fair
+* `HAEUR` hair
+* `PHAEUPB` main
+* `PAEUR` pair
 
-1. Is this word spelled with "ee"?
-   - If yes, use `AOE`
-     - feet `TPAOET`
-     - seed `SAOED`
-   - If no, proceed to the next question
-2. Is this word a homonym with another word that is spelled with "ee"?
-   - If yes, use `AE`
-     - feat `TPAET` (is a homonym with "feet")
-     - beat `PWAET` (is a homonym with "beet")
-   - If no, proceed to the next question
-3. Is this word spelled with "ie"?
-   - If yes, use `AOE`
-     - piece `PAOES`
-   - If no, proceed to the next question
-4. Is this word a homonym with another word spelled with "ie"?
-   - If yes, use `AE`
-     - peace `PAES` (is a homonym with "piece")
-   - If no, use `AOE`
-     - heat `HAOET`
-     - seat `SAOET`
+## Medium priority: "a_e" spellings
 
-Just like with `AEU`, `AOE` is the primarily chord for the "long e" sound (/i/) and `AE` is the secondary chord if there is a conflict. The spelling "ee" gets highest priority, while others get the lowest priority.
+These words get medium priority. Use `AE` for these words if there is a conflict with a word in the above category. Words without any conflicts with the above use `AEU` as usual.
+
+* `TPAER` fare (`TPAEUR` is already "fair")
+* `TAEUR` tare ("tair" is not a word)
+* `PHAEPB` mane (`PHAEUPB` is already "main")
+* `PWAEUR` bare ("bair" is not a word)
+
+## Lowest priority: "ea" spellings
+
+These words get lowest priority. If there is a conflict with any of the two categories above, use `AE`.
+
+* `TAER` tear (`TAEUR` is already "tare")
+* `PAER` pear (`PAEUR` is already "pair")
+* `SWAEUR` swear ("swair" and "sware" are not words)
+
+Remember that `AE` is **only used to disambiguate**. Try not to associate this chord with any specific spelling or sound.
+
+# `AE` for `AOE`
+
+In addition to the `AEU` vowel, `AE` can also represent the `AOE` vowel when there is ambiguity. Again, we assign certain spellings to higher priority and use `AE` for lower priority spellings when there are homonyms.
+
+
+
+## Highest priority: "ee" spellings
+
+All words spelled with "ee" use `AOE`
+
+* `TPAOET` feet
+* `PAOE` pee
+* `SAOED` seed
+* `TAOE` tee
+
+## Medium priority: "ie" spellings
+
+* `PAOES` piece
+
+## Lowest priority: "ea" spellings
+
+* `TPAET` feat (`TPAOET` is already "feet")
+* `PAE` pea (`PAOE` is already "pee")
 
 > There are a few three-way conflicts which don't fit nicely into these rules. For example, `PAEUR` is taken by "pair", and therefore `PAER` is taken by "pear". With `PAOER` taken by "peer", how would you write the word "pier"? In these cases we simply use the asterisk key `PAO*ER`. Feel free to change around which words get the asterisk and which don't in these situations.
 
-**`AE` can also be used for "ea" spellings that conflict with short vowels.**
+## Other uses of `AE` for disambiguating
+
+`AE` can also be used for "ea" spellings that conflict with short vowels.
 
 * lead `HRAED` (homonym with "led")
 * bread `PWRAED` (homonym with "bred")
