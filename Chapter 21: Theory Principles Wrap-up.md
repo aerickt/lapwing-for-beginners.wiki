@@ -215,10 +215,16 @@ There can also be alternative strokes that exist in the dictionary (for example,
 
 If you have to split a word into multiple syllables at "ng", use `...PBG/TKPW...`
 
+If you feel uncomfortable that this is doubling a consonant between two strokes, feel free to use any of the alternatives:
+
+1. `...PB/TKPW...`
+2. `...PBG/KWR...`
+
 ## Examples
 
-* bingo `PWEUPBG/TKPWOE`
-* tango `TAPBG/TKPWOE`
+* bingo `PWEUPBG/TKPWOE` or `PWEUPB/TKPWOE` or `PWEUPBG/KWROE`
+* tango `TAPBG/TKPWOE` or `TAPB/TKPWOE` or `TAPBG/KWROE`
+
 
 # Prefix outline conflicts
 

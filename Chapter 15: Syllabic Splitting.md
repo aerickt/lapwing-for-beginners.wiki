@@ -28,8 +28,8 @@ In earlier chapters, you learned how and when to use prefix strokes, suffix stro
 2. If, after attempting other methods, the remaining word cannot be written with one stroke, you may proceed with syllabic splitting
 3. Split the word by its syllables so that every stroke after the first begins with a consonant (`KWR` counts
 4. Make sure to not double consonants across separate strokes
-5. Try to split the word in a way that reflects the pronunciation
-   - For example, the "cr" in "ludi**cr**ous" should be kept together
+5. Split up consecutive consonants between strokes if natural in pronunciation
+   - For example, split "public" between "b" and "l", but keep the "cr" in "ludi**cr**ous" together
 6. Do not use strokes that contain only a single vowel key (to be explained later)
 
 ## Basic examples and explanations
