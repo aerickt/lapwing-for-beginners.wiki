@@ -26,11 +26,9 @@ In earlier chapters, you learned how and when to use prefix strokes, suffix stro
 
 1. Determine first if the word can be split using other methods—even just partially
 2. If, after attempting other methods, the remaining word cannot be written with one stroke, you may proceed with syllabic splitting
-3. Split the word by its syllables so that every stroke after the first begins with a consonant (`KWR` counts
+3. Split the word by its syllables so that every stroke after the first begins with a consonant (use `KWR` as a consonant in special circumstances)
 4. Make sure to not double consonants across separate strokes
-5. Split up consecutive consonants between strokes if natural in pronunciation
-   - For example, split "public" between "b" and "l", but keep the "cr" in "ludi**cr**ous" together
-6. Do not use strokes that contain only a single vowel key (to be explained later)
+5. Split consonant pairs between two strokes, except if one contains an "r" (e.g. br, kr, tr, pr, etc should all be written in the same stroke)
 
 ## Basic examples and explanations
 
@@ -98,22 +96,6 @@ Full outline: `TKE/PEPBD/KWREPBT`
 # `KWR` as a silent linker
 
 Sometimes when employing the rules above, you run out of consonants to start a stroke with. In these cases, use `KWR` as a sort of "silent consonant" to begin a stroke.
-
-## `KWR` with short vowels
-
-In rule 6 of syllabic splitting, it is mentioned that single vowel keys are not valid strokes. As such, the following outlines would be incorrect:
-
-* `E/PEUBG` ❌
-* `O/TER` ❌
-* `O/KPAL` ❌
-* `U/TER` ❌
-
-Instead, you must include the next consonant with the vowel key and use `KWR` to start the next stroke:
-
-* `EP/KWREUBG` epic
-* `OT/KWRER` otter
-* `OBGS/KWRAL` oxal
-* `UT/KWRER` utter
 
 ## `KWR` with the `-R` key
 
