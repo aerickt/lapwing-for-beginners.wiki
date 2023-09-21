@@ -56,6 +56,6 @@ Numbers use the same "glue" formatting that stick to other translations which ar
 
 ### Examples
 * `A*/PW*/KR*/#-R/#-B/#-G` abc123
-* `A*/PW*/KR*/#P-R/P-B/#P-G` abc 1 2 3
+* `A*/PW*/KR*/#P-R/#P-B/#P-G` abc 1 2 3
 
 # No test this chapter!
