@@ -46,7 +46,6 @@ gait	TKPWAEUT
 gaze	TKPWAEUZ
 drape	TKRAEUP
 dare	TKAEUR
-daily	TKAEUL
 date	TKAEUT
 daze	TKAEUZ
 flair	TPHRAEUR
