@@ -32,6 +32,10 @@ Vowels are reportedly the most difficult part of learning steno. Part of this is
 
 I'm making an effort to include IPA with the hopes that they will be useful for some. However, I must make the disclaimer that I have never taken a formal linguistics course nor am I an enthusiast. I apologize for any errors that may be present in this page—do reach out to me if you have corrections!
 
+## What is a conflict?
+
+Throughout this page, you will see the word "conflict" be thrown around a lot. Since steno is a primarily phonetic system, we will sometimes encounter pairs of words which would be written exactly the same. For example, we learned that `AEUR` represents the sound in "p**air**", but this is also the same sound in the word "p**ear**". We would call this an example of a "conflict" (these two words conflict with the same outline). As we'll see, we usually resolve conflicts by using different chords based on spellings.
+
 # `AOE`
 
 ![](img/8-aoe.png)
@@ -134,32 +138,32 @@ These words will not be tested as there are so few of them; it would be pointles
 
 ![](img/8-ae.png)
 
-Take a look at the following homonym pair:
+Take a look at the following words:
 
 * pair
 * pear
 
-We can't assign the outline `PAEUR` to both of these words, so we will need a different vowel chord to differentiate the two. This is where `AE` comes into play. It is a secondary chord that can represent the same vowel as `AEU` when there is an existing homonym.
+We can't assign the outline `PAEUR` to both of these words, so we will need a different vowel chord to differentiate the two. This is where `AE` comes into play. It is a secondary chord that can represent the same vowel as `AEU` when there is conflict.
 
-When you encounter a homonym pair, one word will use `AEU`. This is the word with higher priority. The other word will use `AE`; this is the word with lower priority. We use spellings to determine the priority to assign to a word.
+In these conflicts involving the "long a" sound, one word will use `AEU`. This is the word with higher priority. The other word will use `AE`; this is the word with lower priority. We use spellings to determine the priority to assign to a word.
 
-## Highest priority: "ai" spellings
+## Highest priority: "ai" or "ei" spellings
 
-Words spelled with "ai" get the highest priority, and are always written using `AEU`:
+Words spelled with "ai" or "ei" get the highest priority, and are always written using `AEU`:
 
+* `AEUT` eight
 * `TPAEUR` fair
-* `HAEUR` hair
 * `PHAEUPB` main
 * `PAEUR` pair
 
 ## Medium priority: "a_e" spellings
 
-These words get medium priority. Use `AE` for these words if there is a conflict with a word in the above category. Words without any conflicts with the above use `AEU` as usual.
+These words get medium priority. Use `AE` for these words if there is a conflict with a word in the above category.
 
+* `AET` ate (`AEUT` is already "eight")
 * `TPAER` fare (`TPAEUR` is already "fair")
 * `TAEUR` tare ("tair" is not a word)
 * `PHAEPB` mane (`PHAEUPB` is already "main")
-* `PWAEUR` bare ("bair" is not a word)
 
 ## Lowest priority: "ea" spellings
 
@@ -174,8 +178,6 @@ Remember that `AE` is **only used to disambiguate**. Try not to associate this c
 # `AE` for `AOE`
 
 In addition to the `AEU` vowel, `AE` can also represent the `AOE` vowel when there is ambiguity. Again, we assign certain spellings to higher priority and use `AE` for lower priority spellings when there are homonyms.
-
-
 
 ## Highest priority: "ee" spellings
 
@@ -201,8 +203,8 @@ All words spelled with "ee" use `AOE`
 
 `AE` can also be used for "ea" spellings that conflict with short vowels.
 
-* lead `HRAED` (homonym with "led")
-* bread `PWRAED` (homonym with "bred")
+* lead `HRAED` (`HRED` is already "led")
+* bread `PWRAED` (`PWRED` is already "bred")
 
 ## Section practice
 
