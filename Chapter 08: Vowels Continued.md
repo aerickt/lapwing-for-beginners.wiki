@@ -175,6 +175,12 @@ These words get lowest priority. If there is a conflict with any of the two cate
 
 Remember that `AE` is **only used to disambiguate**. Try not to associate this chord with any specific spelling or sound.
 
+## Flowchart Summary
+
+Here's a flowchart to summarize the above:
+
+![](img/8-aeu-flowchart.png)
+
 # `AE` for `AOE`
 
 In addition to the `AEU` vowel, `AE` can also represent the `AOE` vowel when there is ambiguity. Again, we assign certain spellings to higher priority and use `AE` for lower priority spellings when there are homonyms.
@@ -197,14 +203,26 @@ All words spelled with "ee" use `AOE`
 * `TPAET` feat (`TPAOET` is already "feet")
 * `PAE` pea (`PAOE` is already "pee")
 
-> There are a few three-way conflicts which don't fit nicely into these rules. For example, `PAEUR` is taken by "pair", and therefore `PAER` is taken by "pear". With `PAOER` taken by "peer", how would you write the word "pier"? In these cases we simply use the asterisk key `PAO*ER`. Feel free to change around which words get the asterisk and which don't in these situations.
+## Flowchart Summary
 
-## Other uses of `AE` for disambiguating
+Here's a flowchart to summarize the above:
+
+![](img/8-aoe-flowchart.png)
+
+# Other uses of `AE` for disambiguating
 
 `AE` can also be used for "ea" spellings that conflict with short vowels.
 
 * lead `HRAED` (`HRED` is already "led")
 * bread `PWRAED` (`PWRED` is already "bred")
+
+# `AE` 3-way conflicts
+
+You may wonder about, or even encounter a few 3-way conflicts. For example, "pair", "pare", and "pear". There really aren't that many of these so Lapwing doesn't actually provide any rules on how to deal with these.
+
+By default the Lapwing dictionary assigns `PAER` to "pear" and `PA*EUR` to "pare". The reason for this is that "pear" is much more common and is considered higher priority than "pare". You are, of course, free to disagree with this logic and change things around! It is really up to you how you want to deal with these conflicts.
+
+> NOTE: Considering priority based on how common words are is generally used as a last resort where the rules are fuzzy or nonexistent (like in this example). You will not see this in any concrete Lapwing rules.
 
 ## Section practice
 
