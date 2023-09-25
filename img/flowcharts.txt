@@ -7,9 +7,10 @@ flowchart LR
     A --> E[Spelled 'ea']
     B --> F[High priority]
     F --> I[Always use AOE]
-    C --> F
+    C --> O[Medium priority]
+    O --> P[Use AE when a conflict of\nhigh priority exists]
     E --> H[Low priority]
-    H --> K[Use AE when a conflict of\nhigh priority exists]
+    H --> K[Use AE when of a conflict of high\nor medium priority exists]
 
 flowchart LR
     L(/ei/) --> M{Conflict?}
