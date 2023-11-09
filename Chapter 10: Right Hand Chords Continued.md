@@ -84,6 +84,10 @@ Remember to take breaks!
 3. `-PBG` is simply just the "n" chord and the `-G` key combined
 4. `*PBG` is just the "-ng" chord with the asterisk (the "-ng" and "-nk" sounds are quite similar)
 
+## Section practice
+
+[Single syllable right hand rv, rf, ng, and nk words](practice/10-single-syllable-rv-rf-ng-nk.txt)
+
 # Right hand ch, sh, and rch
 
 * `-FP` is "-ch" as in "cou**ch**"
