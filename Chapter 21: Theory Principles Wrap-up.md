@@ -95,6 +95,8 @@ Instead of `TKPWRAF/KWREU`, you can also use `TKPWRAEF`:
 
 This uses a briefing technique called "E-folding" where the `E` key represents another vowel and is "tucked" into a steno stroke. In this case, the `E` represents the "long e" sound. Often, this extra sound is phonetically at the end of the word. This is an example of when steno order can be violated in briefs.
 
+E-folding is covered further in [chapter 24](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-24:-Common-Briefing-Techniques#e-folding)
+
 ## "-grapher"
 
 Write the "-graph" part separately and then use the `*ER` suffix to add the "-er":
