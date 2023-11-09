@@ -15,7 +15,7 @@ Remember to take breaks!
 
 # Useful links
 
-* [Single syllable right hand n, j, and lj words drill](practice/10-single-syllable-rh-n-j-and-lj.txt)
+* [Single syllable right hand n, j, and lj words drill](practice/10-single-syllable-rh-n-j-lj.txt)
 * [Single syllable right hand rv, rf, ng, and nk words](practice/10-single-syllable-rh-rv-rf-ng-nk.txt)
 * [Single syllable right hand ch, sh, and rch/nch words](practice/10-single-syllable-ch-sh-rch.txt)
 * [Chapter 10 test](practice/10-test.txt)
@@ -114,7 +114,7 @@ Remember to take breaks!
 
 ## Section practice
 
-[Single syllable right hand ch, sh, and rch/nch words](practice/10-single-syllable-rh-ch-sh-and-rch.txt)
+[Single syllable right hand ch, sh, and rch/nch words](practice/10-single-syllable-rh-ch-sh-rch.txt)
 
 # Chapter 10 test
 
