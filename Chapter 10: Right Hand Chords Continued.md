@@ -86,7 +86,7 @@ Remember to take breaks!
 
 ## Section practice
 
-[Single syllable right hand rv, rf, ng, and nk words](practice/10-single-syllable-rv-rf-ng-nk.txt)
+[Single syllable right hand rv, rf, ng, and nk words](practice/10-single-syllable-rh-rv-rf-ng-nk.txt)
 
 # Right hand ch, sh, and rch
 
