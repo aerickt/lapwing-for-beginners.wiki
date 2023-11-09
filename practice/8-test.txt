@@ -350,7 +350,6 @@ ate	AET
 deal	STKAOEL
 sneer	STPHAOER
 sneeze	STPHAOEZ
-steel	STPAOEL
 street	STRAOET
 steer	STAOER
 steep	STAOEP

@@ -132,7 +132,7 @@ hush	HURB
 rash	RARB
 rush	RURB
 ash	ARB
-starch	STRAFRPB
+starddch	STRAFRPB
 staunch	STAUFRPB
 starch	STAFRPB
 stench	STEFRPB
