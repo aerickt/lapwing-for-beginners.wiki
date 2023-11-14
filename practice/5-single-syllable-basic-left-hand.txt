@@ -116,7 +116,6 @@ clef	KHREF
 club	KHRUB
 plat	PHRAT
 plaid	PHRAD
-mirror	PHROR
 plop	PHROP
 plot	PHROT
 plod	PHROD
