@@ -9,7 +9,6 @@ vendor	SREPBD/O*R
 suitor	SAOUT/O*R
 sailor	SAEUL/O*R
 debtor	TKET/O*R
-factor	TPABGT/O*R
 tractor	TRABGT/O*R
 tormentor	TORPLT/O*R
 razor	RAEUZ/O*R
