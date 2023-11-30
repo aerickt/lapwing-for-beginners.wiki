@@ -254,7 +254,6 @@ dine	TKAOEUPB
 dean	TKAOEPB
 dune	TKAOUPB
 dawn	TKAUPB
-deny	TKOEUPB
 down	TKOUPB
 done	TKOPB
 din	TKEUPB
