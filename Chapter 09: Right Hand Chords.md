@@ -23,7 +23,7 @@ Remember to take breaks!
 * [Single syllable right hand mp, th, and lk words drill](practice/9-single-syllable-rh-mp-th-lk.txt)
 * [Chapter 9 test](practice/9-test.txt)
 
-# Right hand -v
+# Right hand v
 
 * "v" as in  in "ca**v**e" is `-F`
 
@@ -40,11 +40,20 @@ Remember to take breaks!
 
 1. The "v" sound is quite similar to "f" ("v" is simply voiced "f")
 
+## Conflicts with f
+
+You may run into conflicts where it's ambiguous what the `-F` in a steno outline represents. For example, "safe" and "save" would both be written as `SAEUF`. In these cases, we reserve `-F` for the word spelled with "f" and instead use `*F` for the word spelled with "v":
+
+* safe `SAEUF`
+* save `SA*EUF`
+* waif `WAEUF`
+* waive `WA*EUF`
+
 ## Section practice
 
 [Single syllable v words](practice/9-single-syllable-rh-v.txt)
 
-# Right hand -st
+# Right hand st
 
 How would you write the word "fast" with Lapwing theory? We know the left hand initial "f" consonant is `TP` and the vowel is simply just `A`, but what do we do with the ending "-st" consonant? There are, of course, the `-S` and `-T` keys on the right side, but these are out of order. `TPATS` is the word "fats", not "fast".
 
