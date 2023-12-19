@@ -76,30 +76,30 @@ If you'd like, you can just jump right into the drills; that is a valid way to l
 For example, these are some mnemonics I used when first starting off:
 
 1. Left hand, bottom row (`SKWR`)
-   * **s**ome **k**ettle **v**alley **r**ailway (`SKWR`)
+   * <ins>s</ins>ome <ins>k</ins>ettle <ins>v</ins>alley <ins>r</ins>ailway (`SKWR`)
      * A historical railway in my area ("v" is not quite "W", but it was close enough)
 
 2. Right hand, full bottom row (`-RBGSZ`)
-    * **r**ed, **b**lue, **g**reen (`RBG`)
+    * <ins>r</ins>ed, <ins>b</ins>lue, <ins>g</ins>reen (`RBG`)
       * Like "RGB" but not quite
    * Bottom right pinkie key is `-S` just like bottom left pinkie
    * The "Z" sound is similar to "S" and is immediately to the right of `-S`
    * `-Z` is also on the end, just like in the alphabet
 
 3. Left hand, top row (`#TPH`)
-   * ha**s**h is right above `S`
-   * **t**he **p**ower of **h**ydrogen ("TPH")
+   * ha<ins>s</ins>h is right above `S`
+   * <ins>t</ins>he <ins>p</ins>ower of <ins>h</ins>ydrogen ("TPH")
      * As in the chemistry term "pH"
 
 4. Right hand, full top row (`-FPLTD`)
-   * Index **f**inger presses `-F`
-   * **p**ersonal **l**earning **t**ime (`-PLT`)
+   * Index <ins>f</ins>inger presses `-F`
+   * <ins>p</ins>ersonal <ins>l</ins>earning <ins>t</ins>ime (`-PLT`)
      * You can also combine the previous key with this mnemonic where `-F` represents an expletive (`-FPLTD`)
    * The "D" sound is just the voiced "T" sound and is right next to `-T` (`-D`)
 
 
 5. Vowels (`AOEU`)
-   * **a**y y**o**, **eu**! (`AOEU`)
+   * <ins>a</ins>y y<ins>o</ins>, <ins>eu</ins>! (`AOEU`)
      * An individual really passionate about the European Union
    * You could also pronounce "ao" as "ow" for someone who dislikes the European Union
 

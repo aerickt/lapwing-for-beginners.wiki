@@ -22,11 +22,11 @@ Remember to take breaks!
 
 # Right hand n, j, and lj
 
-* `-PB` is "-n" as in "law**n**"
-* `-PBLG` is "-j" as in "gru**dg**e"
+* `-PB` is "-n" as in "law<ins>n</ins>"
+* `-PBLG` is "-j" as in "gru<ins>dg</ins>e"
 * `-LG` represents two two sounds:
-  * "-lj" as in "bu**lg**e"
-  * "-lch" as in "mu**lch**"
+  * "-lj" as in "bu<ins>lg</ins>e"
+  * "-lch" as in "mu<ins>lch</ins>"
 
 ![](img/10-n-j-lj.png)
 
@@ -43,7 +43,7 @@ Remember to take breaks!
 
 > Feel free to come up with your own or even suggest some!
 
-1. Think "**p**ea**n**ut **b**utter" for `-PB`
+1. Think "<ins>p</ins>ea<ins>n</ins>ut <ins>b</ins>utter" for `-PB`
 2. `-PBLG` is a cluster of 4 keys pressed with the right hand middle and ring fingers
 3. `-LG` resembles the "-lg" sound in spelling and is somewhat close to the "-lch" sound
 
@@ -53,15 +53,15 @@ Remember to take breaks!
 
 # Right hand rv, rf, ng, and nk
 
-* `-FRB` is "-rv" as in "swe**rv**e"
-* `*FRB` is "-rf" as in "tu**rf**"
+* `-FRB` is "-rv" as in "swe<ins>rv</ins>e"
+* `*FRB` is "-rf" as in "tu<ins>rf</ins>"
 
 > The reason `-FRB` is "-rv" and not "-rf" is that the former is a bit more common.
 
 * `-PBG` represents two sounds:
-  * "-ng" as in "ta**ng**"
-  * "-nj" as in "stra**ng**e"
-* `*PBG` is "-nk" as in "pla**nk**"
+  * "-ng" as in "ta<ins>ng</ins>"
+  * "-nj" as in "stra<ins>ng</ins>e"
+* `*PBG` is "-nk" as in "pla<ins>nk</ins>"
 
 ![](img/10-rv-rf-ng-nk.png)
 
@@ -90,11 +90,11 @@ Remember to take breaks!
 
 # Right hand ch, sh, and rch
 
-* `-FP` is "-ch" as in "cou**ch**"
-* `-RB` is "-sh" as in "tra**sh**"
+* `-FP` is "-ch" as in "cou<ins>ch</ins>"
+* `-RB` is "-sh" as in "tra<ins>sh</ins>"
 * `-FRPB` represents two sounds:
-  - "-rch" as in "a**rch**"
-  - "-nch" as in "hu**nch**"
+  - "-rch" as in "a<ins>rch</ins>"
+  - "-nch" as in "hu<ins>nch</ins>"
 
 ![](img/10-ch-sh-rch.png)
 

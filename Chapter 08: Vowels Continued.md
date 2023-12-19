@@ -34,15 +34,15 @@ I'm making an effort to include IPA with the hopes that they will be useful for 
 
 ## What is a conflict?
 
-Throughout this page, you will see the word "conflict" be thrown around a lot. Since steno is a primarily phonetic system, we will sometimes encounter pairs of words which would be written exactly the same. For example, we learned that `AEUR` represents the sound in "p**air**", but this is also the same sound in the word "p**ear**". We would call this an example of a "conflict" (these two words conflict with the same outline). As we'll see, we usually resolve conflicts by using different chords based on spellings.
+Throughout this page, you will see the word "conflict" be thrown around a lot. Since steno is a primarily phonetic system, we will sometimes encounter pairs of words which would be written exactly the same. For example, we learned that `AEUR` represents the sound in "p<ins>air</ins>", but this is also the same sound in the word "p<ins>ear</ins>". We would call this an example of a "conflict" (these two words conflict with the same outline). As we'll see, we usually resolve conflicts by using different chords based on spellings.
 
 # `AOE`
 
 ![](img/8-aoe.png)
 
-* `AOE` is the "long e" sound as in "b**ee**t"
+* `AOE` is the "long e" sound as in "b<ins>ee</ins>t"
   - /i/
-* `AOER` is the sound as in "t**ier**"
+* `AOER` is the sound as in "t<ins>ier</ins>"
   - /ɪər/
 
 ## Examples
@@ -67,9 +67,9 @@ Throughout this page, you will see the word "conflict" be thrown around a lot. S
 
 ![](img/8-aoeu.png)
 
-* `AOEU` is the "long i" sound as in "**i**ce"
+* `AOEU` is the "long i" sound as in "<ins>i</ins>ce"
   - /aɪ/
-* `AOEUR` is the sound as in "**ir**e"
+* `AOEUR` is the sound as in "<ins>ir</ins>e"
   - /aɪər/
 
 ## Examples

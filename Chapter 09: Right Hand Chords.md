@@ -25,7 +25,7 @@ Remember to take breaks!
 
 # Right hand v
 
-* "v" as in  in "ca**v**e" is `-F`
+* "v" as in  in "ca<ins>v</ins>e" is `-F`
 
 ![](img/9-v.png)
 
@@ -75,8 +75,8 @@ This section's practice material also includes some "-ft" words like "loft" and 
 
 # Right hand m and k
 
-* `-PL` is "-m" as in "cal**m**"
-* `-BG` is "k" as in "ba**ck**"
+* `-PL` is "-m" as in "cal<ins>m</ins>"
+* `-BG` is "k" as in "ba<ins>ck</ins>"
 
 ![](img/9-m-k.png)
 
@@ -92,7 +92,7 @@ This section's practice material also includes some "-ft" words like "loft" and 
 1. Each of these chords are simply two keys in a row
    * `-PL` is the top row pressed by the middle and ring fingers
    * `-BG` is the bottom row pressed by the middle and ring fingers
-2. Think "**pl**u**m**" for `-PL`
+2. Think "<ins>pl</ins>u<ins>m</ins>" for `-PL`
 
 ## Section practice
 
@@ -100,9 +100,9 @@ This section's practice material also includes some "-ft" words like "loft" and 
 
 # Right hand mp, th, and lk
 
-* `*PL` is "-mp" as in "bu**mp**"
-* `*T` is "-th" as in "pa**th**"
-* `*LG` is "-lk" as in "ca**lc**"
+* `*PL` is "-mp" as in "bu<ins>mp</ins>"
+* `*T` is "-th" as in "pa<ins>th</ins>"
+* `*LG` is "-lk" as in "ca<ins>lc</ins>"
 
 ![](img/9-mp-th-lk.png)
 

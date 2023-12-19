@@ -25,10 +25,10 @@ You should be pretty familiar with the steno layout and you should also understa
 
 We've already learned a few orthographic chords like `AU` and `AO` whose usages don't depend completely on phonetics. There are also a few left hand consonant chords that behave the same way.
 
-* "ph" as in "**ph**ase" is written with `TP*`
-* "wr" as in "**wr**ite" is written with `WR`
-* "ch" as in "**ch**ord" is written with `KH`
-* "wh" as in "**wh**en" is written with `WH`
+* "ph" as in "<ins>ph</ins>ase" is written with `TP*`
+* "wr" as in "<ins>wr</ins>ite" is written with `WR`
+* "ch" as in "<ins>ch</ins>ord" is written with `KH`
+* "wh" as in "<ins>wh</ins>en" is written with `WH`
 
 All of these except `TP*` are pretty intuitive as their steno keys match the spelling that they represent.
 

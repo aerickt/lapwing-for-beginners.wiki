@@ -22,9 +22,9 @@ Remember to take breaks!
 
 # Left hand f, q, and m
 
-* `TP` is "f" as in "**f**ad"
-* `KW` is "q" as in "**q**uit"
-* `PH` is "m" as in "**m**od"
+* `TP` is "f" as in "<ins>f</ins>ad"
+* `KW` is "q" as in "<ins>q</ins>uit"
+* `PH` is "m" as in "<ins>m</ins>od"
 
 ![](img/6-fqm.png)
 
@@ -51,8 +51,8 @@ If `PH` was "f", you couldn't combine this with `HR`; you would have to overlap 
    * `KW` is the bottom row pressed by the ring and middle fingers
    * `PH` is the top row pressed by the middle and index fingers
 2. Think "FQM" in steno order (top to bottom, left to right!)
-   * **f**ully **q**ualified **m**ountain
-   * **f**irst **q**uill **m**ade
+   * <ins>f</ins>ully <ins>q</ins>ualified <ins>m</ins>ountain
+   * <ins>f</ins>irst <ins>q</ins>uill <ins>m</ins>ade
 
 ## Section practice
 
@@ -60,12 +60,12 @@ If `PH` was "f", you couldn't combine this with `HR`; you would have to overlap 
 
 # Left hand g, n, and y
 
-* `TKPW` is "g" as in "**g**et"
+* `TKPW` is "g" as in "<ins>g</ins>et"
 
 > NOTE: `TKPW` is only used for the "hard g" sound. For example, the word "gel" would not use `TKPW` as the initial consonant is not a "hard g".
 
-* `TPH` is "n" as in "**n**ot"
-* `KWR*` is "y" as in "**y**et"
+* `TPH` is "n" as in "<ins>n</ins>ot"
+* `KWR*` is "y" as in "<ins>y</ins>et"
   * `KWR` is pressed using the left hand ring, middle, and index fingers
   * The asterisk key `*` can be pressed using the right hand index finger or the left hand index finger (latter recommended in this chord)
 
@@ -109,7 +109,7 @@ If `PH` was "f", you couldn't combine this with `HR`; you would have to overlap 
 > Feel free to come up with your own or even suggest some!
 
 1. The "z" sound is similar to the "s" sound and thus they only differ in the asterisk key
-2. The chemical element strontium (symbol **Sr**) is not **v**anadium
+2. The chemical element strontium (symbol <ins>Sr</ins>) is not <ins>v</ins>anadium
 3. `SKWR` is just the bottom row of the left hand
 
 ## Examples

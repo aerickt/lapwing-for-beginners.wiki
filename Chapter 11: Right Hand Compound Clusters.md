@@ -26,12 +26,12 @@ So far, we have been looking at single sounds that make up single syllable words
 
 # Right hand shun, kshun, and x
 
-* `-GS` is "-shun" as in "o**cean**"
+* `-GS` is "-shun" as in "o<ins>cean</ins>"
 * `-BGS` represents two sounds:
-  - "-x" as in "ta**x**"
-  - "-kshun" as in in "fri**ction**"
+  - "-x" as in "ta<ins>x</ins>"
+  - "-kshun" as in in "fri<ins>ction</ins>"
 
-> NOTE: `-BGS` often conflicts with "-x". For example, "a**x**e" vs action and "tra**cks**" vs traction. The "-x" sound is given higher priority and so the "-kshun" outline is asterisked in these situations. Thus, to write the word "action" and "traction" you would write `A*BGS` and `TRA*BGS`.
+> NOTE: `-BGS` often conflicts with "-x". For example, "a<ins>x</ins>e" vs action and "tra<ins>cks</ins>" vs traction. The "-x" sound is given higher priority and so the "-kshun" outline is asterisked in these situations. Thus, to write the word "action" and "traction" you would write `A*BGS` and `TRA*BGS`.
 
 ![](img/11-shun-kshun.png)
 
@@ -47,7 +47,7 @@ So far, we have been looking at single sounds that make up single syllable words
 
 > Feel free to come up with your own or even suggest some!
 
-1. "mu**gs** in the o**cean**"
+1. "mu<ins>gs</ins> in the o<ins>cean</ins>"
 2. `-BGS` as the "-x" chord is simply just the combination of the "-k" chord `-BG` and the `-S` key
 3. `-BGS` as the "-kshun" chord overlaps with the "-k" chord `-BG` and the "-shun" chord `-GS`
 
@@ -57,8 +57,8 @@ So far, we have been looking at single sounds that make up single syllable words
 
 # Right hand ment and let
 
-* `-PLT` is "-ment" as in "mo**ment**"
-* `-LT` is "-let" as in "scar**let**"
+* `-PLT` is "-ment" as in "mo<ins>ment</ins>"
+* `-LT` is "-let" as in "scar<ins>let</ins>"
 
 ![](img/11-ment-let.png)
 
@@ -84,10 +84,10 @@ Unfortunately, there is not a lot of practice material for single stroke words c
 # Right hand bl and bility
 
 * `-BL` represents several different sounds:
-   - "-bl" as in "dou**bl**e"
-   - "-abl" as in "pli**abl**e"
-   - "-ibl" as in "poss**ibl**e"
-   - "-b_l" as in "glo**bal**", "mo**bil**e", "la**bel**"
+   - "-bl" as in "dou<ins>bl</ins>e"
+   - "-abl" as in "pli<ins>abl</ins>e"
+   - "-ibl" as in "poss<ins>ibl</ins>e"
+   - "-b_l" as in "glo<ins>bal</ins>", "mo<ins>bil</ins>e", "la<ins>bel</ins>"
 
 All these sounds are similar to one another in that they all contain "bl" and optionally an **unstressed vowel**. This refers to a vowel that isn't emphasized. Think about how you would say the phrase "lay bell" versus the word "label". In the first case, the "e" is emphasized while in the second case, it is not.
 

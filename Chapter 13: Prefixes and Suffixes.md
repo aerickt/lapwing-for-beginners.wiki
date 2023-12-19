@@ -16,7 +16,7 @@ Remember to take breaks!
 * [Words with -ar, -or, -er, and -al suffixes drill](practice/13-ar-or-er-al.txt)
 * [Right hand ment and let words](practice/11-rh-ment-and-let.txt)
 * [Right hand bl words drill](practice/11-rh-bl.txt)
-* [Right hand kwr suffix words drill](#practice/13-rh-kwr.txt)
+* [Right hand kwr suffix words drill](practice/13-rh-kwr.txt)
 * [Right hand *bility words drill](practice/13-rh-bility.txt)
 * [Chapter 13 test](practice/13-test.txt)
 
@@ -43,25 +43,25 @@ Most prefix strokes are fairly intuitive and take precedence when they conflict 
 ## Common Prefix Strokes
 
 * a- `A`
-  - As in "**a**bout" `A/PWOUT`
+  - As in "<ins>a</ins>bout" `A/PWOUT`
 * co- `KOE`
-  - As in "**co**star" `KOE/STAR`
+  - As in "<ins>co</ins>star" `KOE/STAR`
 * de- `TKAOE`
-  - As in "**de**plane" `TKAOE/PHRAEPB`
+  - As in "<ins>de</ins>plane" `TKAOE/PHRAEPB`
 * for- `TPOR`
-  - As in "**for**go" `TPOR/TKPWOE`
+  - As in "<ins>for</ins>go" `TPOR/TKPWOE`
 * in- `EUPB`
-  - As in "**in**fix" `EUPB/TPEUBGS`
+  - As in "<ins>in</ins>fix" `EUPB/TPEUBGS`
 * mis- `PHEUS`
-  - As in "**mis**take" `PHEUS/TAEUBG`
+  - As in "<ins>mis</ins>take" `PHEUS/TAEUBG`
 * non- `TPHOPB`
-  - As in "**non**stop" `TPHOPB/STOP`
+  - As in "<ins>non</ins>stop" `TPHOPB/STOP`
 * pro- `PROE`
-  - As in "**pro**tip" `PROE/TEUP`
+  - As in "<ins>pro</ins>tip" `PROE/TEUP`
 * re- `RAOE`
-  - As in "**re**take" `RAOE/TAEUBG`
+  - As in "<ins>re</ins>take" `RAOE/TAEUBG`
 * sub- `SUB`
-  - As in "**sub**way" `SUB/WAEU`
+  - As in "<ins>sub</ins>way" `SUB/WAEU`
 
 ## Prefix usage
 
@@ -318,7 +318,7 @@ The `KWR` chord has many uses in Lapwing theory, including being used in many su
 
 In some of the examples and drills you have been doing so far, you may have been wondering about the odd spelling quirks associated with these suffixes.
 
-For example, "purist" was listed in one of the examples above as `PWAOUR/KWREUFT`, but the root word is really spelled "pur**e**" with an "e" at the end.
+For example, "purist" was listed in one of the examples above as `PWAOUR/KWREUFT`, but the root word is really spelled "pur<ins>e</ins>" with an "e" at the end.
 
 Here are some other examples where adding a suffix to a root word changes its spelling:
 
