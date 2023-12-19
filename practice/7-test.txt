@@ -307,3 +307,4 @@ oaf	OEF
 oat	OET
 our	OUR
 owl	OUL
+faze	TPAEUZ

@@ -134,3 +134,4 @@ ape	AEUP
 ail	AEUL
 ace	AEUS
 aid	AEUD
+faze	TPAEUZ

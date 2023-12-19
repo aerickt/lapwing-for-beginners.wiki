@@ -13,7 +13,6 @@ data	TKAET
 flare	TPHRAER
 fare	TPAER
 feat	TPAET
-faze	TPAEZ
 tear	TAER
 tale	TAEL
 cheap	KHAEP
