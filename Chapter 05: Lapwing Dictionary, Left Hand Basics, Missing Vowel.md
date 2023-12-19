@@ -45,11 +45,11 @@ You may also download the [uk-additions dictionary](https://raw.githubuserconten
 
 ## Relocate the number key
 
-On professional steno machines, there is a long key that runs at the very top of the steno layout (called the number bar). It is in a somewhat awkward location, but for most mainstream steno theories, it doesn't matter; it is only used for writing numbers. There are also two `S` keys on the left which both serve the same function.
+On professional steno machines, there is a long key that runs at the very top of the steno layout (called the number bar). It is in a somewhat awkward location, but for most mainstream steno theories, it doesn't matter; it is only used for writing numbers.
 
 ![](img/5-professional-machines.png)
 
-However, Lapwing theory uses the number key quite extensively (especially in proper nouns) and therefore puts it in a more convenient location. Lapwing removes one of the redundant `S` keys and replaces it with the number key.
+However, Lapwing theory uses the number key quite extensively (especially in proper nouns) and therefore puts it in a more convenient location. Lapwing removes one of the redundant `S` keys on the left and replaces it with the number key.
 
 ![](img/5-top-s-number.png)
 
