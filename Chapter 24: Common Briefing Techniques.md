@@ -126,16 +126,56 @@ Folding suffix keys was introduced in chapter 14, but there are also other keys 
 
 ## E-folding
 
-When folding the `E` key, you can add a "long e" /i/ vowel to the end of the stroke.
+By inserting the `E` key into a vowel chord (called "folding"), you can add a "long e" /i/ vowel to the end of the stroke. This is typically only used for short vowel (`A`, `O`, and `U`) and is only valid if the resulting outline isn't already defined as a separate translation.
+
+## `AE`
+
+This chord can be equivalent to `...A_/KWREU` as in:
+
+- happy `HAEP`
 
 ### `KAEL`
 
-This stroke represents the same sound as `KAL/KWREU`.
+Equivalent outlines: `KAL/KWREU` or `...EU/KAL/KWREU`.
 
-- 
+- numerically `TPHAOU/PHER/KAEL`
+- symbolically `SEUPL/PWOL/KAEL`
 
 ### `AER`
 
+Equivalent outline: `...AEUR/KWREU`
+
+- carry `KAER`
+
 ### `EBL`
 
+Equivalent outline: `-BL/KWREU`
+
+- crumbly `KRUPL/EBL`
+- humbly `HUPL/EBL`
+ 	
 ### `EFL`
+
+This stroke is equivalent to `-FL/KWREU`
+
+- carefully `KAEUR/EFL`
+- dreadfully `TKRED/EFL`
+
+## L-folding
+
+Folding `-L` can add the "-ly" suffix to the end of a word.
+
+### Examples:
+
+- mostly `PHOEFLT`
+- partly `PARLT`
+- poorly `PAORL`
+
+## T-folding
+
+Folding `-T` can add the "-ity" or "-ty" clusters to the end of a word.
+
+### Examples:
+
+- porosity `POR/KWROFT`
+- 
