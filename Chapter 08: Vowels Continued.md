@@ -42,7 +42,7 @@ Throughout this page, you will see the word "conflict" be thrown around a lot. S
 
 * `AOE` is the "long e" sound as in "b<ins>ee</ins>t"
   - /i/
-* `AOER` is the sound as in "t<ins>ier</ins>"
+* `AOER` is the sound as in "p<ins>eer</ins>"
   - /ɪər/
 
 ## Examples
