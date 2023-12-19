@@ -120,10 +120,10 @@ The words "purr" and "rub" have phonetically different vowels and yet still use 
 
 This is not limited to the `U` vowel; for example, we see this in:
 
-* `AR` as in "c**ar**"
-* `TOR` as in "t**or**e"
-* `ER` as in "p**er**"
-* `UR` as in "p**urr**"
+* `AR` as in "c<ins>ar</ins>"
+* `TOR` as in "t<ins>or</ins>e"
+* `ER` as in "p<ins>er</ins>"
+* `UR` as in "p<ins>urr</ins>"
 
 Remember that with short vowels, we care more about their spelling and not so much about how they are pronounced (rule 1 above). We essentially treat the `-R` as a consonant even though its inclusion with a vowel key subtly changes the sound.
 
@@ -147,7 +147,7 @@ Sounds you make on the layout are supposed to follow this order.
 
 Therefore, the only correct way to write the word "car" would be  `KAR`.
 
-#ST<ins>**K**</ins>PWHR<ins>**A**</ins>OEUF<ins>**R**</ins>PBLGTSDZ
+#ST<ins>K</ins>PWHR<ins>A</ins>OEUF<ins>R</ins>PBLGTSDZ
 
 The following would be incorrect:
 
@@ -165,10 +165,10 @@ Here are some examples of single syllable words that you cannot write in one str
 
 * trust
    - Closest would be `TRUTS`
-   - #S<ins>**T**</ins>KPWH<ins>**R**</ins>AO*E<ins>**U**</ins>PBLG<ins>**TS**</ins>DZ
+   - #S<ins>T</ins>KPWH<ins>R</ins>AO*E<ins>U</ins>PBLG<ins>TS</ins>DZ
 * turf
    - Closest would be `TUFR`
-   - #S<ins>**T**</ins>KPWHRAO*E<ins>**UFR**</ins>PBLGTSDZ
+   - #S<ins>T</ins>KPWHRAO*E<ins>UFR</ins>PBLGTSDZ
 
 Try to convince yourself that you cannot write these words in one stroke, despite the fact that all the sounds can be found on the layout (refer to the diagram above to see this more visually). Do not worry about how to actually write these words right now—you will later learn theory that covers these situations.
 
@@ -176,15 +176,15 @@ Try to convince yourself that you cannot write these words in one stroke, despit
 
 Before even learning some of the more complicated chords, there are some sounds on the left hand that can be combined together quite intuitively.
 
-* `ST` as in "**st**op"
-* `SK` as in "**sc**ar"
-* `SP` as in "**sp**ot"
-* `SH` as in "**sh**op"
-* `TH` as in "**th**ug"
-* `TR` as in "**tr**ap"
-* `KH` as in "**ch**ug"
-* `KR` as in "**cr**op"
-* `PR` as in "**pr**at"
+* `ST` as in "<ins>st</ins>op"
+* `SK` as in "<ins>sc</ins>ar"
+* `SP` as in "<ins>sp</ins>ot"
+* `SH` as in "<ins>sh</ins>op"
+* `TH` as in "<ins>th</ins>ug"
+* `TR` as in "<ins>tr</ins>ap"
+* `KH` as in "<ins>ch</ins>ug"
+* `KR` as in "<ins>cr</ins>op"
+* `PR` as in "<ins>pr</ins>at"
 
 > `KH` for "ch" might not be immediately obvious, but just remember that `K` is used for the "hard c" sound. Thus, if you accept that `K` can represent the letter "c", then combining it with the `H` key makes some sense.
 
@@ -213,9 +213,9 @@ There are 5 short vowels, and you may have noticed that there is no "I" key. It'
 
 # Left hand d, b, and l
 
-* `TK` is "d" as in "**d**ab"
-* `PW` is "b" as in "**b**ot"
-* `HR` is "l" as in "**l**et"
+* `TK` is "d" as in "<ins>d</ins>ab"
+* `PW` is "b" as in "<ins>b</ins>ot"
+* `HR` is "l" as in "<ins>l</ins>et"
 
 ![](img/5-dbl.png)
 
@@ -235,10 +235,10 @@ There are 5 short vowels, and you may have noticed that there is no "I" key. It'
    * `PW` is pressed by the left hand middle finger
    * `HR` is pressed by the left hand index finger
 2. Think "DBL"
-   * **d**ou**bl**e (these are *double* keys)
+   * <ins>d</ins>ou<ins>bl</ins>e (these are *double* keys)
      * From [Art of Chording](https://www.artofchording.com)
-   * **d**eci**b**e**l**
-   * **d**ata**b**ase **l**over
+   * <ins>d</ins>eci<ins>b</ins>e<ins>l</ins>
+   * <ins>d</ins>ata<ins>b</ins>ase <ins>l</ins>over
 
 ## Section practice
 [Single syllable dbl words](practice/5-single-syllable-dbl.txt)
