@@ -44,17 +44,6 @@ These are the following such cases to memorize or at least note:
 4. Similarly, the word "mourn" can only be written as `PHAOURPB`.
 5. The word "soul" can be written `SO*EL` or `SOUL`.
 
-## UK spellings
-
-`OU` does have a use in disambiguating between British and American spellings. For example:
-
-* `KO/HROR` color
-* `KO/HROUR` colour
-* `HAR/PWOR` harbor
-* `HAR/PWOUR` harbour
-
-This is especially used in the `lapwing-uk-additions.json` dictionary discussed next chapter.
-
 # `W` for glides
 
 For some words, using `W` for a glide might be closer phonetically:
