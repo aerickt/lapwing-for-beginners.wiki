@@ -40,9 +40,9 @@ This way, you can learn the words by simply reading the hints provided. If you c
 
 
 ## Practice material
-[Discover briefs](#practice/16-briefs.txt)
+[Discover briefs](practice/16-briefs.txt)
 
-[Discover all 200 words](#practice/16-test.txt)
+[Discover all 200 words](practice/16-test.txt)
 
 # 1–50
 
