@@ -147,7 +147,7 @@ Sounds you make on the layout are supposed to follow this order.
 
 Therefore, the only correct way to write the word "car" would be  `KAR`.
 
-#ST**K**PWHR**A**OEUF**R**PBLGTSDZ
+#ST<ins>**K**</ins>PWHR<ins>**A**</ins>OEUF<ins>**R**</ins>PBLGTSDZ
 
 The following would be incorrect:
 
@@ -165,10 +165,10 @@ Here are some examples of single syllable words that you cannot write in one str
 
 * trust
    - Closest would be `TRUTS`
-   - #S**T**KPWH**R**AO*E**U**PBLG**TS**DZ
+   - #S<ins>**T**</ins>KPWH<ins>**R**</ins>AO*E<ins>**U**</ins>PBLG<ins>**TS**</ins>DZ
 * turf
    - Closest would be `TUFR`
-   - #S**T**KPWHRAO*E**UFR**PBLGTSDZ
+   - #S<ins>**T**</ins>KPWHRAO*E<ins>**UFR**</ins>PBLGTSDZ
 
 Try to convince yourself that you cannot write these words in one stroke, despite the fact that all the sounds can be found on the layout (refer to the diagram above to see this more visually). Do not worry about how to actually write these words right now—you will later learn theory that covers these situations.
 
