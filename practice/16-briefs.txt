@@ -1,4 +1,5 @@
 is	S
+sentence	 STEPBS
 ask	SK
 and	SKP
 have	SR
