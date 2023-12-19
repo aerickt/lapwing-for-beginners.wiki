@@ -78,16 +78,16 @@ Here are some of the briefs I used in the last paragraph:
 
 | Translation | Brief | Mnemonic |
 | ---- | ---- | ---- |
-| personal | `PERPBL` | **per**so**n**a**l** |
+| personal | `PERPBL` | <ins>per</ins>so<ins>n</ins>a<ins>l</ins> |
 | I think | `SWR-PBG` | Uses Jeff's phrasing |
 | whenever | `WH-FR` | The briefs of "when" +  "ever" |
 | you | `U` |  |
 | that is | `THAS` | |
 | this | `TH` | |
-| into | `TPHAO` | **in**t**o** |
-| requiring | `RAOEUR/-G` | **r**equ**ir**ing |
+| into | `TPHAO` | <ins>in</ins>t<ins>o</ins> |
+| requiring | `RAOEUR/-G` | <ins>r</ins>equ<ins>ir</ins>ing |
 | finger | `TPEURPBG` | `-R` folding |
-| syllable | `SEUBL` | **sy**lla**bl**e |
+| syllable | `SEUBL` | <ins>sy</ins>lla<ins>bl</ins>e |
 
 Many of these might seem quite arbitrary, but that's only because the you have not learned some of the techniques yet! Also, the process of memorizing briefs is quite a lot easier than you might think. Compared to, say, learning vocabulary of another language, learning briefs is much easier.
 
