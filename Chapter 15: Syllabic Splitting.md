@@ -81,6 +81,7 @@ Full outline: `TKE/PEPBD/KWREPBT`
 
 * compromise `KOPL/PRO/PHAOEUS` or `KO*PL/RO/PHAOEUS`
 * dispatcher `TKEUS/PAFP/*ER`
+* hubris `HAOU/PWREUS`
 * inadvertent `EUPB/AD/SRER/TEPBT`
 * ludicrous `HRAOU/TKEU/KRUS`
 * occasion `OE/KAEUGS`
