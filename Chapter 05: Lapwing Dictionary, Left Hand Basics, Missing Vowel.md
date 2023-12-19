@@ -43,9 +43,17 @@ You may also download the [uk-additions dictionary](https://raw.githubuserconten
 
  > Note that lapwing is unfortunately North American centric and this dictionary does not do a great job at accounting for pronunciation differences, nor does it prioritize British spellings. This combination of the base dictionary and the UK additions is a good compromise for those who use both spellings frequently (for example, Canadians and Australians).
 
-## Change the top `S` key to the number key
+## Relocate the number key
 
-In the main window of Plover, go to configure → machine.
+On professional steno machines, there is a long key that runs at the very top of the steno layout (called the number bar). It is in a somewhat awkward location, but for most mainstream steno theories, it doesn't matter; it is only used for writing numbers.
+
+![](img/5-professional-machines.png)
+
+However, Lapwing theory uses the number key quite extensively (especially in proper nouns), and therefore puts it in a more convenient location above the left `S` key.
+
+![](img/5-top-s-number.png)
+
+This key is not configured by default, so you will have to change it yourself. In the main window of Plover, go to configure → machine.
 
 Scroll down to the keymap, and change either `S1` or `q` to `#` depending on whether you are using Gemini PR or keyboard as the machine.
 
