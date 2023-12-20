@@ -69,9 +69,9 @@ Words spelled with "ise" can be written by using `-S` instead of `-Z`.
 Words spelled with "oe" can be written using `OE` regardless of pronunciation.
 
 ## Examples
-* edoema `AOE/TKOE/PHA`
+* oedema `OE/TKE/PHA`
 * foetus `TPOE/TUS`
-* homoeopath `HOEPL/KWROE/PA*T`
+* homoeopathy `HOEPL/KWROE/PATH/KWREU`
 * oestrogen `OES/TROE/SKWREPB`
 
 ### ou spellings
