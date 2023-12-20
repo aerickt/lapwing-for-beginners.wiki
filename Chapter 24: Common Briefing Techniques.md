@@ -1,3 +1,5 @@
+**Chapter 24 of 24**
+
 # Introduction
 
 While the techniques listed in this page are utilized a lot in Lapwing theory, you may find some briefs missing from the default dictionary. In these cases, feel free to add them to your own personal dictionary. It's also important to note that briefing techniques are often a lot more hairy than core theory principles you have learned so far, and thus you may run into conflicts with other words when trying to use these techniques. It's up to you to decide how to resolve these conflicts.

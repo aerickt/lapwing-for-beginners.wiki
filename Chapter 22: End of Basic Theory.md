@@ -1,3 +1,5 @@
+**Chapter 22 of 24**
+
 # End of basic theory!
 
 Congratulations on making it this far! If your goal was to be able to write English text with steno, you've certainly achieved it!

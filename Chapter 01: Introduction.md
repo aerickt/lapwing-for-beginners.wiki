@@ -1,3 +1,5 @@
+**Chapter 01 of 24**
+
 > This series is work in progress!
 
 So you want to learn stenography! It's a very long road ahead, but I do hope this series will help guide you along the way. Thanks to Plover and the efforts from the Open Steno Project, stenography is no longer only available to aspiring professional court reporters and captioners; though, that route is certainly open and [has been travelled before](https://stanographer.com/)!

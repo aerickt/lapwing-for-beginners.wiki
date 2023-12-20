@@ -1,3 +1,5 @@
+**Chapter 12 of 24**
+
 # Recommended pace
 
 **Recommended time to spend on this chapter: <1 day.**

@@ -1,3 +1,5 @@
+**Chapter 11 of 24**
+
 # Recommended pace
 
 **Recommended time to spend on this chapter: 2–5 days.**

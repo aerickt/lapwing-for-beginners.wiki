@@ -1,3 +1,5 @@
+**Chapter 04 of 24**
+
 # Recommended pace
 
 **Recommended time to spend on this chapter: 5–9 days**

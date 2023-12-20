@@ -1,3 +1,5 @@
+**Chapter 03 of 24**
+
 # Steno is difficult
 
 Before starting to learn steno, it is important to know that it is not something that can be easily picked up within a week. Personally, it took me about 3 months to achieve a consistent 30 WPM speed. While not nearly as difficult as learning a new language, the difficulty is definitely comparable to learning a musical instrument—I definitely agree with this as an individual who has learned several instruments in the past. Learning steno takes a lot of practice and a lot of patience. You should not be expecting to double your typing speed in a few months.
