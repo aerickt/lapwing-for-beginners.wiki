@@ -62,7 +62,6 @@ quite	KWAOEUT
 chive	KHAOEUF
 chile	KHAOEUL
 chide	KHAOEUD
-cite	KRAOEUT
 cried	KRAOEUD
 kite	KAOEUT
 blight	PWHRAOEUT
