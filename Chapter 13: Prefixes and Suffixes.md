@@ -15,7 +15,7 @@ Remember to take breaks!
 # Useful links
 
 * [Words with -y and -ly suffixes drill](practice/13-eu.txt)
-* [Words with -ar, -or, -er, and -al suffixes drill](practice/13-ar-or-er-al.txt)
+* [Words with -ar, -or, and -er suffixes drill](practice/13-ar-or-er.txt)
 * [Right hand ment and let words](practice/11-rh-ment-and-let.txt)
 * [Right hand bl words drill](practice/11-rh-bl.txt)
 * [Right hand kwr suffix words drill](practice/13-rh-kwr.txt)
@@ -130,14 +130,13 @@ Since this only contains two suffixes, it's recommended that you don't spend too
 
 ## `*` suffixes
 
-The following suffixes all contain a single vowel key, an asterisk, and the `-R` key.
+The following suffixes all contain a single vowel key, an asterisk, and the `-R`.
 
 | Stroke | Suffix | Example outline | Example translation |
 | ------ | -------| --------------- | ------------------- |
 | `A*R` | `{^ar}` | `KREL/A*R` | cellar |
 | `O*R` | `{^or}` | `ABGT/O*R` | actor |
 | `*ER` | `{^er}` | `TAOEFP/*ER` | teacher |
-| `A*L` | `{^al}`  | `SPAOEUPB/A*L`|  spinal |
 
 **Use these suffixes only to modify a root word. Ensure that the root word relates to the full word semantically.**
 
@@ -171,7 +170,7 @@ Do not worry about how to write these words correctly—you will soon learn abou
 
 ### Practice material
 
-[Words with -ar, -or, -er, and -al suffixes drill](practice/13-ar-or-er-al.txt)
+[Words with -ar, -or, and -er suffixes drill](practice/13-ar-or-er.txt)
 
 5–10 minutes is sufficient for this drill.
 
@@ -279,6 +278,7 @@ The `KWR` chord has many uses in Lapwing theory, including being used in many su
 
 | Stroke | Suffix | Example outline | Example translation |
 | ------ | -------| --------------- | ------------------- |
+| `KWRAL` | `{^al}` | `SPAOEUPB/KWRAL` | spinal |
 | `KWRAPBT` | `{^ant}` | `SAOEL/KWRAPBT` | sealant |
 | `KWRAEUGS` | `{^ation}` | `TPHROET/KWRAEUGS` | flotation |
 | `KWRAOEUZ` | `{^ize}` | `PHOEBL/KWRAOEUZ` | mobilize |
