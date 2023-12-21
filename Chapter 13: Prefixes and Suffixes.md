@@ -18,7 +18,7 @@ Remember to take breaks!
 * [Words with -ar, -or, and -er suffixes drill](practice/13-ar-or-er.txt)
 * [Right hand ment and let words](practice/11-rh-ment-and-let.txt)
 * [Right hand bl words drill](practice/11-rh-bl.txt)
-* [Right hand kwr suffix words drill](practice/13-rh-kwr.txt)
+* [Right hand kwr suffix words drill](practice/13-kwr.txt)
 * [Right hand *bility words drill](practice/13-rh-bility.txt)
 * [Chapter 13 test](practice/13-test.txt)
 
@@ -82,7 +82,7 @@ Here is a non-exhaustive list of some alternative prefix strokes:
 * "pro-" `PRO`
 * "re-" `RE`
 
-This chapter covers [looking up prefixes and suffixes](#looking-up-prefixes-and-suffixes) later which is handy for finding these alternative prefix strokes.
+This chapter later covers [looking up prefixes and suffixes](#looking-up-prefixes-and-suffixes) which is handy for finding these alternative prefix strokes.
 
 ## Practice material?
 
@@ -268,13 +268,13 @@ The rest of the examples are not possible to write in one stroke:
 
 You should already be familiar with the other chords from the chapter 11 practice material. If you need a refresher, you can find them here:
 
-[Right hand ment and let words](practice/10-rh-ment-and-let.txt)
+[Right hand ment and let words](practice/11-rh-ment-and-let.txt)
 
 [Right hand bl words drill](practice/11-rh-bl.txt)
 
 ## `KWR` suffixes
 
-The `KWR` chord has many uses in Lapwing theory, including being used in many suffixes. In these cases, think of the `KWR` chord as silent without any kind of associated sound; its job is simply to connect to the previous word. This subsection has many suffix strokes for you to memorize, but they should hopefully be more intuitive as they more closely resemble their phonetic sounds.
+The `KWR` chord has many uses in Lapwing theory, including being used in many suffixes. In these cases, think of the `KWR` chord as silent without any kind of associated sound; its job is simply to connect to the previous word. This subsection has many suffix strokes for you to memorize, but they should hopefully be somewhat intuitive as they resemble their phonetic sounds to some degree.
 
 | Stroke | Suffix | Example outline | Example translation |
 | ------ | -------| --------------- | ------------------- |
@@ -314,7 +314,7 @@ The `KWR` chord has many uses in Lapwing theory, including being used in many su
 
 ### Practice material
 
-[Right hand kwr suffix words drill](#practice/13-rh-kwr.txt)
+[Right hand kwr suffix words drill](#practice/13-kwr.txt)
 
 ## Suffixes and orthography
 
