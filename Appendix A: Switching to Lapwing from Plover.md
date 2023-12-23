@@ -26,6 +26,8 @@ The common wisdom to work around these issues (if you would like to stick with P
 
 However, I disagree with the notion that learners should be doing this right from the start. This is my motivation behind creating Lapwing theory. It is basically "Plover theory but more defined" in that there is always one outline that is correct for a given pronunciation.
 
+I've also gone more into detail about my motivation behind creating Lapwing theory on my [personal website](https://aerick.ca/steno/dictionary-building).
+
 # Lapwing theory
 
 I created the initial Lapwing dictionary in early 2022 and have been refining it since then. So far, it is in a more or less stable state; I only add miscellaneous entries that I come across in my daily computer usage, or remove bad entries that I discover.
@@ -37,7 +39,7 @@ I created the initial Lapwing dictionary in early 2022 and have been refining it
 3. ... you brief quite heavily and have memorized many of those `main.json`.
 	- Lapwing does contain many briefs, but it is still missing quite a few briefs from `main.json`
 4. ... you prefer the flexibility of Plover theory and adapting your dictionary to your writing style.
-5. ... you dislike
+5. ... you dislike the notion of having a single "correct" way to write out a word.
 
 ## Differences
 
