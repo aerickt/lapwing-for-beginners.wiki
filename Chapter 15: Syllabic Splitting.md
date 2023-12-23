@@ -27,7 +27,7 @@ Remember to take breaks!
 In earlier chapters, you learned how and when to use prefix strokes, suffix strokes, and also how to write compound words. Syllabic splitting is the last technique for writing multisyllable words that cannot be written in one stroke. The rules are fairly simple.
 
 1. Determine first if the word can be split using other methods—even just partially
-2. If, after attempting other methods, the remaining word cannot be written with one stroke, you may proceed with syllabic splitting
+2. Once the remaining word cannot be written in one stroke using other methods, proceed with syllabic splitting
 3. Split the word by its syllables so that every stroke after the first begins with a consonant (use `KWR` as a consonant in special circumstances)
 4. Make sure to not double consonants across separate strokes
 5. Split consonant pairs between two strokes, except if one contains an "r" (e.g. br, kr, tr, pr, etc should all be written in the same stroke)
@@ -78,6 +78,15 @@ Full outline: `SEU/PHEU/HRAOE`
 2. Rule 3 again tells us that we must write "depend" as "de/pend".
 
 Full outline: `TKE/PEPBD/KWREPBT`
+
+### ally
+
+1. Split this into "a-" + "lly"; we can do this since the `A` prefix key is a special case.
+2. Write the last stroke as `HRAOEU`
+
+Full outline: `A/HRAOEU`
+
+> NOTE: If we didn't treat `A` as a special prefix (i.e., must only use it when it makes sense semantically), we would use  syllabic splitting. However, syllabic splitting would result in the same outline `A/HRAOEU` anyway.
 
 ### More examples
 
