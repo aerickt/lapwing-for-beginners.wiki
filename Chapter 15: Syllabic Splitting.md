@@ -191,11 +191,9 @@ In the three situations above, only the last one should be new to you.
 
 ### Examples
 * bunion `PWUPB/KWROPB`
-* excessive `EBG/SES/KWREUF`*
+* opinion `OE/PEUPB/KWROPB`
 * onion `OPB/KWROPB`
 * trunnion `TRUPB/KWROPB`
-
-> *also the "-ive" suffix.
 
 ## Between two vowels
 
