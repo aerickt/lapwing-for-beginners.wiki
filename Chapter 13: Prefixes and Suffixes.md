@@ -163,8 +163,6 @@ The following suffixes all contain a single vowel key, an asterisk, and the `-R`
   - `HAOUPL` is not a word
 * mentor `PHEPBT/O*R` ❌
   - "ment" is not the root of "mentor"
-* frugal `TPRAOUG/A*L` ❌
-  - `TPRAOUG` is not a word
 
 Do not worry about how to write these words correctly—you will soon learn about the technique you should instead be using in these scenarios.
 
