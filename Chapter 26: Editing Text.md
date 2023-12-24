@@ -59,6 +59,14 @@ You will have to change around some of the modifiers in the translations for the
 
 ## Modal movement
 
+Moving around a document can be quite tedious especially with such a long starting chord like `#TPH`. Modal dictionaries are like temporary dictionaries that can be turned on and off with regular translation strokes.
+
+With my modal movement dictionary, writing a regular movement stroke will turn the dictionary on. The outlines in this modal dictionary are exactly the same as the default movement strokes, except with the `#TPH` chord removed.
+
+This way, you can write something like `#TPH-R/-P/-G/-B/-R` to move the cursor left, then up, then right, then down, and finally left. To disable the dictionary, you simply write a nonmovement outline, whose translation will be outputted as normal.
+
+These dictionaries require the `plover-modal-dictionary` plugin. You can download my modal dictionary [here](https://github.com/aerickt/steno-dictionaries/blob/main/movement.modal).
+
 ## First-up chord send and chord repeat
 
 # Cutting, pasting, and deleting text
