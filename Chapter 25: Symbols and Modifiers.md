@@ -30,7 +30,7 @@ Emily's symbol dictionary uses a unique starting chord on the left `SKWH`. This 
 
 The right hand determines which symbol to write as well as the repetition. The left hand vowels control the spacing.
 
-![](https://steno.sammdot.ca/emily-symbols.png)
+![](img/25-emily-symbols.png)
 
 So, to write `!!!! ` (space on the right side and next word capitalized) you would use `SKWHO*FRTS`.
 
@@ -52,7 +52,7 @@ Download the dictionary [here](https://github.com/EPLHREU/emily-modifiers/blob/m
 
 [Emily's modifier dictionary](https://github.com/EPLHREU/emily-modifiers/) lets you write any shortcut available on a regular keyboard. It uses `-LTZ` as a right hand ending chord. As this is a very rare chord, we can sure that any outline including this chord does not conflict with any other words. The Ctrl, Shift, Alt, and Super (Windows) keys are pressed with the right index and middle finger and the letter or symbol is pressed with the left hand.
 
-![](https://steno.sammdot.ca/emily-modifiers.png)
+![](img/25-emily-modifiers.png)
 
 To write `Ctrl+Shift+C` you would write `KR-FRLTZ`.
 
