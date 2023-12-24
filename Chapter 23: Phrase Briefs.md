@@ -1,4 +1,4 @@
-**Chapter 23 of 24**
+**Chapter 23 of 26**
 
 # Basic phrase briefs
 

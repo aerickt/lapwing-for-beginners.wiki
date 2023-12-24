@@ -1,4 +1,4 @@
-**Chapter 03 of 24**
+**Chapter 03 of 26**
 
 # Steno is difficult
 

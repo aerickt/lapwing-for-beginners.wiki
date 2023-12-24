@@ -1,4 +1,4 @@
-**Chapter 22 of 24**
+**Chapter 22 of 26**
 
 # End of basic theory!
 

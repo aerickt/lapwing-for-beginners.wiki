@@ -1,4 +1,4 @@
-**Chapter 05 of 24**
+**Chapter 05 of 26**
 
 # Recommended pace
 

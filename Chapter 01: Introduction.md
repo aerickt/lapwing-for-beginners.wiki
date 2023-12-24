@@ -1,4 +1,4 @@
-**Chapter 01 of 24**
+**Chapter 01 of 26**
 
 > This series is work in progress!
 

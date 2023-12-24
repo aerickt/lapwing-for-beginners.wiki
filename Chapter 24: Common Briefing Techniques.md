@@ -1,8 +1,12 @@
-**Chapter 24 of 24**
+**Chapter 24 of 26**
+
+This page is very incomplete.
 
 # Introduction
 
-While the techniques listed in this page are utilized a lot in Lapwing theory, you may find some briefs missing from the default dictionary. In these cases, feel free to add them to your own personal dictionary. It's also important to note that briefing techniques are often a lot more hairy than core theory principles you have learned so far, and thus you may run into conflicts with other words when trying to use these techniques. It's up to you to decide how to resolve these conflicts.
+While the techniques listed in this page are utilized a lot in Lapwing theory, you may find some briefs missing from the default dictionary. In these cases, feel free to add them to your own personal dictionary.
+
+It's also important to note that briefing techniques are often a lot more hairy than core theory principles you have learned so far, and thus you may run into conflicts with other words when trying to use these techniques. It's up to you to decide how to resolve these conflicts. Remember, at this point, you should be making your dictionary yours!
 
 # Dropping unstressed vowels
 
@@ -105,7 +109,9 @@ Sometimes this technique doesn't work for a few reasons. First of all, the outli
 - `PWOUT` for "about" or "bout"
 - `AEURD` for "arid" or "aired"
 
-The other reason this technique won't always work is simply because there aren't enough consonants on the steno layout. For example, in the word "consonant", the (primary) stress is on the first syllable. However, if we were to drop every single vowel, we could not represent the resulting sound on the steno layout; there just aren't enough consonants to encode "consnnt" (without violating steno order). We can, however, write it in two strokes as `KOPBS/TPHAPBT`.
+The other reason this technique won't always work is simply because there aren't enough consonants on the steno layout. For example, in the word "consonant", the (primary) stress is on the first syllable. However, if we were to drop every other vowel, we could not represent the resulting sound on the steno layout; there just aren't enough consonants to encode "consnnt" (without violating steno order). We can, however, write it in two strokes as `KOPBS/TPHAPBT`.
+
+> If you're brave, `KOFPBT` could be a valid outline!
 
 ## Identifying unstressed vowels quickly
 
@@ -179,5 +185,5 @@ Folding `-T` can add the "-ity" or "-ty" clusters to the end of a word.
 
 ### Examples:
 
+- eternity `AOE/TERPBT`
 - porosity `POR/KWROFT`
-- 

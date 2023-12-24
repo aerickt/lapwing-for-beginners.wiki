@@ -1,4 +1,4 @@
-**Chapter 11 of 24**
+**Chapter 11 of 26**
 
 # Recommended pace
 

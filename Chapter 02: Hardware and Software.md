@@ -1,4 +1,4 @@
-**Chapter 02 of 24**
+**Chapter 02 of 26**
 
 Steno is not like alternative keyboard layouts that you simply have to switch to in your operating system's settings. To reach higher speeds than typing, you do need to have specialized hardware. Furthermore, steno requires some sort of engine that translates between the keys you press and the words that are outputted.
 
