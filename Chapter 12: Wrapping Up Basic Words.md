@@ -31,12 +31,9 @@ We've already learned a few orthographic chords like `AU` and `AO` whose usages 
 
 * "ph" as in "<ins>ph</ins>ase" is written with `TP*`
 * "wr" as in "<ins>wr</ins>ite" is written with `WR`
-* "ch" as in "<ins>ch</ins>ord" is written with `KH`
 * "wh" as in "<ins>wh</ins>en" is written with `WH`
 
 All of these except `TP*` are pretty intuitive as their steno keys match the spelling that they represent.
-
-> NOTE: words spelled with "ch" but pronounced as "sh" such as "chauffeur" can be written using `SH` or `KH`. However, the dictionary may not always contain both. If you find an alternative entry missing, fee free to add it to your dictionary!
 
 ## `KR` for "c" in conflicts
 
