@@ -5,7 +5,9 @@
 **Recommended time to spend on this chapter: <1 day.**
 
 1. Read [Miscellaneous orthographic chords](#miscellaneous-orthographic-chords) and complete the drill (**10 minutes**)
-2. Read [When sounds can't follow steno order](#when-sounds-cant-follow-steno-order) (**5 minutes**)
+2. Read [The stroke separator](#the-stroke-separator) (**5 minutes**)
+3. Read [When sounds can't follow steno order](#when-sounds-cant-follow-steno-order) (**5 minutes**)
+4. Read [right hand xt](#right-hand-xt) (**5 minutes**)
 
 Remember to take breaks!
 
@@ -71,9 +73,17 @@ If you encounter a word that has the "y" sound, only use `KWR*` if it is spelled
 
 **It's very recommended that you complete this drill.**
 
+# The stroke separator
+
+So far we have only been looking at single stroke words. We will soon look at words that require multiple strokes to be written. To notate these multistroke outlines, we use the slash character `/` to separate strokes.
+
+For example, to write the outline `TPEUL/-PL`, you would press `TPEUL`, release all the keys, and then press `-PL`.
+
+![](img/12-TPEUL_PL.gif)
+
 # When sounds can't follow steno order
 
-Sometimes, it is impossible to write a single syllable word using in a single stroke. In these cases, write as much as the word as you can in a single stroke, and then complete the rest of the word using a right hand key or chord (see the examples). Note that some right chords are different to their canonical form when using this technique:
+Sometimes, it is impossible to write a single syllable word using in a single stroke. In these cases, write as much as the word as you can in a single stroke, and then complete the rest using the corresponding right hand key or chord that finishes the word. Note that some right chords are different to their canonical form when using this technique:
 
 * To end a word with "-t", use `*T`
 * To end a word with "-f" or "-v", use `*F`
@@ -96,8 +106,17 @@ There will be no practice material for this section, but do keep this technique 
 * peddle `PED/-L`
 * saddle `SAD/-L`
 
-> NOTE: the `/` character in multistroke outlines denote a stroke separator. It's not something you write—it just signifies that everything on one side is a separate stroke to everything on the other side. For example, to write `TPEUL/-PL`, you would simply press `TPEUL`, release all the keys, and then press `-PL`.
+> NOTE: this technique can be found in words that can also be written in one stroke like "list" `HR*EUS`. These alternative multistroke outlines are useful as fallbacks, but it's not recommended you rely on them all the time. One stroke is always a little faster than two, and these multistroke outlines are not guaranteed to be complete in the dictionary.
 
-> NOTE: this technique can be found in words that can also be written in one stroke like "list" `HR*EUS`. These alternative outlines made of multiple strokes are useful as fallbacks, but it's not recommended you rely on them all the time. One stroke is always a little faster than two, and these multistroke outlines are not guaranteed to be complete.
+# Right hand xt
+
+* `-GT` is "-xt" as in te<ins>xt</ins>
+
+There are only a handful of words in English that end in "-xt" and only two that are one syllable long in the Lapwing dictionary. You can pretty much just memorize these as briefs.
+
+## Examples
+
+* text `TEGT`
+* next `TPHEGT`
 
 # No test this chapter!
