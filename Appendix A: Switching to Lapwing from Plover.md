@@ -41,6 +41,12 @@ I created the initial Lapwing dictionary in early 2022 and have been refining it
 4. ... you prefer the flexibility of Plover theory and adapting your dictionary to your writing style.
 5. ... you dislike the notion of having a single "correct" way to write out a word.
 
+### Using both `main.json` and `lapwing-base.json`
+
+Some recommend using both `main.json` and `lapwing-base.json` in their dictionary stack. This is a great way to slowly teach yourself Lapwing without giving up all your progress on stock Plover. If you've memorized briefs in `main.json` that aren't in Lapwing, this is also a great way to address this issue should you wish to incorporate aspects of Lapwing theory.
+
+However, compound words in `main.json` are quite haphazard, so some users recommend using a derivative of `main.json` with these removed. You can download this dictionary [here](https://cdn.discordapp.com/attachments/1034561356361367683/1189880098082525245/main-without-compounds.json). Just make sure to keep `lapwing-base.json` at a higher priority.
+
 ## Differences
 
 To switch to Lapwing theory from Plover theory, you do not necessarily need to work through every single chapter in Lapwing for Beginners. Below is a comprehensive list of all the differences between Plover theory and Lapwing theory as well as the relevant chapters you should read. You can assume anything not listed to be equivalent to Plover theory.
