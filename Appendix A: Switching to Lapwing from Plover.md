@@ -4,7 +4,7 @@ If you have learned Plover theory and are considering switching to Lapwing, have
 
 Plover theory is a perfectly capable theory. After all, Mirabai Knight, the founder of the Open Steno Project, uses it in her professional work as a stenocaptioner. She has graciously provided her own dictionary (`main.json`) for us hobbyists to use. As with all professional stenographers, she built this dictionary entirely by herself, having added every single entry over several years.
 
-However, everyone writes differently. In fact, no two stenographers' dictionaries are ever the same. Many of the entries in `main.json` are simply what made sense to Mirabai at the time. They do not always follow systematic and rigorous rules. In fact, Plover theory itself is not very well defined in some areas; to illustrate this, have a look at all the ways to write "monotonous" in `main.json`:
+However, everyone writes differently. In fact, no two stenographers' dictionaries are ever the same. Many of the entries in `main.json` are simply what made sense to Mirabai at the time. They do not always follow systematic and rigorous rules. Plover theory itself is not very well defined in some areas; to illustrate this, have a look at all the ways to write "monotonous" in `main.json`:
 
 ```
 "PHO/TPHOT/TPHOUS": "monotonous",
