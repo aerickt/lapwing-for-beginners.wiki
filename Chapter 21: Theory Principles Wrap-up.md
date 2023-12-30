@@ -227,10 +227,10 @@ These are some examples:
 
 | Prefix/word | Prefix Outline | Word outline |
 | ---- | ---- | ---- |
-| on | `OPB` | `O*PB` |
 | auto | `AU/TOE` | `AU/TO*E` |
 | intro | `EUPB/TROE` | `EUPB/TRO*E` |
-| over |`OE/SRER` or `OEFR` | `OE/SR*ER` or `O*EFR`|
+| on | `OPB` | `O*PB` |
+| over | `OE/SRER` or `OEFR` | `OE/SR*ER` or `O*EFR`|
 | under | `UPB/TKER` | `UPB/TK*ER` |
 
 ## Special conflicts
