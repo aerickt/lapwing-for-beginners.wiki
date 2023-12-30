@@ -51,9 +51,9 @@ However, compound words in `main.json` are quite haphazard, so some users recomm
 
 ## Differences
 
-To switch to Lapwing theory from Plover theory, you do not necessarily need to work through every single chapter in Lapwing for Beginners. Below is a comprehensive list of all the differences between Plover theory and Lapwing theory as well as the relevant chapters you should read. You can assume anything not listed to be equivalent to Plover theory.
+To switch to Lapwing theory from Plover theory, you do not necessarily need to work through every single chapter in Lapwing for Beginners. Below is a summary of the differences between Plover and Lapwing. The relevant chapters are also linked, and it is recommended you read these complete the exercises. You can assume anything not listed to be equivalent to Plover theory.
 
-If you would still like to switch to Lapwing theory, I recommend reading through this entire section before finally deciding if trying it out is for you.
+If you would still like to switch to Lapwing theory, I recommend reading through this entire section (and skimming the linked chapters) before finally deciding if trying it out is for you.
 
 ### Top S number key
 
@@ -69,56 +69,87 @@ Please see [chapter 5](https://github.com/aerickt/lapwing-for-beginners/wiki/Cha
 
 Use `KWR*` for the initial "y" consonant.
 
-Please see [chapter 6](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-06:-Left-Hand-Consonants-Continued#left-hand-g-n-and-y) for practice.
-
-#### Examples
 - yes `KWR*ES`
 - yurt `KWR*URT`
+
+Please see [chapter 6](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-06:-Left-Hand-Consonants-Continued#left-hand-g-n-and-y) for practice.
 
 ### `TP*` for ph
 
 Use `TP*` for the initial "ph" consonant.
 
-#### Examples
 - phone `TPO*EPB`
+- photo `TPO*E/TOE`
+
+### `WR` for wr
+
+Use `WR` for the initial "wr" consonant.
+
+- wrap `WRAP`
+- write `WRAOEUT`
+
+### `WH` for wh
+
+Use `WH` for the initial "wh-" consonant.
+
+- when `WHEPB`
+- white `WHAOEUT`
 
 ### Usage of `AU`
 
-The `AU` vowel has the same sound as `O` as in "bot", but is used in words that are not spelled with a single o.
+The `AU` vowel has the same sound as `O` as in "b<ins>o</ins>t", but is used in words that are not spelled with a single o.
 
-Please see [chapter 8](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-08:-Vowels-Continued#au) for practice.
-
-#### Examples
 - bought `PWAUT`
 - watt `WAUT`
 
+Please see [chapter 8](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-08:-Vowels-Continued#au) for practice.
+
 ### `*PL` for mp
 
-Unlike Plover theory, Lapwing exclusively uses `*PL` for the ending mp sound.
+Unlike Plover theory, Lapwing exclusively uses `*PL` for the ending "-mp" sound.
 
-#### Examples
 - bump `PW*UPL`
 - lamp `HRA*PL`
 
+Please see [chapter 9](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-09:-Right-Hand-Chords#right-hand-mp-th-and-lk) for practice.
+
 ### `-PLT` for ment
 
-Use `-PLT` as a compound cluster for ment.
+Use `-PLT` as a compound cluster for "-ment".
 
-#### Examples
 - garment `TKPWARPLT`
 - torment `TORPLT`
 
+Please see [chapter 11](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-11:-Right-Hand-Compound-Clusters#right-hand-ment-and-let) for practice.
+
 ### `-LT` for let
 
-Use `-LT` as a compound cluster for let.
+Use `-LT` as a compound cluster for "-let".
 
-#### Examples
 - starlet `STARLT`
 - roulette `RAOULT`
 
-### Miscellaneous theory for basic words
+Please see [chapter 11](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-11:-Right-Hand-Compound-Clusters#right-hand-ment-and-let) for practice.
 
-Make sure to read [chapter 12](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-12:-Wrapping-Up-Basic-Words).
+### `KR` to resolve c conflicts
+
+Use `KR` for the initial c consonant when there is a conflicting word.
+
+- cent `KREPBT`
+  - As `SEPBT` is already "sent"
+- cite `KRAOEUT`
+  - As `SAOEUT` is already "sight"
+
+### Usage of `KWR*`
+
+Use `KWR*` for the initial y consonant, but only when it is spelled as such. Words with a y sound not spelled with a y start on the vowel.
+
+- yes `KWR*ES`
+- use `AOUS`
+
+### Basic words miscellaneous theory
+
+Make sure to read [chapter 12](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-12:-Wrapping-Up-Basic-Words) for wrapping up basic words. It especially covers scenarios where you must write single syllable words with more than one stroke.
 
 ### Prefixes and suffixes
 
@@ -134,31 +165,36 @@ Make sure to read [chapter 13](https://github.com/aerickt/lapwing-for-beginners/
 
 Compound words are written by including the asterisk in the first stroke of the second word.
 
-#### Examples
 - eyelash `AOEU/HRA*RB`
 - grasshopper `TKPWRAS/HO*P/*ER`
+
+Please see [chapter 14](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-14:-Suffix-Keys-and-Compound-Words) for more details.
 
 ### Syllabic splitting
 
 Lapwing theory uses a strict method of splitting syllables. In short, every single stroke should start with a consonant (or `KWR`) and should not double the same consonant sound across two strokes.
 
-This is one of Lapwing's key differences, so be sure to read [chapter 15](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-15:-Syllabic-Splitting).
-
-#### Examples
 - bunion `PWUPB/KWROPB`
+- conscientious `KOPB/SHEU/KWREPB/-RBS`
 - monotonous `PHO/TPHO/TO/TPHUS`
 - shatter `SHA/TER`
+- tomato `TO/PHAEU/TOE`
 - violet `SRAOEU/KWROLT`
+
+This is one of Lapwing's key differences, so be sure to read [chapter 15](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-15:-Syllabic-Splitting).
 
 ### Right hand numberpad
 
-Numbers are written one digit at a time using a right hand numberpad and the number key. Please see [chapter 17](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-17:-Fingerspelling-and-Numbers) for more details.
+Numbers are written one digit at a time using a right hand numberpad and the number key.
+
+![](img/17-numbers.png)
+
+Please see [chapter 17](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-17:-Fingerspelling-and-Numbers) for more details.
 
 ### Proper nouns
 
 Proper nouns are written by including the number key in the first stroke of the proper noun.
 
-#### Examples
 - Bob `#PWOB`
 - Cameron `#KA/PHER/KWROPB`
 
