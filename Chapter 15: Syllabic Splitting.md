@@ -246,6 +246,43 @@ Try to say these outlines out loud and convince yourself that this makes sense. 
 
 [`KWR` as "y" drill](practice/15-kwr-y.txt)
 
+# Prefix priority
+
+Sometimes a given steno outline can have both a word and a prefix that it can represent. For example, to write the simple word "by" you may want to use `PWAOEU`. However, there also exists the "bi-" prefix as in the words "bicycle" `PWAOEU/SAOEUBG/-L`, "bifurcate" `PWAOEU/TPUR/KAEUT`, and "bilateral" `PWAOEU/HRA/TER/KWRAL`. From a prefix perspective, these are not used correctly since the prefixes are not altering a root word semantically. However, from a syllabic splitting perspective, these are correct.
+
+Therefore, it makes sense to assign a different stroke other than `PWAOEU` to the word "by". Otherwise, you may lead to conflicts like:
+
+* `PWAOEU/SAOEUBG/-L/-G`
+  * Can be the word "bicycling"
+  * Can be the phrase "by cycling" as in "We can achieve hover by cycling between engine modes."
+* `PWAOEU/HRA/TER/KWRAL`
+  * The word "bilateral"
+  * Can be the phrase "by lateral" as in "Love waves cause damage by lateral movement of the ground."
+
+Below is a table of some basic word/prefix conflicts. Prefixes will be given to the intuitive outline and the word variant will use the asterisk key or a different vowel chord. However, for some common words, it's useful to brief them as it is useful in phrases. You are free to add your own briefs for the word variants.
+
+| Prefix/word | Prefix Outline | Recommended word outline(s) | Explanation |
+| ---- | ---- | ---- | ---- |
+| a | `A` | `AEU` | `A*` is already used. |
+| bi- (by) | `PWAOEU` | `PWEU` | There is a three way conflict between "by", "bye", and "buy" (see below). |
+| be | `PWE` | `-B` | Useful in phrase briefs. |
+| for | `TPOR` | `TP-R` or `TPAURT` | Useful in phrases like "for the" `TP-RT`. |
+| in | `EUPB` | `TPH` | Useful in phrases like "in the" `TPH-T`. |
+| or | `OR` | `AOUR` or `AUR` | `O*R` is already used. |
+| out | `OUT` | `O*UT` or `AOUT` | Either works. |
+| on | `OPB` | `O*PB` or `AUPB` | Either works. |
+| tri- (try) | `TRAOEU` | `TRAO*EU` or `TREU` | The first is the more "formal" outline, but the second matches the pattern with "by". |
+
+## Three way conflict between "by", "bye", and "buy":
+
+| Word | Outline |
+| ---- | ---- |
+| by | `PWEU` |
+| bye | `PW*EU` |
+| buy | `PWAO*EU` |
+
+Again, feel free to change around these outlines.
+
 # Chapter 15 test
 
 This chapter's test consists of all the practice drills you have done in this chapter. Make sure your settings are configured as such:
