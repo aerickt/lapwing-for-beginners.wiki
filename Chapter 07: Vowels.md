@@ -32,17 +32,17 @@ I'm making an effort to include IPA with the hopes that they will be useful for 
 
 ![](img/7-oe-ou-and-oeu.png)
 
-* `OE` is the "long o" vowel as in "t**o**te"
+* `OE` is the "long o" vowel as in "t<ins>o</ins>te"
    - /oʊ/
 
 > Linguistically, calling this a "long vowel" is incorrect (this is actually a diphthong), but it's what most people would be familiar with ([see here](https://en.m.wikipedia.org/wiki/Vowel_length#%22Long%22_and_%22short%22_vowel_letters_in_spelling_and_the_classroom_teaching_of_reading)).
 
-* `OU` is the "ow" sound as in "c**ow**"
+* `OU` is the "ow" sound as in "c<ins>ow</ins>"
    - /aʊ/
-* `OUR` is the sound as in "h**our**"
+* `OUR` is the sound as in "h<ins>our</ins>"
    - /aʊ ər/
 
-* `OEU` is the sound as in "t**oy**"
+* `OEU` is the sound as in "t<ins>oy</ins>"
   - /ɔɪ/
 
 ## Examples
@@ -71,12 +71,12 @@ I'm making an effort to include IPA with the hopes that they will be useful for 
 
 ![](img/7-aeu.png)
 
-* `AEU` is the "long a" vowel as in "p**ay**"
+* `AEU` is the "long a" vowel as in "p<ins>ay</ins>"
    - /eɪ/
 
 > NOTE: be careful with words like "bag", "tank", and "sag"; these use `A` for /æ/ and **not** `AEU`. The difference is subtle, but try to convince yourself that these are different vowels.
 
-* `AEUR` is the sound as in "p**air**"
+* `AEUR` is the sound as in "p<ins>air</ins>"
    - /ɛr/
 
 ## Examples
@@ -90,7 +90,7 @@ I'm making an effort to include IPA with the hopes that they will be useful for 
 
 > Feel free to come up with your own or even suggest some!
 
-1. You can think of `AEU` as `A` + `EU` or "ai" which resembles its pronunciation and spelling (as in the word "p**ai**d")
+1. You can think of `AEU` as `A` + `EU` or "ai" which resembles its pronunciation and spelling (as in the word "p<ins>ai</ins>d")
 2. If the notion of "long" and "short" vowels (as described above) is familiar, you can think of transforming the `A` key into a "long a" by combining it with the two keys on the other side
     - "Long a" = `A`  + (vowel keys on other hand)
 
@@ -103,9 +103,9 @@ I'm making an effort to include IPA with the hopes that they will be useful for 
 ![](img/7-aou.png)
 
 * `AOU` represents two different sounds:
-   1. The "long u" sound as in "c**u**be"
+   1. The "long u" sound as in "c<ins>u</ins>be"
       - /ju/
-   2. The "long oo" sound as in "gl**u**e"
+   2. The "long oo" sound as in "gl<ins>u</ins>e"
       - /u/
       - **Only when the sound is not spelled with "oo"**
         - E.g., "loo" would **not** use `AOU`
