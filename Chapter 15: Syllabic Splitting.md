@@ -273,7 +273,9 @@ Below is a table of some basic word/prefix conflicts. Prefixes will be given to 
 | on | `OPB` | `O*PB` or `AUPB` | Either works. |
 | tri- (try) | `TRAOEU` | `TRAO*EU` or `TREU` | The first is the more "formal" outline, but the second matches the pattern with "by". |
 
-## Three way conflict between "by", "bye", and "buy":
+
+
+#### Three way conflict between "by", "bye", and "buy":
 
 | Word | Outline |
 | ---- | ---- |
@@ -282,6 +284,10 @@ Below is a table of some basic word/prefix conflicts. Prefixes will be given to 
 | buy | `PWAO*EU` |
 
 Again, feel free to change around these outlines.
+
+## Next chapter
+
+Don't worry too much about trying to memorize these briefs just yet. It's just important that you understand the motivation as to why some basic words aren't very intuitive. These briefs (along with others) are covered in the next chapter with practice material.
 
 # Chapter 15 test
 
