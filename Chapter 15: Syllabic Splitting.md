@@ -273,7 +273,18 @@ Below is a table of some basic word/prefix conflicts. Prefixes will be given to 
 | on | `OPB` | `O*PB` or `AUPB` | Either works. |
 | tri- (try) | `TRAOEU` | `TRAO*EU` or `TREU` | The first is the more "formal" outline, but the second matches the pattern with "by". |
 
+## Multistroke prefixes
 
+There are also conflicts between words and prefixes that are more than one stroke long. In these cases, the rules are much more simple. Use the asterisk key on the last stroke of the outline to write the word variant, and no asterisk to write the prefix.
+
+| Prefix/word | Prefix Outline | Word Outline |
+| ---- | ---- | ---- |
+| auto | `AU/TOE` | `AU/TO*E` |
+| intro | `EUPB/TROE` | `EUPB/TRO*E` |
+| over | `OE/SRER` | `OE/SR*ER` |
+| under | `UPB/TKER` | `UPB/TK*ER` |
+
+Some of these can also be briefed. Feel free to use the look up and discover briefs.
 
 #### Three way conflict between "by", "bye", and "buy":
 
