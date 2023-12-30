@@ -221,7 +221,7 @@ If you feel uncomfortable that this is doubling a consonant between two strokes,
 
 # Prefix outline conflicts
 
-Lapwing will *generally* prefer the prefix variant of an outline if a complete word and a prefix exist. To write the complete word, use the asterisk key in the last stroke of the outline.
+Lapwing will *generally* prefer the prefix variant of an outline if a complete word and a prefix exist. Apart from briefs (such as those mentioned in chapter 15), use the asterisk key in the last stroke of the outline for the word variant.
 
 These are some examples:
 
