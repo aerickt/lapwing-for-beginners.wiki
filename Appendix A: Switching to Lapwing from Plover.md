@@ -2,7 +2,7 @@ If you have learned Plover theory and are considering switching to Lapwing, have
 
 # Plover Theory
 
-Plover theory is a perfectly capable theory. After all, Mirabai Knight, the founder of the Open Steno Project, uses it in her professional work as a stenocaptioner. She has graciously provided her own dictionary (`main.json`) for us hobbyists to use. As with all professional stenographers, she built this dictionary entirely by herself, having added every single entry over several years.
+Plover theory is a perfectly capable theory. After all, Mirabai Knight, the founder of the Open Steno Project, uses it in her professional work as a stenocaptioner. She has graciously provided her own dictionary (`main.json`) for us hobbyists to use. As with all professional stenographers, she built the majority of this dictionary by herself, having added many of the entries over the years.
 
 However, everyone writes differently. In fact, no two stenographers' dictionaries are ever the same. Many of the entries in `main.json` are simply what made sense to Mirabai at the time. They do not always follow systematic and rigorous rules. Plover theory itself is not very well defined in some areas; to illustrate this, have a look at all the ways to write "monotonous" in `main.json`:
 
@@ -20,7 +20,7 @@ There are many different ways to write this word simply because there are no sim
 
 The learning resources such as Learn Plover! and Art of Chording also do not mention any rules about doubling consonants between strokes or about using `OUS` vs `US`. While, I can advise against using `US` from having used `main.json` for a year, it is much harder for me to give a recommendation when it comes to doubling consonants in multisyllable words. It is just poorly defined, and the dictionary does not contain any easy to recognize patterns.
 
-One more issue with `main.json` that is illustrated in the example above is the fact that many write-out entries require briefing techniques. In this case, you must drop the second "o" in "monotonous" since it is unstressed in order to write it out. This is fine for speed, but not so much for learners.
+One more issue with `main.json` that is illustrated in the example above is the fact that many write-out entries require briefing techniques. In this case, you must drop the third "o" in "monotonous" since it is unstressed in order to write it out. This is fine for speed, but can be confusing for learners.
 
 The common wisdom to work around these issues (if you would like to stick with Plover theory and `main.json`) is to simply just add entries to fill in these gaps. If you do not want to have to drop unstressed vowels, just add the entry yourself. If you disagree with the dictionary's preference towards `OUS`, it's trivial to add the alternative entries. After all, there is no such thing as a "complete" dictionary and stenographers constantly tweak their own.
 
@@ -143,7 +143,7 @@ Lapwing theory uses a strict method of splitting syllables. In short, every sing
 This is one of Lapwing's key differences, so be sure to read [chapter 15](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-15:-Syllabic-Splitting).
 
 #### Examples
-- `PWUPB/KWROPB`
+- bunion `PWUPB/KWROPB`
 - monotonous `PHO/TPHO/TO/TPHUS`
 - shatter `SHA/TER`
 - violet `SRAOEU/KWROLT`

@@ -51,7 +51,7 @@ These are the following such cases to memorize or at least note:
 For some words, using `W` for a glide might be closer phonetically:
 
 * `EBG/WEU/TEU` equity
-* `EBGS/TEPBG/WEURB` extinguish
+* `EBGS/TEUPBG/WEURB` extinguish
 * `EUPB/TAOU/WEU/TEUF` intuitive
 * `AOU/PWEUBG/WEU/TEU` ubiquity
 
