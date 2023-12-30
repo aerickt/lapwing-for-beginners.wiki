@@ -19,7 +19,7 @@ Here's a table of all basic movement commands:
 | `#TPH-FPL` | Top (Ctrl+Home) ![](img/26-top.png) |
 | `#TPH-RBG` | Bottom (Ctrl+End) ![](img/26-bottom.png) |
 
-The you can think of the `-RPBG` as an arrow key cluster and `#TPH` as a starting chord.
+You can think of the `-RPBG` as an arrow key cluster and `#TPH` as a starting chord.
 
 ![](img/26-arrow-keys.png)
 
@@ -67,7 +67,11 @@ With a modal movement dictionary, writing a regular movement stroke will turn th
 
 ![](img/26-modal-movement.gif)
 
-These dictionaries require the `plover-modal-dictionary` plugin. You can download the modal movement dictionary [here](https://github.com/aerickt/steno-dictionaries/blob/main/movement.modal).
+These dictionaries require the `plover-modal-dictionary` plugin. Go into the Plover plugins manager, scroll down to find it, and then install it. Make sure to restart Plover afterwards. Closing the main window is not sufficient. You will either have to press the restart button, or right click the Plover icon in the taskbar and press "Quit Plover".
+
+![](img/26-plover-modal-dictionaries.png)
+
+You can download the modal movement dictionary [here](https://github.com/aerickt/steno-dictionaries/blob/main/movement.modal). Add it to your dictionary stack like any other, and make sure it is above `lapwing-base.json`.
 
 > NOTE: This plugin is incompatible with some plugins such as plover-clippy. The creator has expressed that it is a bit of a hacky plugin.
 
