@@ -59,6 +59,8 @@ You will have to change around some of the modifiers in the translations for the
 
 ## Modal movement
 
+### Modal dictionaries
+
 Moving around a document can be quite tedious especially with such a long starting chord like `#TPH`. One way to make movement easier is to use modal dictionaries. A modal dictionary is like a temporary dictionary that can be turned on and off with an outline in addition to outputting a translation.
 
 With a modal movement dictionary, writing a regular movement stroke will turn the dictionary on. This dictionary contains the movement strokes but with the `#TPH` chord removed. This way, when you write a full stroke for the first movement command, you can write subsequent movement strokes using only the right hand. To turn off the modal dictionary, you would just right an outline that is not a movement command.
@@ -69,9 +71,25 @@ These dictionaries require the `plover-modal-dictionary` plugin. You can downloa
 
 > NOTE: This plugin is incompatible with some plugins such as plover-clippy. The creator has expressed that it is a bit of a hacky plugin.
 
+### Semi-modal movement
+
+If you do not want to use modal dictionaries, you can also use the [semi-modal movement dictionary](https://github.com/aerickt/steno-dictionaries/blob/main/semi-modal-movement.json). This also contains movement strokes without the left hand starting chord.
+
+After downloading the dictionary by clicking the link above, you can add it to your stack. Keep it at the top of the list, but uncheck the box so that it is disabled by default. The idea is that you can enable this dictionary only when you need to move the text cursor.
+
+To do this, you will need to install the `plover-dict-commands` plugin. Go into the Plover plugins manager, scroll down to find it, and then install it. Make sure to restart Plover afterwards. Closing the main window is not sufficient. You will either have to press the restart button, or right click the Plover icon in the taskbar and press "Quit Plover".
+
+![](img/26-plover-dict-commands.png)
+
+Next, you will need to add a toggling entry to one of your dictionaries:
+
+![](img/26-semi-modal-movement-entry.png)
+
+Now, whenever you want to move the text cursor without having to use a left hand starting chord, just write `SKWR` (or whatever stroke you chose) and then `SKWR` again when you're done.
+
 ## First-up chord send and chord repeat
 
-To do.
+Quick video introducing what this is: [https://youtu.be/UMGT-qyJeJk](https://youtu.be/UMGT-qyJeJk).
 
 # Copying, pasting, and deleting text
 
