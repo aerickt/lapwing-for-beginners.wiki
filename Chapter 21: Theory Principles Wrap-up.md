@@ -5,6 +5,14 @@ This page serves as a reference for all the miscellaneous theory principles that
 
 When you do find odd entries via the lookup tool, first consult this page. If you cannot find an explanation, free to contact me on Discord (@aerbg). It may be that I have not yet documented the oddity here or that the entry itself may be incorrect.
 
+# Acronyms
+
+For capitalized acronyms, Lapwing treats these as regular words for the most part. Write the first stroke with the asterisk and the number key, but continue the rest of the acronym with regular theory rules, although, it is generally okay to break steno order. Usually writing an acronym involves spelling the letters it is made up of. For short acronyms, it can also be faster to fingerspell.
+
+- AWOL `#A*EU/WOL`
+- LAN `#HRA*PB`
+- PDF `#P*FD`
+
 # Contractions
 
 Contractions are written with theory rules, but use the asterisk key.
