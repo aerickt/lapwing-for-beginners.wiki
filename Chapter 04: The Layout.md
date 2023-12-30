@@ -31,7 +31,7 @@ The best way to go about memorizing this layout is splitting it into memorable c
 
 From here on, you can play around with the keys and press random things to see what you get for fun. You could also jump right into the drills. In any case, it's very important to know how to backspace what Plover outputs. For this, press the asterisk key (`*`) and Plover will delete the last translation caused by the last stroke.
 
-What's important to note is that doing so **does not delete the last word** necessarily. Try this: press the stroke `PAOEU` into a text editor. You should see the word "pie" outputted by Plover. Now, press the stroke `THOPB`. You should now see that Plover backspaces the "ie" and replaces it with "thon" to give you the word "python".
+What's important to note is that doing so **does not delete the last word** necessarily. Try this: press the stroke `PAOEU` into a text editor. You should see the word "pie" outputted by Plover. Now, press the stroke `THOPB`. You should now see that Plover backspaces the "ie" and replaces it with "ython" to give you the word "python".
 
 What you've just done is write a multistroke outline for the word "python"; to delete this, you will need to press the asterisk key twice. Try it out!
 
