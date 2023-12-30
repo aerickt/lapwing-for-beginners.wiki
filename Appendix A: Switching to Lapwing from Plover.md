@@ -40,6 +40,8 @@ I created the initial Lapwing dictionary in early 2022 and have been refining it
 	- Lapwing does contain many briefs, but it is still missing quite a few briefs from `main.json`
 4. ... you prefer the flexibility of Plover theory and adapting your dictionary to your writing style.
 5. ... you dislike the notion of having a single "correct" way to write out a word.
+6. ... you are looking for a theory that is not North American centric
+   - Sadly, there are currently no freely available steno theories (that I know of) which are based on other variants of English other than general North American
 
 ### Using both `main.json` and `lapwing-base.json`
 
