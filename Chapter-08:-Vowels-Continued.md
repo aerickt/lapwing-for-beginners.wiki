@@ -47,12 +47,16 @@ Throughout this page, you will see the word "conflict" be thrown around a lot. S
 * `AOER` is the sound as in "p<ins>eer</ins>"
   - /ɪər/
 
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/d2e50b1a-cca0-4eef-8d0a-d9631ce0437b
+
 ## Examples
 
 * peel `PAOEL`
 * teal `TAOEL`
 * here `HAOER`
 * seer `SAOER`
+
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/661128ba-df5a-4bec-b62d-00d6db683f49
 
 ## Mnemonics
 
@@ -74,12 +78,16 @@ Throughout this page, you will see the word "conflict" be thrown around a lot. S
 * `AOEUR` is the sound as in "<ins>ir</ins>e"
   - /aɪər/
 
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/5ffa0042-ec0f-458e-86ba-c1fb6f30791f
+
 ## Examples
 
 * light `HRAOEUT`
 * tile `TAOEUL`
 * liar `HRAOEUR`
 * tire `TAOEUR`
+
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/4df70722-237a-449d-8a8b-c44bb2a2fec8
 
 ## Mnemonics
 
@@ -111,6 +119,8 @@ The words below are written using `AU`:
 
 * bought `PWAUT`
 * caught `KAUT`
+
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/81f00534-373e-4c6d-9f34-8a375883dc67
 
 ## Minor conflicts
 
