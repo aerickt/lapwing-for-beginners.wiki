@@ -26,39 +26,39 @@ Remember to take breaks!
 
 In earlier chapters, you learned how and when to use prefix strokes, suffix strokes, and also how to write compound words. Syllabic splitting is the last technique for writing multisyllable words that cannot be written in one stroke. The rules are fairly simple.
 
-1. Determine first if the word can be split using other methods—even just partially
-2. Once the remaining word cannot be written in one stroke using other methods, proceed with syllabic splitting
-3. Split the word by its syllables so that every stroke after the first begins with a consonant (use `KWR` as a consonant in special circumstances)
-4. Make sure to not double consonants across separate strokes
-5. Split consonant pairs between two strokes, except if one contains an "r" (e.g. br, kr, tr, pr, etc should all be written in the same stroke)
+1. Split the word using other methods (prefixes, suffixes, and compound words)—even just partially
+2. Split each remaining part by its syllables so that every stroke after the first begins with a consonant
+3. Make sure to not double consonants across separate strokes
+4. With multiple ways of splitting syllables, preserve the natural sounds of the word
 
 ## Basic examples and explanations
 
 ### components
 
-1. Using rule 1 above, we first notice that this word can be split into a root word and a suffix "component/s".
+1. We first notice that this word can be split into a root word and a suffix: component/s.
 
-2. Rule 2 makes it clear that we should begin splitting "component" syllabically as it is not possible to split this into any more prefixes or suffixes.
+2. There are three possibilities for the first stroke: co/<ins>mp</ins>onent/s, com/<ins>p</ins>onent/s and comp/<ins>o</ins>nent/s. Take note of what the second stroke has to begin with in each of these scenarios (underlined letters).
 
-3. As rule 3 requires every stroke (apart from the first) to begin with a consonant, we identify the first syllable as "com" and therefore our first stroke is `KOPL`.
-   - "co/mponent" is not valid as there is no initial "mp" consonant for the next stroke to begin with
-   - "comp/onent" would require the next stroke to begin with a vowel, which is prohibited by rule 3
+3. The first scenario is not correct as the second stroke would have to start with "mp". The third scenario is also incorrect since the second stroke begins with a vowel. Therefore, the second method would be correct: com/ponent/s
 
-4. We then apply rule 3 to the remaining "ponent" group. This results in our next two strokes being `POE` and `TPHEPBT`
+4. To split the remaining "ponent" group, we also remember that every stroke has to begin with a consonant. The only way to do this is by splitting it as: com/po/nent/s
 
 Full outline: `KOPL/POE/TPHEPBT/-Z`
 
 ### shatterproof
 
 1. This word is clearly a compound of "shatter" and "proof". Our last stroke should therefore be `PRAO*F`.
-2. It wouldn't make sense to use a suffix stroke to split "shatter" into "shat/er" so we use syllabic splitting.
-3. If we want the second stroke to begin with a consonant, we must split this as "sha/ter".
+
+2. It wouldn't make sense to use a suffix stroke, so we use syllabic splitting.
+
+3. If we want the second stroke to begin with a consonant, we must split this as: sha/tter.
 
 Full outline: `SHA/TER/PRAO*F`
 
 ### exam
 
-1. There are no prefixes or suffixes we can use here.
+1. There are no prefixes, suffixes, or compound words we can use here.
+
 2. Since there is no consonant after the "x", we have to split the "x" across the two strokes.
 
 Full outline: `EBG/SAPL`
@@ -67,26 +67,57 @@ Full outline: `EBG/SAPL`
 
 ### simile
 
-1. This is not a compound word and does not contain any prefixes or suffixes.
-2. As we cannot start a stroke on a vowel, we must write this as "si/mi/le"
+1. This word does not contain any prefixes, suffixes, and is not a compound word.
+
+2. As each stroke cannot begin with a vowel, there is only one way to split this word: si/mi/le
 
 Full outline: `SEU/PHEU/HRAOE`
 
 ### dependent
 
 1. We can start by splitting this word into "depend" + "-ent"; thus, our last stroke is `KWREPBT`.
-2. Rule 3 again tells us that we must write "depend" as "de/pend".
+
+2. Since we cannot start any strokes with a vowel, there is only one way to split this: de/pend.
 
 Full outline: `TKE/PEPBD/KWREPBT`
 
 ### ally
 
-1. Split this into "a-" + "lly"; we can do this since the `A` prefix key is a special case.
-2. Write the last stroke as `HRAOEU`
+1. There are no prefixes, suffixes, or compound words that can be used.
+
+2. Split this in a way that every stroke begins with a consonant results in: a/lly
 
 Full outline: `A/HRAOEU`
 
-> NOTE: If we didn't treat `A` as a special prefix (i.e., must only use it when it makes sense semantically), we would use  syllabic splitting. However, syllabic splitting would result in the same outline `A/HRAOEU` anyway.
+### ludicrous
+
+1. No prefixes, suffixes, or compound words are available to use.
+
+2. We must start each stroke with with a consonant. The first stroke should therefore contain the first consonant and vowel: lu/dicrous.
+
+3. There are two ways of splitting the rest of the word: lu/dic/rous and lu/di/crous.
+
+4. The latter is more natural as the "cr" in "ludi<ins>cr</ins>ous" is pronounced as one sound.
+
+Full outline: `HRAOU/TKEU/KRUS`
+
+### wrinkly
+
+1. This can be split into wrinkl(e)/y with the `KWREU` suffix.
+
+2. The first word "wrinkle" can be written in several ways: `WREUPB/K-L`, `WREUPBG/K-L`, and `WR*EUPBG/-L`. It is your choice to use either.
+
+Full outline: `WR*EUPBG/-L/KWREU` (or one of the other variants)
+
+If you are confused about the vowel in the `KWREU` stroke, don't worry about it for now. There is an explanation later in this chapter.
+
+### efficient
+
+1. No prefixes, suffixes, or compound words are available to use.
+
+2. There is only one way to split this word so that every stroke begins with a consonant: e/ffi/cient
+
+Full outline: `AOE/TPEU/SHEPBT` or `E/TPEU/SHEPBT`
 
 ### More examples
 
@@ -94,7 +125,6 @@ Full outline: `A/HRAOEU`
 * dispatcher `TKEUS/PAFP/*ER`
 * hubris `HAOU/PWREUS`
 * inadvertent `EUPB/AD/SRER/TEPBT`
-* ludicrous `HRAOU/TKEU/KRUS`
 * occasion `OE/KAEUGS`
 * parliament `PAR/HRAPLT`
 * reassured `RE/A/SHUR/-D`
@@ -107,7 +137,7 @@ Full outline: `A/HRAOEU`
 
 # `KWR` as a silent linker
 
-Sometimes when employing the rules above, you run out of consonants to start a stroke with. In these cases, use `KWR` as a sort of "silent consonant" to begin a stroke.
+Sometimes it is not possible to start a stroke with a consonant. You can sometimes run out of consonants in a word. In these cases, use `KWR` as a sort of "silent consonant" to begin a stroke. The `KWR` chord can be thought of as a linker chord that joins the current stroke to the previous.
 
 ## `KWR` with the `-R` key
 
@@ -140,7 +170,7 @@ For example, the word "carry" would be written in two strokes. As we must preser
 
 The examples above all end in the "long e" sound (/i/) as in "tee"—so why `EU`? Well, to be quite honest, I'm not entirely sure myself. This is simply what Plover theory sometimes does and it's just what I've gotten used to. This does, unfortunately, mean that Lapwing theory has inherited the quirk.
 
-That being said, the usage of `EU` vs `AOE` is more defined in Lapwing theory and is less arbitrary than Plover theory. If a word has a "long e" sound, these are the rules you should follow for deciding between `EU` and `AOE`:
+That being said, the usage of `EU` vs `AOE` is more defined in Lapwing theory and is less arbitrary. If a word has a "long e" sound, these are the rules you should follow for deciding between `EU` and `AOE`:
 
 1. If the vowel is spelled with a single "i", use `EU`
    - petite `PE/TEUT`
@@ -156,20 +186,9 @@ That being said, the usage of `EU` vs `AOE` is more defined in Lapwing theory an
    - here `HAOER`
    - hear `HAER`
 
-## `KWR` with `-RB`
+### Prefix vowel exceptions
 
-If you encounter the "sh" sound and it is not spelled with "sh", try to keep this on the right hand with `-RB`. As such, you may not be able to start the next stroke with a consonant and must use `KWR`.
-
-### Examples
-
-* `AOE/TPEURB/KWREPBT` efficient
-* `TPARB/KWREUFPL` fascism
-* `SKWRAOU/TKEURB/KWRAL` judicial
-* `PRERB/KWRUR` pressure
-
-### Prefix exceptions
-
-Words whose first outlines start with a prefix stroke are exempt from this rule—in other words, the stroke after a prefix may start with a vowel if needed. However, you must use this prefix stroke appropriately; it should modify a root word that can exist on its own.
+The stroke after a prefix may start with a vowel if needed. However, you must use this prefix stroke appropriately; it should modify a root word that can exist on its own.
 
 #### Examples
 
