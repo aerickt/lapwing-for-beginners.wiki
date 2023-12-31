@@ -35,7 +35,7 @@ We've already learned a few orthographic chords like `AU` and `AO` whose usages 
 
 All of these except `TP*` are pretty intuitive as their steno keys match the spelling that they represent.
 
-## `KR` for "c" in conflicts
+## `KR` for c in conflicts
 
 When there is a conflict between a word that contains the "soft c" sound and another word that is spelled with an s, use `KR`.
 
@@ -45,6 +45,18 @@ When there is a conflict between a word that contains the "soft c" sound and ano
 * cite `KRAOEUT`
   - As `SAOEUT` is already "sight"
 
+## `KH` for hard c spelled ch
+
+Words spelled with "ch" can sometimes be homophones with words spelled with only a single "c". In these cases, we use `K` for the words spelled with a "c" and `KH` for words spelled with "ch".
+
+`KH` can also be used in general for words spelled with "ch" but pronounced with a "hard c". For example, in the word "choreography", the initial consonant is a "hard c" so `K` would typically be used on the left hand. However, using `KH` is also a valid choice. This is helpful if your first instinct is to use the "ch" spelling to form the left hand consonant.
+
+### Examples
+* chord `KHORD`
+   - As `KORD` is already "cord"
+* charisma `KHA/REUS/PHA`
+   - `KA/REUS/PHA` is also valid
+
 ## `-S` for all s
 
 Always use `-S` for an ending "s" letter, regardless of if it is pronounced as a "z".
@@ -53,7 +65,7 @@ Always use `-S` for an ending "s" letter, regardless of if it is pronounced as a
 * fuse `TPAOUS`
 * cruise `KRAOUS`
 
-## "y" sound without the letter "y"
+## y sound without the letter y
 
 If you encounter a word that has the "y" sound, only use `KWR*` if it is spelled with a "y". If it isn't spelled with a "y" don't use any left hand consonant chord.
 
