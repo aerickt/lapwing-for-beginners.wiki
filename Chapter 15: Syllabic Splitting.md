@@ -238,10 +238,10 @@ If you're having trouble imagining this glide in your accent, you can also just 
 
 ### Examples
 
-* `KHAEU/KWROS` chaos
+* `KAEU/KWROS` chaos
 * `TKAOEU/KWRA/KREU/TEUBG` diacritic
 * `AOEU/TKAOE/KWRA` idea
-* `SRAOEU/KWROELT` violet
+* `SRAOEU/KWROLT` violet
 
 ## As a diphthong
 
