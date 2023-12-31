@@ -45,6 +45,8 @@ I'm making an effort to include IPA with the hopes that they will be useful for 
 * `OEU` is the sound as in "t<ins>oy</ins>"
   - /ɔɪ/
 
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/79c33287-77d3-4464-ac02-f1af3cdbe757
+
 ## Examples
 
 * foe `TPOE`
@@ -53,6 +55,8 @@ I'm making an effort to include IPA with the hopes that they will be useful for 
 * power `POUR`
 * coil `KOEUL`
 * soy `SOEU`
+
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/214bb874-4dbf-4aad-82e1-dbdaf041bdfa
 
 ## Mnemonics
 
@@ -79,12 +83,16 @@ I'm making an effort to include IPA with the hopes that they will be useful for 
 * `AEUR` is the sound as in "p<ins>air</ins>"
    - /ɛr/
 
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/e7bae45e-fa40-480b-92fe-f9d9f190d0f7
+
 ## Examples
 
 * day `TKAEU`
 * lay `HRAEU`
 * care `KAEUR`
 * pair `PAEUR`
+
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/ff604d8c-a89d-474e-acff-ba5df7690555
 
 ## Mnemonics
 
@@ -113,12 +121,16 @@ I'm making an effort to include IPA with the hopes that they will be useful for 
 * `AOUR` is the sound as in "c**ur**e"
   - /ʊər/
 
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/2c0c2d0d-b99d-4dea-94e2-1cb1857690a8
+
 ## Examples
 
 * ew `AOU`
 * sue `SAOU`
 * lure `HRAOUR`
 * pure `PAOUR`
+
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/460a40ce-bd16-416d-9d8e-ed294b5cf7a2
 
 ## Mnemonics
 
