@@ -10,7 +10,8 @@
    - Repeat the drill as needed
 3. Read [`KWR` as a vowel](#kwr-to-represent-a-vowel) and complete the drill (**20 minutes**)
    - Repeat the drill as needed
-4. Attempt the [test](#chapter-15-test) (**20 minutes**)
+4. Read [prefix priority](#prefix-priority) (**10 minutes**)
+5. Attempt the [test](#chapter-15-test) (**20 minutes**)
    * Practise as needed
 
 Remember to take breaks!
@@ -273,7 +274,7 @@ https://github.com/aerickt/lapwing-for-beginners/assets/52895314/437ab463-76f0-4
 
 ### Examples
 
-In the following examples, try to pronounce each word by approximating the SRUL pair with a "y" sound (listen to the video if you are having trouble). Notice how these approximations still resemble the word being pronounced.
+In the following examples, try to pronounce each word by approximating the vowel pair with a "y" sound (listen to the video if you are having trouble). Notice how these approximations still resemble the word being pronounced.
 
 * appreciate `A/PRAOERB/KWRAEUT`
   - `KWRAEU` represents "ia" vowel pair
