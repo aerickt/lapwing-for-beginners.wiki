@@ -154,6 +154,8 @@ In the list below, notice how each pair of words has a different vowel sound due
 * hem `HEPL`
 * her `HER`
 
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/1e2dc80f-a390-4bc8-a407-2d5ed8587075
+
 In multistroke words, we also treat `-R` as a quasi-vowel key when appropriate.
 
 For example, the word "carry" would be written in two strokes. As we must preserve the vowel sound, we have to include the `-R` key in the first stroke: `KAEUR`. To start the next stroke, we cannot repeat the "r" consonant by using the left hand `R` key, so we use `KWR` as a silent linker.
@@ -163,6 +165,8 @@ For example, the word "carry" would be written in two strokes. As we must preser
 * fury `TPAOUR/KWREU`
 * hurry `HUR/KWREU`
 * berry `PWER/KWREU`
+
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/228f7c35-e0c4-4ad7-8c19-59541124b167
 
 ### Why the `EU` chord?
 
@@ -221,6 +225,8 @@ In the three situations above, only the last one should be new to you.
 * onion `OPB/KWROPB`
 * trunnion `TRUPB/KWROPB`
 
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/4092042a-25f2-4cbf-9f66-75791dcb8e9c
+
 ## Between two vowels
 
 The `KWR` chord can also represent the "y" sound that occurs between two vowels. In my accent, the words "piano" or "aioli" have a subtle "y" sound in the second syllable ("pee-ya-no" and "ai-yo-lee").
@@ -230,7 +236,9 @@ Linguistically, this sound is called a glide and is represented with `KWR` in La
 * piano `PEU/KWRA/TPHOE`
 * aioli `AOEU/KWROE/HREU`
 
-If you're having trouble imagining this glide in your accent, you can also just treat `KWR` as a silent consonant.
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/cc07f7a4-8c60-49f3-9561-9537975e315b
+
+If you're having trouble identifying this glide, you can also just treat `KWR` as a silent linker just like in previous sections.
 
 **Essentially, if there are two distinct vowel sounds next to each other which cannot be represented by a single vowel chord, use `KWR` to link them in separate strokes.**
 
@@ -240,6 +248,8 @@ If you're having trouble imagining this glide in your accent, you can also just 
 * `TKAOEU/KWRA/KREU/TEUBG` diacritic
 * `AOEU/TKAOE/KWRA` idea
 * `SRAOEU/KWROLT` violet
+
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/5a3480b3-d952-4c8c-9bee-b1050db3f137
 
 ## As a vowel pair
 
@@ -259,6 +269,8 @@ Another way of thinking about this is that `KWR` is representing a subtle "y" so
 
 Thinking about vowel pairs is a great way of understanding how  `KWR` can be used in these situations. However, if it is a bit slow, I recommend thinking about `KWR` as a "y" sound. We can approximate complicated vowel sounds just by using a "y" sound and a vowel we've learned before.
 
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/437ab463-76f0-4b73-b19a-f99aff743568
+
 ### Examples
 
 In the following examples, try to pronounce each word by approximating the SRUL pair with a "y" sound (listen to the video if you are having trouble). Notice how these approximations still resemble the word being pronounced.
@@ -271,6 +283,8 @@ In the following examples, try to pronounce each word by approximating the SRUL 
   - `KWRU` represents the "iou" vowel (the "o" is silent)
 * video `SREUD/KWROE`
   - `KWROE` represents the "eo" vowel
+
+https://github.com/aerickt/lapwing-for-beginners/assets/52895314/0fce252f-9612-4add-b9a6-d34ae7869d40
 
 ## Section practice
 
