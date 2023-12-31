@@ -100,19 +100,17 @@ We learned the following in chapter 5 (rule 2 of short vowels):
 
 > If a word is spelled using multiple vowel letters that (together) are pronounced as a single short vowel, use the vowel key that corresponds to the sound.
 
-The `AU` chord is one exception to this rule. It is used in words like "caught", "fought", and "cough". These have the same sound as the `O` key by itself. However, `AU` is used in these words as they are **not spelled** with a single "o".
+The `AU` chord is one exception to this rule. It is used in words like "cough", and "cough". These have the same sound as the `O` key by itself. However, `AU` is used in these words as they are **not spelled** with a single "o".
 
 So while the following are written using `O`:
 
 * bot `PWOT`
 * cot `KOT`
-* pot `POT`
 
-These are written using `AU` (despite having the same vowel as the previous examples):
+The words below are written using `AU`:
 
 * bought `PWAUT`
-* swap `SWAUP`
-* tall `TAUL`
+* caught `KAUT`
 
 ## Minor conflicts
 
