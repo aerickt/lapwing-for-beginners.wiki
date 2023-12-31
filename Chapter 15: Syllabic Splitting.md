@@ -156,9 +156,7 @@ In the list below, notice how each pair of words has a different vowel sound due
 
 In multistroke words, we also treat `-R` as a quasi-vowel key when appropriate.
 
-For example, the word "carry" would be written in two strokes. As we must preserve the vowel sound, we have to include the `-R` key in the first stroke: `KAEUR`. To start the next stroke, we can't use the left hand `R` key so we must use a silent consonant instead: `KWR`.
-
-> This, of course, assumes you speak general North American English.
+For example, the word "carry" would be written in two strokes. As we must preserve the vowel sound, we have to include the `-R` key in the first stroke: `KAEUR`. To start the next stroke, we cannot repeat the "r" consonant by using the left hand `R` key, so we use `KWR` as a silent linker.
 
 ### Examples
 * carry `KAEUR/KWREU`
@@ -243,23 +241,36 @@ If you're having trouble imagining this glide in your accent, you can also just 
 * `AOEU/TKAOE/KWRA` idea
 * `SRAOEU/KWROLT` violet
 
-## As a diphthong
+## As a vowel pair
 
-How would you write the word "associate"? With everything we've learned so far, you may be tempted to use `A/SOE/SEU/KWRAEUT` or `A/SOERB/KWREU/KWRAEUT` (two valid pronunciations). However, in either case you are writing four strokes, which is a bit much.
+How would you write the word "alleviate"? With everything we've learned so far, you may be tempted to use `A/HRAOE/SREU/KWRAEUT` (a/lle/vi/ate). However, four strokes is quite a lot. We need to be able to compress this word into fewer strokes if we want to be fast at steno.
 
-Instead, you can let the `KWR` chord represent the "ia" sound as, in regular speech, the "ia" (assoc**ia**te) blend together somewhat. In my accent, this is also a subtle "y" sound. I could pronounce this word as "a-soes-yait" without changing its "true" pronunciation. In steno, this would look something like the following:
+To do this, we can let the `KWRAEU` stroke represent the entire "ia" sound. This sound is made up of two distinct vowels that are blended together. The "ia" pair is composed of the "long e" /i/ vowel as in "b<ins>ee</ins>t" and the "long a" /ei/ vowel as in "b<ins>ai</ins>t". These are blended together to form the sound "ee-ait" /iˌeɪt/.
 
-* associate `A/SOES/KWRAEUT`
-* associate `A/SOERB/KWRAEUT`
+Say "alleviate" out loud and see if you can identify this "ee-ait" vowel pair in the last syllable!
 
-Try to say these outlines out loud and convince yourself that this makes sense. While outlines like `A/SOE/SEU/KWRAEUT` are valid and aren't against any rules, they are quite long and are not guaranteed to be in the dictionary. Therefore, it is recommended that you not use these.
+Instead of treating `KWR` as a silent linker chord, we can also treat it to represent the first vowel sound in this pair. We would write the second sound with the thumb keys. This way, we can let `KWRAEU` represent the "ia" sound. By doing this, we have effectively shifted where the last stroke begins: we went from a/lle/vi/ate to a/lle/v/iate
+
+Finally, if we move the "v" sound to the second stroke , we can split this word in only three strokes: a/llev/iate
+
+* alleviate `A/HRAOEF/KWRAEUT`
+
+Another way of thinking about this is that `KWR` is representing a subtle "y" sound just like in the previous section. If you can hear a "y" sound in alleviate (as in "a-leev-<ins>y</ins>ait"), then you can simply use `KWR` to represent this sound, and write the rest of the vowels using the thumbs.
+
+Thinking about vowel pairs is a great way of understanding how  `KWR` can be used in these situations. However, if it is a bit slow, I recommend thinking about `KWR` as a "y" sound. We can approximate complicated vowel sounds just by using a "y" sound and a vowel we've learned before.
 
 ### Examples
 
+In the following examples, try to pronounce each word by approximating the SRUL pair with a "y" sound (listen to the video if you are having trouble). Notice how these approximations still resemble the word being pronounced.
+
 * appreciate `A/PRAOERB/KWRAEUT`
+  - `KWRAEU` represents "ia" vowel pair
 * aficionado `A/TPEURB/KWRO/TPHA/TKOE`
+  - `KWRO` represents "io" vowel pair
 * nefarious `TPHE/TPAEUR/KWRUS`
+  - `KWRU` represents the "iou" vowel (the "o" is silent)
 * video `SREUD/KWROE`
+  - `KWROE` represents the "eo" vowel
 
 ## Section practice
 
