@@ -51,7 +51,7 @@ To select text, simply include the `*` key in a movement command. Repeating the 
 
 ### Repeat the last command
 
-Instead of writing `#TPH*R/#TPH*R/#TPH*R/#TPH*R`, you can also use the number key to repeat the last outline: `#TPH*R/#/#/#`. Make sure the `plover-last-translation` plugin is installed.
+Instead of writing `#TPH*R/#TPH*R/#TPH*R/#TPH*R`, you can also use the number key to repeat the last outline: `#TPH*R/#/#/#`. Make sure the `plover-last-translation` plugin is installed (see below for instructions on how to install plugins).
 
 ### MacOS commands
 
@@ -79,7 +79,7 @@ You can download the modal movement dictionary [here](https://github.com/aerickt
 
 If you do not want to use modal dictionaries, you can also use the [semi-modal movement dictionary](https://github.com/aerickt/steno-dictionaries/blob/main/semi-modal-movement.json). This also contains movement strokes without the left hand starting chord.
 
-After downloading the dictionary by clicking the link above, you can add it to your stack. Keep it at the top of the list, but uncheck the box so that it is disabled by default. The idea is that you can enable this dictionary only when you need to move the text cursor.
+You can download the dictionary from the link above and make sure you add it to the top of your stack. Uncheck the box so that it is disabled by default. The idea is that you can enable this dictionary only when you need to move the text cursor.
 
 To do this, you will need to install the `plover-dict-commands` plugin. Go into the Plover plugins manager, scroll down to find it, and then install it. Make sure to restart Plover afterwards. Closing the main window is not sufficient. You will either have to press the restart button, or right click the Plover icon in the taskbar and press "Quit Plover".
 
