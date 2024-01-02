@@ -22,6 +22,8 @@ Believe in yourself! Face learning steno as a challenge!
 
 # How do I learn?
 
+## Lapwing chapters
+
 This series is aimed at being a complete guide to learning steno. While you will learn everything that you need to know to be fast at steno, practice and fluency is key.
 
 Each chapter in this series follows the same basic format: new theory and practice material introduced in subsections followed by a chapter test. The purpose of this test is to ensure that you have learned the material well enough. It is crucial that you are comfortable and well acquainted with each chapter before moving onto the next.
@@ -38,6 +40,42 @@ Everyone's threshold of being "comfortable" differs and it is up to you to decid
 * If you don't meet your completion goal, self-reflect on whether this was due to a one-time careless mistake or not enough practice
    * If the former is the case, you may be ready to proceed to the next chapter
    * If the latter is the case, take a break and come back to the chapter another time!
+
+## Incorporating steno into your computer usage
+
+It's always a good idea to apply your learning rather than just completing exercises in a textbook. However, I would recommend only incorporating steno into your computer usage once you have reached chapter 18. Before this, there will be many instances where you will not be able to figure out how to write certain words. This will encourage usage of the lookup tool.
+
+While not bad in and of itself, you have to learn how to use the lookup tool properly. If you are lacking knowledge in theory, you may not understand how the outlines correlate with the word you are looking up. This may lead to frustration and confusion about core aspects of Lapwing theory. Also, you may be tempted to learn the shortest outline available; however, this may not follow the theory at all.
+
+## The lookup tool
+
+If you still would like to incorporate steno into your daily computer usage early on, here are a few tips to help you use the lookup tool effectively.
+
+### Use the longest outline available
+
+Lapwing is full of briefs and write-outs. A brief is an *abbreviated* outline that is used for speed. It may not follow theory at all and can be completely arbitrary. On the other hand, write-outs are outlines that are logical and follow theory 100%. If you have never seen a word before, you would use a write-out since your theory provides you with a set of rules that you can use to break it into a steno outline.
+
+Due to the nature of briefs and write-outs, briefs tend to use fewer strokes and write-outs tend to use more. Looking up a word will result in all outlines regardless of if they are briefs or write-outs. Therefore, I recommend using the longest outline in the lookup tool as that is overwhelmingly likely to be a write-out that follows theory rules.
+
+In the following example, the first two entries are briefs, while the last two are write-outs. You should be using one of these two. Defaulting to the longest outline available is very safe.
+
+![](img/3-sufficient-lookup.png)
+
+### Be careful of hidden affixes
+
+The Lapwing dictionary may not contain every single valid outline. You will later learn of affix strokes which attach to root words. For example, the word "thoroughly" contains "thorough" as a road word and "-ly" as a suffix. One way to write "thoroughly" is `THOR/KWROE/HREU`. However, it does not show up in the dictionary:
+
+![](img/3-thoroughly-lookup.png)
+
+Instead, remove the "-ly" suffix and look up the word "thorough". You will find `THOR/KWROE` as a valid outline:
+
+![](img/3-thorough-lookup.png)
+
+To write the "-ly", you could look this up too:
+
+![](img/3-ly-lookup.png)
+
+The curly braces indicate that this word is special. In this case, the caret indicates that it will attach on that side. Putting these two outlines together, you would get `THOR/KWROE/HREU`. This is the canonical way you would write the word "thoroughly" even though it is not in the dictionary.
 
 # Cold turkey?
 
