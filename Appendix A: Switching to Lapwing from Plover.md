@@ -34,14 +34,14 @@ I created the initial Lapwing dictionary in early 2022 and have been refining it
 
 ## You should not learn Lapwing theory if...
 
-1. ... you are comfortable adding entries to your dictionary.
+1. ... you have your own rules to work around the inconsistencies of Plover.
 2. ... you have added well over a few hundred entries already.
 3. ... you brief quite heavily and have memorized many of those `main.json`.
 	- Lapwing does contain many briefs, but it is still missing quite a few briefs from `main.json`
-4. ... you prefer the flexibility of Plover theory and adapting your dictionary to your writing style.
+4. ... you prefer the openness of Plover theory and have adapted your dictionary to your writing style.
 5. ... you dislike the notion of having a single "correct" way to write out a word.
-6. ... you are looking for a theory that is not North American centric
-   - Sadly, there are currently no freely available steno theories (that I know of) which are based on other variants of English other than general North American
+6. ... you are looking for a theory that is not North American centric.
+   - Sadly, there are currently no freely available steno theories (that I know of) based on non-North American variants of English.
 
 ### Using both `main.json` and `lapwing-base.json`
 
