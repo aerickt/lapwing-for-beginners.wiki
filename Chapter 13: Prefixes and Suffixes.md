@@ -7,7 +7,8 @@
 1. Read [Prefix strokes](#prefix-strokes) (**20 minutes**)
 2. Read [Suffix strokes](#suffix-strokes) and complete the drills (**60 minutes**)
    - Repeat the drills as needed
-3. Attempt the [test](#chapter-13-test) (**20 minutes**)
+3. Read [Prefix priority](#prefix-priority) (**5 minutes**)
+4. Attempt the [test](#chapter-13-test) (**20 minutes**)
    * Practise as needed
 
 Remember to take breaks!
@@ -336,6 +337,24 @@ Thus, using the suffix strokes we have learned so far, we would write the above 
 * hasty `HAEUFT/KWREU`
 * luckily `HRUBG/KWREU/HREU`
 * basic `PWAEUS/KWREUBG`
+
+# Prefix priority
+
+When there are conflicts between prefixes strokes and words, the former will be given higher priority for the primary outline. The words will instead be briefed. This allows you to write complicated words fairly intuitively without having to explicitly remember prefixes. Of course, this does come at the cost of having to memorize more arbitrary briefs. Since common words are often briefed, however, it's not a whole lot of more memorization.
+
+| Prefix/word | Prefix Outline | Recommended word outline(s) | Explanation |
+| ---- | ---- | ---- | ---- |
+| a | `A` | `AEU` | `A*` is already used. |
+| bi- (by) | `PWAOEU` | `PWEU` | There is a three way conflict between "by", "bye", and "buy". |
+| be | `PWE` | `-B` | Useful in phrase briefs. |
+| for | `TPOR` | `TP-R` or `TPAURT` | Useful in phrases like "for the" `TP-RT`. |
+| in | `EUPB` | `TPH` | Useful in phrases like "in the" `TPH-T`. |
+| or | `OR` | `AOUR` or `AUR` | `O*R` is already used. |
+| out | `OUT` | `O*UT` or `AOUT` | Either works. |
+| on | `OPB` | `O*PB` or `AUPB` | Either works. |
+| tri- (try) | `TRAOEU` | `TRAO*EU` or `TREU` | The first is the more "formal" outline, but the second matches the pattern with "by". |
+
+You will see this table again in chapter 15 along with a more detailed explanation.
 
 # Looking up prefixes and suffixes
 
