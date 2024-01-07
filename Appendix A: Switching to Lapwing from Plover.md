@@ -161,6 +161,23 @@ You should also only use prefixes and suffixes when it semantically makes sense.
 
 Make sure to read [chapter 13](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-13:-Prefixes-and-Suffixes) and [chapter 14](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-14:-Suffix-Keys-and-Compound-Words) for more detail on how prefixes and suffixes work.
 
+
+Here are some common prefix strokes that take precedence over words:
+
+| Prefix/word | Prefix Outline | Recommended word outline(s) | Explanation |
+| ---- | ---- | ---- | ---- |
+| a | `A` | `AEU` | `A*` is already used. |
+| bi- (by) | `PWAOEU` | `PWEU` | There is a three way conflict between "by", "bye", and "buy". |
+| be | `PWE` | `-B` | Useful in phrase briefs. |
+| for | `TPOR` | `TP-R` or `TPAURT` | Useful in phrases like "for the" `TP-RT`. |
+| in | `EUPB` | `TPH` | Useful in phrases like "in the" `TPH-T`. |
+| or | `OR` | `AOUR` or `AUR` | `O*R` is already used. |
+| out | `OUT` | `O*UT` or `AOUT` | Either works. |
+| on | `OPB` | `O*PB` or `AUPB` | Either works. |
+| tri- (try) | `TRAOEU` | `TRAO*EU` or `TREU` | The first is the more "formal" outline, but the second matches the pattern with "by". |
+
+Multistroke prefixes also take precedence over multistroke words (e.g., `UPB/TKER` is the prefix "under-") and in these cases the word variant is written by using the asterisk key in the second stroke.
+
 ### Compound words
 
 Compound words are written by including the asterisk in the first stroke of the second word.
