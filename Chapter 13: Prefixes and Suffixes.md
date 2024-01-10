@@ -17,6 +17,7 @@ Remember to take breaks!
 
 * [Words with -y and -ly suffixes drill](practice/13-eu.txt)
 * [Words with -ar, -or, and -er suffixes drill](practice/13-ar-or-er.txt)
+* [Words with -ful and -ness suffixes drill](practice/13-ful-ness.txt)
 * [Right hand ment and let words](practice/11-rh-ment-and-let.txt)
 * [Right hand bl words drill](practice/11-rh-bl.txt)
 * [Right hand kwr suffix words drill](practice/13-kwr.txt)
@@ -195,7 +196,7 @@ These suffixes are composed entirely of consonant keys on the right hand.
 
 ### Practice material
 
-[Words with -ful and -ness suffixes drill](#practice/13-ful-ness.txt)
+[Words with -ful and -ness suffixes drill](practice/13-ful-ness.txt)
 
 ## Right hand compound cluster suffixes
 
