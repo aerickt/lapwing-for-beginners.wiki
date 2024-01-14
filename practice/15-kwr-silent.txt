@@ -74,6 +74,4 @@ encourage	EPB/KORPBLG
 emulate	EPL/KWRAOU/HRAEUT
 emend	EPL/KWREPBD
 exasperate	EBG/SAS/PER/KWRAEUT
-eligible	EL/KWREU/SKWREUBL
-elite	EL/KWREUT
 esophagus	ES/KWRO/TPA/TKPWUS
