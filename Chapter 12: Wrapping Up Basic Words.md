@@ -59,11 +59,24 @@ Words spelled with "ch" can sometimes be homophones with words spelled with only
 
 ## `-S` for all s
 
-Always use `-S` for an ending "s" letter, regardless of if it is pronounced as a "z".
+Use `-S` for an ending "s" letter, regardless of if it is pronounced as a "z".
 
 ### Examples
 * fuse `TPAOUS`
 * cruise `KRAOUS`
+
+## Conflicts
+
+You will inevitably run into some conflicts such as "race", "raise", "raze", and "raiz". `-S` is given to "race" since it has an "s" sound, but how do we deal with the rest? It's actually entirely up to you as to how you might want to proceed. Conflicts such as these are tricky because they don't appear very often so trying to organize them with rules will not be very effective since these rules will not show up anywhere else.
+
+By default, Lapwing gives `-Z` to "raise" since it's quite common and is spelled with an "s" (thereby giving it higher priority, in a sense). To write "raze", you'd use an alternative vowel chord: `RAEZ`. Finally, for "raiz", you could use the asterisk key. Although, this word isn't even in the default dictionary. Thus, you'd write these words like so:
+
+* "race" `RAEUS`
+* "raise" `RAEUZ`
+* "raze" `RAEZ`
+* "raiz" `RA*EUZ`
+
+This just illustrates how messy the English language can be and how designing a theory to work around all of these conflicts without any arbitrary rules/briefs can be a difficult task. When you run into conflicts with more than three words in the future, do remember that (unless explicitly stated) it is perfectly acceptable (even expected!) to change around some outlines. It's best to create rules that make sense to you instead of memorizing someone else's personal intuition.
 
 ## y sound without the letter y
 
