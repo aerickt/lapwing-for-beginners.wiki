@@ -133,7 +133,6 @@ fleck	TPHREBG
 nuke	TPHAOUBG
 nook	TPHAOBG
 name	TPHAEUPL
-enemy	TPHAEPL
 knack	TPHABG
 gnome	TPHOEPL
 nom	TPHOPL
