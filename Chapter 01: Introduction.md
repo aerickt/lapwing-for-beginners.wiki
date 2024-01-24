@@ -36,8 +36,8 @@ In our example, `PL` in `KOPL` represents the ending "m" consonant; `HR` in `PHR
 
 The following table illustrates the sounds that each key group represents in our example.
 
-|  |  |  |
-| - | - | - | - | - | - | - | - | - | - | - | - |
+| | | | | | | | | | |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Steno Keys** | `K` | `O` | `PL` | | `P` | `HR` | `EU` | | `K` | `AEU` | `T` |
 | **Sounds** | c | o | m | | p | l | i | | c | ay | t |
 
