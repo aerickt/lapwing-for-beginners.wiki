@@ -2,9 +2,9 @@
 
 # Steno is difficult
 
-Before starting to learn steno, it is important to know that it is not something that can be easily picked up within a week. Personally, it took me about 3 months to achieve a consistent 30 WPM speed. While not nearly as difficult as learning a new language, the difficulty is definitely comparable to learning a musical instrument—I definitely agree with this as an individual who has learned several instruments in the past. Learning steno takes a lot of practice and a lot of patience. You should not be expecting to double your typing speed in a few months.
+Before starting to learn steno, it is important to know that it is not something that can be easily picked up within a week. Personally, it took me about 3 months to achieve a consistent 30 WPM speed. While not nearly as difficult as learning a new language, the difficulty is definitely comparable to learning a musical instrument—I definitely agree with this as an individual who has learned several instruments in the past. Learning steno takes a lot of practice and a lot of patience. You should not be expecting to double your typing speed in just a month.
 
-It took me about 6 months to reach 150 WPM on some TypeRacer quotes, but my speed varied quite a lot as novel and unfamiliar words would throw me off (especially as I was using Plover theory). While my top speed was indeed quite fast during this period, my average speed of 90 WPM wasn't significantly faster than the average typist.
+It took me about 6 months to reach 150 WPM on some TypeRacer quotes, but my speed varied quite a lot as novel and unfamiliar words would throw me off (especially as I was using Plover theory). While my top speed was indeed quite fast during this period, my average speed of 90 WPM wasn't significantly faster than a good QWERTY typist.
 
 After another 6 months I was at a consistent 180 WPM on most Monkeytype quotes. Another year and a half after that, I completely switched to steno for all computer tasks.
 
@@ -45,7 +45,7 @@ Everyone's threshold of being "comfortable" differs and it is up to you to decid
 
 It's always a good idea to apply your learning rather than just completing exercises in a textbook. However, I would recommend only incorporating steno into your computer usage once you have reached chapter 18. Before this, there will be many instances where you will not be able to figure out how to write certain words. This will encourage usage of the lookup tool.
 
-While not bad in and of itself, you have to learn how to use the lookup tool properly. If you are lacking knowledge in theory, you may not understand how the outlines correlate with the word you are looking up. This may lead to frustration and confusion about core aspects of Lapwing theory. Also, you may be tempted to learn the shortest outline available; however, this may not follow the theory at all.
+While not bad in and of itself, you have to learn how to use it properly. If you are lacking knowledge in theory, you may not understand how the outlines correlate with the word you are looking up. This may lead to frustration and confusion about core aspects of Lapwing theory. Also, you may be tempted to learn the shortest outline available; however, this likely does not follow Lapwing theory very closely.
 
 ## The lookup tool
 
@@ -55,7 +55,7 @@ If you still would like to incorporate steno into your daily computer usage earl
 
 Lapwing is full of briefs and write-outs. A brief is an *abbreviated* outline that is used for speed. It may not follow theory at all and can be completely arbitrary. On the other hand, write-outs are outlines that are logical and follow theory 100%. If you have never seen a word before, you would use a write-out since your theory provides you with a set of rules that you can use to break it into a steno outline.
 
-Due to the nature of briefs and write-outs, briefs tend to use fewer strokes and write-outs tend to use more. Looking up a word will result in all outlines regardless of if they are briefs or write-outs. Therefore, I recommend using the longest outline in the lookup tool as that is overwhelmingly likely to be a write-out that follows theory rules.
+Due to the nature of briefs and write-outs, briefs tend to use fewer strokes and write-outs tend to use more. When you type in a word into the lookup tool, both briefs and write-out entries will be present. I recommend using the longest outline in the lookup tool as that is overwhelmingly likely to be a write-out.
 
 In the following example, the first two entries are briefs, while the last two are write-outs. You should be using one of these two. Defaulting to the longest outline available is very safe.
 

@@ -1,6 +1,6 @@
 **Chapter 02 of 26**
 
-Steno is not like alternative keyboard layouts that you simply have to switch to in your operating system's settings. To reach higher speeds than typing, you do need to have specialized hardware. Furthermore, steno requires some sort of engine that translates between the keys you press and the words that are outputted.
+Steno is unlike alternative keyboard layouts that can easily be switched in your operating system's settings. Steno requires specialized hardware and a steno engine that translates the keys you press into the words to be outputted. This chapter will go over both steno keyboards (hardware) and the software required.
 
 # Steno Hardware
 
@@ -12,7 +12,7 @@ There are two reasons why specialized keyboards are needed for steno. First of a
 
 ![Most fingers are responsible for multiple keys. Often you will have to press two keys with the same finger by pressing in between the keys.](img/2-key-positions.png)
 
-That said, the first steno board I ever used was an NKRO keyboard that I bought for $30 used. It came with loud and heavy 60 gram switches. As you'll often be pressing around 6 keys per stroke, you want to have very light keys. With this cheap keyboard, I could only steno for a minute before my wrists started burning. 
+That being said, the first steno board I ever used was an NKRO keyboard that I bought for $30 used. It came with loud and heavy 60 gram switches. As you'll often be pressing around 6 keys per stroke, you want to have very light keys. With this cheap keyboard, I could only steno for about a minute before my wrists started burning. 
 
 For comparison, professional steno machines have tension mechanisms that bottom out at as low as 10 grams regardless of how many keys are pressed.
 
@@ -24,7 +24,7 @@ If possible, I would also recommend flipping the top row of keycaps to bring the
 
 ![](img/2-inverted.png)
 
-It is definitely possible to learn theory with a regular keyboard (even one that doesn't support n-key rollover) but it can be frustrating.
+It is definitely possible to learn theory with a regular keyboard (even one that doesn't support n-key rollover) but it might be frustrating depending on your patience.
 
 # Steno Software
 
@@ -32,21 +32,24 @@ To get started learning steno, you're going to need to install [Plover](https://
 
 Head on over to the [releases](https://github.com/openstenoproject/plover/releases) page and scroll down until you see "assets". Open the dropdown and click on the file that applies to your operating system.
 
+* For Linux, click on "Linux: AppImage".
+
+* For macOS, click on "macOS: Disk Image".
+
+* For Windows, click on "Windows: Installer".
+
 ![](img/2-download.gif)
 
-For Linux, click on "Linux: AppImage".
-
-For macOS, click on "macOS: Disk Image".
-
-For Windows, click on "Windows: Installer".
-
-Next, make sure to follow the installation guide [here](https://github.com/openstenoproject/plover/wiki/Installation-Guide#installation).
+Next, make sure to follow the installation guide [here](https://github.com/openstenoproject/plover/wiki/Installation-Guide#installation). There are certain steps involved, especially for Linux and Mac users, which you must follow to get Plover working.
 
 Once you open Plover, you should have a window that looks like this:
 
 ![](img/2-main-window.png)
 
-Next, you should set up your hardware properly (make sure you follow the guides that come with your product or ask for help in the [Plover Discord server](https://discord.gg/dwcvZXVAgA)). If you are using a regular keyboard, just set the machine to "Keyboard" and set Plover's output to "Enabled".
+Next, you should set up your hardware properly (make sure you follow the guides that come with your product or ask for help in the [Plover Discord server](https://discord.gg/dwcvZXVAgA)). If you are having trouble, take a look at [this video]() describing how to get a Gemini PR device working with Plover. The steps shown in that video will work for all hobbyist steno keyboards.
+
+
+On the other hand, if you are using a regular keyboard, just set the machine to "Keyboard" and set Plover's output to "Enabled".
 
 > On macOS, you will need to enable assistive permissions for Plover to correctly output (see the installation guide). Sometimes, you may also need to remove Plover from the list and add it back (especially after updates).
 
