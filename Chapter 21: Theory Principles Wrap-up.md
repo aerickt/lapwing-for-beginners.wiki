@@ -229,21 +229,48 @@ If you feel uncomfortable that this is doubling a consonant between two strokes,
 
 # Prefix outline conflicts
 
-Lapwing will *generally* prefer the prefix variant of an outline if a complete word and a prefix exist. Apart from briefs (such as those mentioned in chapter 15), use the asterisk key in the last stroke of the outline for the word variant.
+## Single stroke briefed prefixes
 
-These are some examples:
+Here are once again the tables from chapter 12 and 15:
 
-| Prefix/word | Prefix Outline | Word outline |
+| Prefix/word | Prefix Outline | Recommended word outline(s) | Explanation |
+| ---- | ---- | ---- | ---- |
+| a | `A` | `AEU` | `A*` is already used. |
+| bi- (by) | `PWAOEU` | `PWEU` | There is a three way conflict between "by", "bye", and "buy". |
+| be | `PWE` | `-B` | Useful in phrase briefs. |
+| for | `TPOR` | `TP-R` or `TPAURT` | Useful in phrases like "for the" `TP-RT`. |
+| in | `EUPB` | `TPH` | Useful in phrases like "in the" `TPH-T`. |
+| or | `OR` | `AOUR` or `AUR` | `O*R` is already used (see below). |
+| out | `OUT` | `O*UT` or `AOUT` | Either works (see below). |
+| on | `OPB` | `O*PB` or `AUPB` | Either works (see below). |
+| tri- (try) | `TRAOEU` | `TRAO*EU` or `TREU` | The first is the more "formal" outline, but the second matches the pattern with "by". |
+
+### Three way conflict between "by", "bye", and "buy":
+
+| Word | Outline |
+| ---- | ---- |
+| by | `PWEU` |
+| bye | `PW*EU` |
+| buy | `PWAO*EU` |
+
+Again, feel free to change around these outlines.
+
+## Generic way of dealing with multisyllable prefix outlines
+
+Press the asterisk in the last stroke of a multisyllable outline to get the word variant.
+
+| Prefix/word | Prefix Outline | Word Outline |
 | ---- | ---- | ---- |
 | auto | `AU/TOE` | `AU/TO*E` |
 | intro | `EUPB/TROE` | `EUPB/TRO*E` |
-| on | `OPB` | `O*PB` |
-| over | `OE/SRER` or `OEFR` | `OE/SR*ER` or `O*EFR`|
+| over | `OE/SRER` | `OE/SR*ER` |
 | under | `UPB/TKER` | `UPB/TK*ER` |
+
+Some of these can also be briefed. Feel free to use the look up and discover briefs.
 
 ## Special conflicts
 
-Another technique for disambiguating between prefixes and words is using alternative vowels. This is recommended over using the asterisk key when writing these words:
+Another technique for disambiguating between prefixes and words is using alternative vowels. One common case is using `AU` instead of `OE` and `O`. This is sometimes recommended over using the asterisk key as it is much easier to press:
 
 | Prefix/word | Prefix Outline | Word outline |
 | ---- | ---- | ---- |
