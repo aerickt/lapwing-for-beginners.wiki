@@ -57,7 +57,7 @@ To select text, simply include the `*` key in a movement command. Repeating the 
 
 ### Repeat the last command
 
-Instead of writing `#TPH*R/#TPH*R/#TPH*R/#TPH*R`, you can also use the number key to repeat the last outline: `#TPH*R/#/#/#`. Make sure the `plover-last-translation` plugin is installed (see below for instructions on how to install plugins).
+Instead of writing `#TPH*R/#TPH*R/#TPH*R/#TPH*R`, you can also use the number key to repeat the last outline: `#TPH*R/#/#/#`. Make sure the `plover-last-translation` plugin is installed (see above for instructions on how to install plugins).
 
 ### MacOS commands
 
