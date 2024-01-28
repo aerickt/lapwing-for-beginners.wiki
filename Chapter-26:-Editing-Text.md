@@ -24,6 +24,8 @@ Here's a table of all basic movement commands:
 | `#TPH-LG` | End ![](img/26-end.png) |
 | `#TPH-FPL` | Top (Ctrl+Home) ![](img/26-top.png) |
 | `#TPH-RBG` | Bottom (Ctrl+End) ![](img/26-bottom.png) |
+| `#TPH-RPG` | Page up ![](img/26-page-up.png) |
+| `#TPH-FBL` | Page down ![](img/26-page-down.png) |
 
 You can think of the `-RPBG` as an arrow key cluster and `#TPH` as a starting chord.
 
