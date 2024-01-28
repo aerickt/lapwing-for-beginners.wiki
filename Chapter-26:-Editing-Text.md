@@ -127,11 +127,9 @@ sudo dfu-util -d 1eaf:0003 -a 2 -D "noll_multisteno.bin"
 
 [Javelin](https://lim.au/#/software/javelin-steno) is a steno engine that is contained within a keyboard's firmware. This allows the keyboard to act a steno writer without having to install Plover on the host machine. It is very useful for using steno on multiple devices without having to worry about installing Plover or syncing dictionaries; the entirety of the translation from steno strokes to text happens on the keyboard itself.
 
-Javelin is compatible with several steno keyboards such as the Uni v4 and the Polyglot. It is much easier to create custom firmware builds and flash binaries to these keyboards via the Javelin Steno Firmware Builder.
+Javelin is compatible with several steno keyboards such as the Uni v4 and the Polyglot. It is much easier to create custom firmware builds and flash binaries to these keyboards via the Javelin Steno Firmware Builder. By checking the "Show expert options" at the very top of the page, you have the option of enabling first up chord send and/or repeat.
 
-By checking the "Show expert options" at the very top of the page, you have the option of enabling first up chord send and/or repeat.
-
-If you don't intend to use Javelin's embedded steno capability, you can also still use Plover with binaries from the Javelin Firmware Builder. For each keyboard, you will have to press a key combination to switch it into Gemini PR for usage with Plover.
+If you don't intend to use Javelin's embedded steno capability, you can also still use Plover with keyboards that have Javelin firmware. For each keyboard, you will have to press a key combination to switch it into Gemini PR for usage with Plover.
 
 # Copying, pasting, and deleting text
 
