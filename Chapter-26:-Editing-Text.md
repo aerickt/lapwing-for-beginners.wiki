@@ -1,4 +1,4 @@
-**Chapter 25 of 26**
+**Chapter 26 of 26**
 
 Lapwing contains some limited movement commands by default. However, if you want to switch to steno full time, you will have to incorporate another method for movement. This chapter goes over the default movement commands in `lapwing-base.json` as well as some additional methods you can use.
 
