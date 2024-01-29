@@ -279,8 +279,6 @@ This chapter's test consists of all the vowel drills you have done so far  (incl
 
 ## Recommended completion goal
 
-**Aim for 15–40 WPM with 90% accuracy.**
-
-These requirements are a little bit higher than previous tests as it is very important that you are familiar with vowels (being one of the hardest aspects of steno). Furthermore, you have also been learning steno for a fair bit so your fingers should be pretty comfortable (and quick) on the steno layout!
+**Aim for 15–40 WPM with 80% accuracy.**
 
 **You may use the test material as practice!**
