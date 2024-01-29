@@ -33,11 +33,11 @@ So far, we have just been using Plover without any modifications. As this series
 
 ## Using the all-in-one plugin
 
-In Plover's main window, click on the `Tools` dropdown menu and select the plugins manager. Scroll down until you see `plover-lapwing-aio` and select it. Press the `Install/Update` plugin and make sure to press restart afterwards.
+In Plover's main window, click on the `Tools → Plugins Manager`. Scroll down until you see `plover-lapwing-aio` and select it. Press the `Install/Update` plugin and make sure to press restart afterwards.
 
 > NOTE: just closing the main window is not sufficient to restart Plover. **You will have to press the restart button or manually quit Plover by going to `File → Quit Plover` and opening Plover again.**
 
-Once Plover has been restarted, click on `Configure` and head on over to the `System` tab. Press the dropdown and change the system to `Lapwing`. Press `Apply` and `OK`—you should now be good to go!
+Once Plover has been restarted, in Plover's main window, click on `Configure → System` and change the system to `Lapwing`. Press `Apply` and `OK`—you should now be good to go!
 
 ## Setting up Lapwing manually
 

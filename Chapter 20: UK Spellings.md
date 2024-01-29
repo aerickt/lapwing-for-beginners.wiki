@@ -16,9 +16,9 @@ Lapwing theory is very North American centred as that is the dialect of English 
 
 Ideally, there would be a separate stand-alone lapwing dictionary for British English, but creating one would be very difficult, particularly for someone who does not speak this dialect. If you would like to contribute a lapwing dictionary for British speakers, please do get in touch!
 
-# Adding `lapwing-uk-additions.json`
+## `lapwing-uk-additions.json`
 
-Right click [this link](https://raw.githubusercontent.com/aerickt/steno-dictionaries/main/lapwing-uk-additions.json) and select "save link as" (or an equivalent button in your browser). Save this dictionary in the same place as `lapwing-base.json`. Then, in Plover's main window, click on the green plus button and select the "load dictionary" option. Then, you may select `lapwing-uk-additions.json` which you have just downloaded. Make sure that you place this dictionary higher up than `lapwing-base.json` in your dictionary stack.
+If you're using the `plover-lapwing-aio` plugin, then everything is already configured for you. If not, you will have to add the dictionary manually by downloading it from [this link](https://raw.githubusercontent.com/aerickt/steno-dictionaries/main/lapwing-uk-additions.json).
 
 # Quick switching
 
