@@ -812,6 +812,8 @@ This chapter's test consists of the words listed on this page. Use the following
 
 ## Recommended completion goal
 
-**Aim for 40–60 WPM with 90% accuracy.**
+This is only a suggestion; it is not a requirement to move to the next chapter!
+
+**Aim for 10–40 WPM with 90% accuracy.**
 
 **You may use the test material as practice!**
