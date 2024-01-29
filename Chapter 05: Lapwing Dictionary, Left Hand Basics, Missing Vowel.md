@@ -4,7 +4,7 @@
 
 **Recommended time to spend on this chapter: 2–5 days.**
 
-1. Set up [`lapwing-base.json`](#lapwing-dictionary) (**5 minutes**)
+1. Set up [Lapwing](#lapwing-dictionary) (**5 minutes**)
 2. Familiarize yourself with [Typey Type](#typey-type) (**5 minutes**)
    * Play around with various settings if you'd like
 3. Read [Basic phonetics—single syllable words](#basic-phoneticssingle-syllable-words) and complete the drill (**20 minutes**)
@@ -28,46 +28,20 @@ Remember to take breaks!
 * [Single syllable dbl words drill](practice/5-single-syllable-dbl.txt)
 * [Chapter 5 test](practice/5-test.txt)
 
-# Lapwing dictionary
-So far, we have just been using Plover as is, without adding our own dictionaries to it. As this series is about learning Lapwing theory, it's important that we add the correct dictionary.
+# Lapwing setup
+So far, we have just been using Plover without any modifications. As this series is about learning Lapwing theory, it's important that we set up Plover correctly. There are two options: you can install the `plover-lapwing-aio` plugin or you can add the `lapwing-base.json` dictionary manually. I only recommend the latter if you already have a highly customized Plover setup.
 
-You can download the dictionary by right clicking [this link](https://raw.githubusercontent.com/aerickt/steno-dictionaries/main/lapwing-base.json) and selecting "save link" (or "download link" or something similar) and saving the dictionary to a convenient location on your computer.
+## Using the all-in-one plugin
 
-Next, in the Plover main window, click on the green plus button:
+In Plover's main window, click on the `Tools` dropdown menu and select the plugins manager. Scroll down until you see `plover-lapwing-aio` and select it. Press the `Install/Update` plugin and make sure to press restart afterwards.
 
-![](img/5-load-dictionary.png)
+> NOTE: just closing the main window is not sufficient to restart Plover. **You will have to press the restart button or manually quit Plover by going to `File → Quit Plover` and opening Plover again.**
 
-Select "Load dictionaries" and you will be greeted with a window to select the `lapwing-base.json` file that you downloaded earlier. Next, click on "main.json" and press the red X button to delete it from your dictionary stack. Do the same for commands.json.
+Once Plover has been restarted, click on `Configure` and head on over to the `System` tab. Press the dropdown and change the system to `Lapwing`. Press `Apply` and `OK`—you should now be good to go!
 
-You should now only be left with `lapwing-base.json` and `user.json`. Select user.json and move it above `lapwing-base.json` using the blue arrow keys.
+## Setting up Lapwing manually
 
-You may also download the [uk-additions dictionary](https://raw.githubusercontent.com/aerickt/steno-dictionaries/main/lapwing-uk-additions.json) and add it **above** `lapwing-base.json` if you want alternative UK spellings.
-
- > Note that lapwing is unfortunately North American centric and this dictionary does not do a great job at accounting for pronunciation differences, nor does it prioritize British spellings. This combination of the base dictionary and the UK additions is a good compromise for those who use both spellings frequently (for example, Canadians and Australians).
-
-## Relocate the number key
-
-On professional steno machines, there is a long key that runs at the very top of the steno layout (called the number bar). It is in a somewhat awkward location, but for most mainstream steno theories, it doesn't matter; it is only used for writing numbers.
-
-![](img/5-professional-machines.png)
-
-However, Lapwing theory uses the number key quite extensively (especially in proper nouns) and therefore puts it in a more convenient location. Lapwing removes one of the redundant `S` keys on the left and replaces it with the number key.
-
-![](img/5-top-s-number.png)
-
-This key is not configured by default, so you will have to change it yourself. In the main window of Plover, go to configure → machine.
-
-Scroll down to the keymap, and change either `S1` or `q` to `#` depending on whether you are using Gemini PR or keyboard as the machine.
-
-![](img/5-top-s.png)
-
-Triple click on the cell next to the key to open the dropdown. From there, you will be able to change the action to `#`.
-
-## Optionally install the last_translation plugin
-
- > This plugin allows you to repeat the last translation via a single-stroke outline. In `lapwing-base.json`, this outline is simply pressing the number key on its own: `#`.
-
-In Plover, go to tools → plugins manager, and install the "plover-last-translation" plugin. Once this is done, make sure to restart Plover by pressing the "restart" button.
+Please see [Appendix B](https://github.com/aerickt/lapwing-for-beginners/wiki/Appendix-B:-Setting-Up-Lapwing-Manually) if you wish to set up Lapwing dictionaries manually.
 
 # Typey Type
 

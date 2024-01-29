@@ -20,15 +20,17 @@ Here is a non-exhaustive table of some common phrase briefs.
 
 Again, if you come across a phrase that you think could be briefed, try looking it up first. If an outline is not available, this is where you should add your own!
 
-Lapwing doesn't contain many phrase briefs (compared to other theories), but this is because I recommend learning a phrasing system like Jeff's phrasing.
+Lapwing doesn't contain many phrase briefs (compared to other theories), but this is because I recommend learning Jeff's phrasing. It is a very useful system that is already packaged in the `plover-lapwing-aio` plugin.
 
 # Jeff's phrasing
 
-To add Jeff's phrasing to Plover, first go to the plugins manager and install the `plover-python-dictionary` plugin. Make sure to restart Plover after installation has completed by using the `Restart` button or manually quitting Plover by going to `File` → `Quit Plover` in the toolbar. Just closing the main window is not enough.
+Jeff's phrasing system enables writing many common phrases, especially those that involve pronouns and verbs. For example, have a look at the following monkeytype quote:
 
-After you have done that, download Jeff's phrasing by right clicking on [this link](https://raw.githubusercontent.com/jthlim/jeff-phrasing/main/jeff-phrasing.py) and selecting `Save link as` or similar in your browser. If you are on Windows, make sure that you save this as a python file and not as a text file, otherwise you will may not be able to add it to Plover.
+> **They used to** tell me **I was** building a dream, and so I followed the mob. When there was earth to plow or guns to bear, **I was** always there, right on the job. **They used to** tell me **I was** building a dream with peace and glory ahead. Why should I be standing in line just waiting for bread? Once I built a railroad, **I made** it run. Made it race against time. Once I built a railroad, now it's done. Brother, **can you** spare a dime?
 
-Once you have saved the python file to somewhere on your computer, go to the Plover main window and press the green plus button on the bottom. Click on `Load dictionaries` and select the python file you had saved earlier. You should now be ready to start learning Jeff's phrasing!
+Every bolded phrase can be written in one stroke using Jeff's phrasing. There are likely some that I have also missed, as I personally do not go beyond the basics of Jeff's phrasing.
+
+> NOTE: this requires the `plover-python-dictionary` plugin if you are not using `plover-lapwing-aio` as well as adding the dictionary from [here](https://raw.githubusercontent.com/jthlim/jeff-phrasing/main/jeff-phrasing.py).
 
 ## Basics
 

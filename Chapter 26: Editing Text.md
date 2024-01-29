@@ -2,11 +2,9 @@
 
 Lapwing contains some limited movement commands by default. However, if you want to switch to steno full time, you will have to incorporate another method for movement. This chapter goes over the default movement commands in `lapwing-base.json` as well as some additional methods you can use.
 
-# Installing plugins
+# Installing extra plugins
 
-Beyond basic movement, several other advance techniques require installing plugins. To do this, open the main window of Plover. Click on "Plugins Manager" under the "Tools" menu. There, you can select plugins you want to install. Make sure you restart Plover afterwards either by pressing the restart button, or manually quitting Plover and starting it again. Just closing the main window will not quit Plover—you will have to click "Quit Plover" when you right click the icon in the taskbar, or in the "File" menu.
-
-![](img/26-plover-dict-commands.png)
+If you are using the `plover-lapwing-aio` plugin, everything is already configured for you. If not, you will have to install some plugins for each method. See the Plover wiki page on [installing plugins](https://github.com/openstenoproject/plover/wiki/installing-plugins) for instructions.
 
 # Movement
 
@@ -59,7 +57,9 @@ To select text, simply include the `*` key in a movement command. Repeating the 
 
 ### Repeat the last command
 
-Instead of writing `#TPH*R/#TPH*R/#TPH*R/#TPH*R`, you can also use the number key to repeat the last outline: `#TPH*R/#/#/#`. Make sure the `plover-last-translation` plugin is installed (see above for instructions on how to install plugins).
+Instead of writing `#TPH*R/#TPH*R/#TPH*R/#TPH*R`, you can also use the number key to repeat the last outline: `#TPH*R/#/#/#`.
+
+> NOTE: this requires the `plover-last-translation` plugin if you are not using `plover-lapwing-aio`.
 
 ### MacOS commands
 
@@ -75,7 +75,7 @@ With a modal movement dictionary, writing a regular movement stroke will turn th
 
 ![](img/26-modal-movement.gif)
 
-These dictionaries require the `plover-modal-dictionary` plugin. You can download the modal movement dictionary [here](https://github.com/aerickt/steno-dictionaries/blob/main/movement.modal). Add it to your dictionary stack like any other, and make sure it is above `lapwing-base.json`.
+> NOTE: this requires the `plover-modal-dictionary` plugin if you are not using `plover-lapwing-aio`. You will also have to add and download the [modal movement dictionary](https://github.com/aerickt/steno-dictionaries/blob/main/movement.modal).
 
 > NOTE: this plugin is incompatible with some plugins such as plover-clippy. The creator has expressed that it is a bit of a hacky plugin.
 
@@ -83,9 +83,11 @@ These dictionaries require the `plover-modal-dictionary` plugin. You can downloa
 
 If you do not want to use modal dictionaries, you can also use the [semi-modal movement dictionary](https://github.com/aerickt/steno-dictionaries/blob/main/semi-modal-movement.json). This also contains movement strokes without the left hand starting chord.
 
+> NOTE: this requires the `plover-dict-commands` plugin if you are not using `plover-lapwing-aio`.
+
 You can download the dictionary from the link above and make sure you add it to the top of your stack. Uncheck the box so that it is disabled by default. The idea is that you can enable this dictionary only when you need to move the text cursor.
 
-To do this, you will need to install the `plover-dict-commands` plugin. Next, you will need to add a toggling entry to one of your dictionaries:
+To achieve this, you will need to add a toggling entry to one of your dictionaries:
 
 ![](img/26-semi-modal-movement-entry.png)
 
