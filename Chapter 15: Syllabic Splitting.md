@@ -363,6 +363,6 @@ This chapter's test consists of all the practice drills you have done in this ch
 
 ## Recommended completion goal
 
-**Aim for 30–50 WPM with 90% accuracy.**
+**Aim for 10–40 WPM with 90% accuracy.**
 
 **You may use the test material as practice!**

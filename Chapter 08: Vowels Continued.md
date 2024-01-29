@@ -279,6 +279,6 @@ This chapter's test consists of all the vowel drills you have done so far  (incl
 
 ## Recommended completion goal
 
-**Aim for 15–40 WPM with 80% accuracy.**
+**Aim for 10–20 WPM with 90% accuracy.**
 
 **You may use the test material as practice!**
