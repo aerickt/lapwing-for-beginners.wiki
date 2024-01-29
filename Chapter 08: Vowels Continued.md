@@ -232,7 +232,7 @@ You may wonder about, or even encounter a few 3-way conflicts. For example, "pai
 
 By default the Lapwing dictionary assigns `PAER` to "pear" and `PA*EUR` to "pare". The reason for this is that "pear" is much more common and is considered higher priority than "pare". You are, of course, free to disagree with this logic and change things around! It is really up to you how you want to deal with these conflicts.
 
-> NOTE: Considering priority based on how common words are is generally used as a last resort where the rules are fuzzy or nonexistent (like in this example). You will not see this in any concrete Lapwing rules.
+> NOTE: considering priority based on how common words are is generally used as a last resort where the rules are fuzzy or nonexistent (like in this example). You will not see this in any concrete Lapwing rules.
 
 ## Section practice
 

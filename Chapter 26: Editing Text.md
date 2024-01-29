@@ -77,7 +77,7 @@ With a modal movement dictionary, writing a regular movement stroke will turn th
 
 These dictionaries require the `plover-modal-dictionary` plugin. You can download the modal movement dictionary [here](https://github.com/aerickt/steno-dictionaries/blob/main/movement.modal). Add it to your dictionary stack like any other, and make sure it is above `lapwing-base.json`.
 
-> NOTE: This plugin is incompatible with some plugins such as plover-clippy. The creator has expressed that it is a bit of a hacky plugin.
+> NOTE: this plugin is incompatible with some plugins such as plover-clippy. The creator has expressed that it is a bit of a hacky plugin.
 
 ### Semi-modal movement
 

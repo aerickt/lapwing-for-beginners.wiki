@@ -26,7 +26,7 @@ A write-out refers to an outline that adheres to theory principles very closely.
 
 Some words do not have a write-out entry and will only have a brief which needs to be memorized. On the other hand, some words may only have a write-out. Finally, some may also have a brief and a write-out. If no explanation is provided, you may use either one.
 
-> NOTE: You may find other briefs in the dictionary that are not mentioned in this page. I recommend not using them until you are speedbuilding and are comfortable with your dictionary.
+> NOTE: you may find other briefs in the dictionary that are not mentioned in this page. I recommend not using them until you are speedbuilding and are comfortable with your dictionary.
 
 ## How to complete this chapter
 
