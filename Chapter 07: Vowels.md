@@ -160,7 +160,9 @@ This chapter's test consists of all the practice drills you have done in this ch
 
 [Click here to access the chapter 7 test](practice/7-test.txt)
 
-# Recommended completion goal
+## Recommended completion goal
+
+This is only a suggestion; it is not a requirement to move to the next chapter!
 
 **Aim for 10–20 WPM with 90% accuracy.**
 
