@@ -179,3 +179,10 @@ raunch	RAUFRPB
 ranch	RAFRPB
 arch	AFRPB
 inch	EUFRPB
+spacious	SPAEURBS
+vicious	SREURBS
+nauseous	TPHAURBS
+cautious	KAURBS
+precious	PRERBS
+luscious	HRAOURBS
+

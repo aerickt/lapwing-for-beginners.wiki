@@ -598,3 +598,9 @@ hunk	H*UPBG
 rank	RA*PBG
 rink	R*EUPBG
 ink	*EUPBG
+spacious	SPAEURBS
+vicious	SREURBS
+nauseous	TPHAURBS
+cautious	KAURBS
+precious	PRERBS
+luscious	HRAOURBS

@@ -17,9 +17,9 @@ Remember to take breaks!
 
 # Useful links
 
-* [Single syllable right hand n, j, and lj words drill](practice/10-single-syllable-rh-n-j-lj.txt)
-* [Single syllable right hand rv, rf, ng, and nk words](practice/10-single-syllable-rh-rv-rf-ng-nk.txt)
-* [Single syllable right hand ch, sh, and rch/nch words](practice/10-single-syllable-ch-sh-rch.txt)
+* [Single syllable right hand n, j, and lj words drill](practice/10-rh-n-j-lj.txt)
+* [Single syllable right hand rv, rf, ng, and nk words](practice/10-rh-rv-rf-ng-nk.txt)
+* [Single syllable right hand ch, sh, and rch/nch words](practice/10-ch-sh-rch.txt)
 * [Chapter 10 test](practice/10-test.txt)
 
 # Right hand n, j, and lj
@@ -51,7 +51,7 @@ Remember to take breaks!
 
 ## Section practice
 
-[Single syllable right hand n, j, and lj/lch words](practice/10-single-syllable-rh-n-j-lj.txt)
+[Single syllable right hand n, j, and lj/lch words](practice/10-rh-n-j-lj.txt)
 
 # Right hand rv, rf, ng, and nk
 
@@ -88,12 +88,13 @@ Remember to take breaks!
 
 ## Section practice
 
-[Single syllable right hand rv, rf, ng, and nk words](practice/10-single-syllable-rh-rv-rf-ng-nk.txt)
+[Single syllable right hand rv, rf, ng, and nk words](practice/10-rh-rv-rf-ng-nk.txt)
 
 # Right hand ch, sh, and rch
 
 * `-FP` is "-ch" as in "cou<ins>ch</ins>"
 * `-RB` is "-sh" as in "tra<ins>sh</ins>"
+  - `-RBS` is the "shus" sound as in "cau<ins>tious</ins>"
 * `-FRPB` represents two sounds:
   - "-rch" as in "a<ins>rch</ins>"
   - "-nch" as in "hu<ins>nch</ins>"
@@ -105,6 +106,8 @@ Remember to take breaks!
 * patch `PAFP`
 * mash `PHARB`
 * sash `SARB`
+* luscious `HRAOURBS`
+* spacious `SPAEURBS`
 * larch `HRAFRPB`
 * parch `PAFRPB`
 * crunch `KRUFRPB`
@@ -120,7 +123,7 @@ Remember to take breaks!
 
 ## Section practice
 
-[Single syllable right hand ch, sh, and rch/nch words](practice/10-single-syllable-rh-ch-sh-rch.txt)
+[Single syllable right hand ch, sh, and rch/nch words](practice/10-rh-ch-sh-rch.txt)
 
 # Chapter 10 test
 
