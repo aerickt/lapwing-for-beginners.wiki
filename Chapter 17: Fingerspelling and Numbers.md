@@ -54,10 +54,10 @@ The right hand vowel keys are special in that they can be combined with a number
 * `#EB` 20
 
 ## Attachment behaviour
-Numbers use the same "glue" formatting that stick to other translations which are formatted similarly. This means that numbers will stick to fingerspelled translations and other numbers. If you don't want this "glue" behaviour, you can use `#P` in the chord.
+Numbers use the same "glue" formatting that stick to other translations which are formatted similarly. This means that numbers will stick to fingerspelled translations and other numbers. If you don't want this "glue" behaviour, you can use `#T` in the chord.
 
 ### Examples
 * `A*/PW*/KR*/#-R/#-B/#-G` abc123
-* `A*/PW*/KR*/#P-R/#P-B/#P-G` abc 1 2 3
+* `A*/PW*/KR*/#T-R/#T-B/#T-G` abc 1 2 3
 
 # No test this chapter!
