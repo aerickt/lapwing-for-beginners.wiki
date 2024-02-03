@@ -45,7 +45,7 @@ Once Plover has been restarted, in Plover's main window, click on `Configure →
 
 ## Setting up Lapwing manually
 
-Please see [Appendix B](https://github.com/aerickt/lapwing-for-beginners/wiki/Appendix-B:-Setting-Up-Lapwing-Manually) if you wish to set up Lapwing dictionaries manually.
+If you do not want to use the aio plugin, please see [Appendix B](https://github.com/aerickt/lapwing-for-beginners/wiki/Appendix-B:-Setting-Up-Lapwing-Manually) if you wish to set up Lapwing dictionaries manually (not recommended).
 
 # Typey Type
 
