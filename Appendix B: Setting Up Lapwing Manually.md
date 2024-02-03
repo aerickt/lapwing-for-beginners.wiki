@@ -10,9 +10,11 @@ Select "Load dictionaries" and you will be greeted with a window to select the `
 
 You should now only be left with `lapwing-base.json` and `user.json`. Select user.json and move it above `lapwing-base.json` using the blue arrow keys.
 
-You may also download the [uk-additions dictionary](https://raw.githubusercontent.com/aerickt/steno-dictionaries/main/lapwing-uk-additions.json) and add it **above** `lapwing-base.json` if you want alternative UK spellings.
+Repeat the same steps with the [lapwing numbers dictionary](https://raw.githubusercontent.com/aerickt/steno-dictionaries/main/lapwing-numbers.json) if you are not planning on using an alternative number system. Place this dictionary **above** `lapwing-base.json` in your dictionary stack.
 
-> NOTE: if you make any changes to either of the Lapwing dictionaries, Plover will change the entries with the number key so that they contain numbers in the steno strokes (i.e. `#PWOB` → `3W0B`). If you do want this to happen, install the `plover-lapwing-aio` plugin and switch the system to `Lapwing`.
+If you need UK spellings, repeat the same steps with the [uk-additions dictionary](https://raw.githubusercontent.com/aerickt/steno-dictionaries/main/lapwing-uk-additions.json). Keep this dictionary **above** `lapwing-base.json` (the order relative to the numbers dictionary does not matter).
+
+> NOTE: if you make any changes to either of the Lapwing dictionaries, Plover will change the entries with the number key so that they contain numbers in the steno strokes (i.e. `#PWOB` → `3W0B`). If you do want this to happen, you should not be trying to add Lapwing dictionaries manually and should instead use the `plover-lapwing-aio` plugin.
 
 # Relocate the number key
 

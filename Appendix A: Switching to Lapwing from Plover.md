@@ -216,3 +216,17 @@ Proper nouns are written by including the number key in the first stroke of the 
 ### Miscellaneous theory principles
 
 Be sure to read [chapter 21](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-21:-Theory-Principles-Wrap-up) and [chapter 22](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-22:-End-of-Basic-Theory).
+
+## How to get started
+
+### Setting up Lapwing
+
+It is highly recommended that you use the `plover-lapwing-aio` plugin. This will automatically install the right plugins, dictionaries, and adds some other quality-of-life improvements such as relocating the number key for you and reverting the special number key behaviour. See [chapter 5](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-05:-Lapwing-Dictionary,-Left-Hand-Basics,-Missing-Vowel#lapwing-setup) for setting up Lapwing with this plugin.
+
+However, if you already have several dictionaries with Plover theory, you can also just add the Lapwing dictionaries to your stack. All the Lapwing dictionaries are fully compatible with Plover without having to make any modifications. See [appendix B](https://github.com/aerickt/lapwing-for-beginners/wiki/Appendix-B:-Setting-Up-Lapwing-Manually) for details.
+
+### Transitioning to Lapwing
+
+Keep this page bookmarked and refer back to it whenever you run into trouble. Chapters 12, 13, 14, and 15 are especially important and I recommend at least skimming through these before you go "cold turkey" with Lapwing.
+
+More tips to come...
