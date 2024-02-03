@@ -74,6 +74,11 @@ Use `KWR*` for the initial "y" consonant.
 
 Please see [chapter 6](https://github.com/aerickt/lapwing-for-beginners/wiki/Chapter-06:-Left-Hand-Consonants-Continued#left-hand-g-n-and-y) for practice.
 
+Note that this only applies to words that are spelled with a y. Words spelled without a y use no initial consonant chord.
+
+- use `AOUS`
+- utility `AOU/TEUL/TEU`
+
 ### `TP*` for ph
 
 Use `TP*` for the initial "ph" consonant.
@@ -139,13 +144,6 @@ Use `KR` for the initial c consonant when there is a conflicting word.
   - As `SEPBT` is already "sent"
 - cite `KRAOEUT`
   - As `SAOEUT` is already "sight"
-
-### Usage of `KWR*`
-
-Use `KWR*` for the initial y consonant, but only when it is spelled as such. Words with a y sound not spelled with a y start on the vowel.
-
-- yes `KWR*ES`
-- use `AOUS`
 
 ### Basic words miscellaneous theory
 
