@@ -33,7 +33,7 @@ So far, we have just been using Plover without any modifications. As this series
 
 ## Using the all-in-one plugin
 
-In Plover's main window, click on the `Tools → Plugins Manager`. Scroll down until you see `plover-lapwing-aio` and select it. Press the `Install/Update` plugin and make sure to press `Restart` afterwards.
+In Plover's main window, click on `Tools → Plugins Manager`. Scroll down until you see `plover-lapwing-aio` and select it. Press the `Install/Update` plugin and make sure to press `Restart` afterwards.
 
 ![plugins manager](img/5-plugins-manager.png)
 
