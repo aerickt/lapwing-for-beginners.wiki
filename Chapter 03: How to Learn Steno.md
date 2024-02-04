@@ -2,21 +2,21 @@
 
 # Steno is difficult
 
-Before starting to learn steno, it is important to know that it is not something that can be easily picked up within a week. Personally, it took me about 3 months to achieve a consistent 30 WPM speed. While not nearly as difficult as learning a new language, the difficulty is definitely comparable to learning a musical instrument—I definitely agree with this as an individual who has learned several instruments in the past. Learning steno takes a lot of practice and a lot of patience. You should not be expecting to double your typing speed in just a month.
+Before starting to learn steno, it is important to know that it is not something that can be easily picked up within a week. Personally, it took me about 3 months to achieve a consistent 30 WPM speed. While not nearly as difficult as learning a new language, the difficulty is definitely comparable to something like learning a musical instrument—I definitely agree with this as an individual who has learned several instruments in the past. Learning steno takes a lot of practice and a lot of patience. You should not be expecting to double your typing speed in just a month.
 
-It took me about 6 months to reach 150 WPM on some TypeRacer quotes, but my speed varied quite a lot as novel and unfamiliar words would throw me off (especially as I was using Plover theory). While my top speed was indeed quite fast during this period, my average speed of 90 WPM wasn't significantly faster than a good QWERTY typist.
+In fact, it took me 6 months to reach 150 WPM on some TypeRacer quotes, but my speed varied quite a lot as novel and unfamiliar words would throw me off (especially as I was using Plover theory). While my top speed was indeed quite fast during this period, my average speed of 90 WPM wasn't significantly faster than a good QWERTY typist.
 
 After another 6 months I was at a consistent 180 WPM on most Monkeytype quotes. Another year and a half after that, I completely switched to steno for all computer tasks.
 
-I hope reading this has not discouraged you from picking up steno, but I do have to honest and straightforward. However, I do believe that having a strong mindset is really important in learning any skill.
+I hope reading this has not discouraged you from picking up steno, but I do have to honest and straightforward about it. If you are not discouraged, however, I do believe you have the right mindset to succeed!
 
 # Take steno as a challenge!
 
-When I first started learning stenography, I knew that people were saying it is very difficult to learn. Instead of being discouraged by this, it motivated me even more. In the back of my mind, I wanted to prove that steno wasn't that difficult and that maybe I could learn it faster than most people. While this is quite egotistical, I do think this mindset helped me along the way.
+When I first started learning stenography, I knew that people were saying it is very difficult to learn. Instead of being discouraged by this, it motivated me even more. In the back of my mind, I wanted to prove that steno wasn't that difficult and that maybe I could learn it faster than most people. While this is quite egotistical, I do think this mindset helped me along the way; even though I did not learn steno as fast as I had hoped.
 
-If you're feeling like how I did when I first started and that you want to prove to yourself that you can learn such a difficult skill (maybe even easily!), then you probably will succeed!
+If you're not feeling this way, but still want to learn, try to convince yourself that you can do this! Compared to other skills or technical abilities, steno is something that I truly believe anyone can do. You don't have to necessarily have quick fingers, and you don't have to have an exceptional memory. In my opinion, all you need is a lot of free time, some patience, and a good steno board.
 
-If you're not feeling this way, but still want to learn, try to convince yourself that you can do this! Compared to other skills or technical abilities, steno is something that I truly believe anyone can do. You don't have to necessarily have quick fingers and you don't have to have an exceptional memory. In my opinion, all you need is a lot of free time, some patience, and also a good steno board.
+I should also mention that if, at any point in your steno journey, you are feeling discouraged at your progress, don't give up! Most people take 6 months to a year to reach their old typing speed. It is a gradual process, and one that you should be finding fun.
 
 Believe in yourself! Face learning steno as a challenge!
 

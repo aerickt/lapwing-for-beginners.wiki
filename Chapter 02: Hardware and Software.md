@@ -28,30 +28,11 @@ It is definitely possible to learn theory with a regular keyboard (even one that
 
 # Steno Software
 
-To get started learning steno, you're going to need to install [Plover](https://github.com/openstenoproject/plover/), a free steno software that is aimed towards hobbyists.
+To get started learning steno, you're going to need to install [Plover](https://github.com/openstenoproject/plover/), a free steno software that is aimed towards hobbyists. Follow the [installation instructions](https://github.com/openstenoproject/plover/wiki/installation-guide) over on the Plover wiki for more details.
 
-Head on over to the [releases](https://github.com/openstenoproject/plover/releases) page and scroll down until you see "assets". Open the dropdown and click on the file that applies to your operating system.
-
-* For Linux, click on "Linux: AppImage".
-
-* For macOS, click on "macOS: Disk Image".
-
-* For Windows, click on "Windows: Installer".
-
-![](img/2-download.gif)
-
-Next, make sure to follow the installation guide [here](https://github.com/openstenoproject/plover/wiki/Installation-Guide#installation). There are certain steps involved, especially for Linux and Mac users, which you must follow to get Plover working.
-
-Once you open Plover, you should have a window that looks like this:
-
-![](img/2-main-window.png)
-
-Next, you should set up your hardware properly (make sure you follow the guides that come with your product or ask for help in the [Plover Discord server](https://discord.gg/dwcvZXVAgA)). If you are having trouble, take a look at [this video]() describing how to get a Gemini PR device working with Plover. The steps shown in that video will work for all hobbyist steno keyboards.
-
+Next, you should set up your hardware properly (make sure you follow the guides that come with your product or ask for help in the [Plover Discord server](https://discord.gg/dwcvZXVAgA)). If you are having trouble, take a look at [this video](https://www.youtube.com/watch?v=2tp_hSVCKN8) describing how to get a Gemini PR device working with Plover. The steps shown in that video will work for all hobbyist steno keyboards.
 
 On the other hand, if you are using a regular keyboard, just set the machine to "Keyboard" and set Plover's output to "Enabled".
-
-> On macOS, you will need to enable assistive permissions for Plover to correctly output (see the installation guide). Sometimes, you may also need to remove Plover from the list and add it back (especially after updates).
 
 ## Default Plover dictionaries
 

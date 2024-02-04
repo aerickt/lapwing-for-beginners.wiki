@@ -67,21 +67,21 @@ Excellent graphic from [Jen's steno explainers](https://steno.sammdot.ca/steno-t
 
 ### Steno is a primarily phonetic system.
 
-Notice how I have been mentioning sounds rather than the spellings of words. Like, "complicate" is not spelled with a "k" and yet it still uses two k's in steno. English spelling is quite complicated but its phonetics are comparatively simple. Steno takes advantage of this by being a primarily phonetic system. In general, the way words are written depends on their pronunciation. This is why the `K` key is used in the word "complicate"; "c" in this word has the same sound as "k".
+Notice how I have been mentioning sounds rather than the spellings of words. Like, "complicate" is not spelled with a "k" and yet it still uses the `K` key in the first stroke. The reason for this is that English spelling is quite complicated, but its phonetics are comparatively simple. Steno takes advantage of this by being a primarily phonetic system. In general, the way words are written depends on their pronunciation. This is why the `K` key is used in the word "complicate"; "c" in this word has the same sound as "k".
 
 However, if steno were completely phonetic, it would be impossible to differentiate between "gait" and "gate", or "site", "cite", and "sight", or any of the other numerous homophones that English has. Thus, for some words, we do have to take spelling into consideration when writing them with steno. How exactly this is done is dictated by the rules found in a steno theory.
 
 ### Steno theory
 
-A steno theory refers to the set of rules that govern how you write words. While the basics (such as everything I've mentioned so far) are more or less the same between theories, there are some subtle differences. If you're starting to learn English steno, it's not too important which theory you start with—it isn't too difficult to switch between them. As mentioned, the basics are all more or less the same.
+A steno theory refers to the set of rules that govern how you write words. While the basics (such as everything I've mentioned so far) are more or less the same between theories, there are some subtle differences. If you're starting to learn English steno, it's not too important which theory you start with—it isn't difficult to switch between them.
 
-The primary way steno theories differ is in their philosophy. For example, Phoenix theory is based off of a comprehensive set of rules that you must be fluent with—the benefit is that you will be able to write any word that comes to mind regardless of if you have written it before. On the other side of the spectrum, Magnum theory places more emphasis on learning words themselves through rote memorization. In essence, you learn fewer rules, but you must memorize more words and exceptions.
+The primary way steno theories differ is in their philosophy. For example, Phoenix theory is based off of a comprehensive set of rules that you must be fluent with; the benefit is that you will be able to write any word that comes to mind regardless of if you have written it before. On the other side of the spectrum, Magnum theory places more emphasis on learning words themselves through rote memorization. In essence, you learn fewer rules, but you must memorize more words and exceptions.
 
 Most steno theories (like the previously mentioned ones) are not free and require you to purchase textbooks along with their dictionaries. The only free theories (as of this writing) are Lapwing theory, Plover theory, and Platinum theory.
 
 ### Dictionaries?
 
-I've been explaining how steno works in principle, but you might also be wondering how the keyboard "knows" how to translate the steno outlines. This translation happens in a steno engine that is either a program on a computer, or in a keyboard's firmware. Steno engines use dictionaries: large files that contain simple 1-to-1 translations between steno outlines and their output.
+I've been explaining how steno works in principle, but you might also be wondering how the keyboard "knows" how to translate the steno outlines. This translation happens in a steno engine that is either a program on a computer, or in a keyboard's firmware. Steno engines use dictionaries: large files that contain simple 1-to-1 translations between steno outlines and their output. This makes steno entirely deterministic and predictable.
 
 For example, here is one section from Lapwing, a free steno theory and dictionary:
 
@@ -97,17 +97,17 @@ For example, here is one section from Lapwing, a free steno theory and dictionar
 "TKURBL": "durable",
 ```
 
-Although most steno dictionaries tend to have hundreds of thousands of entries, the majority of these are predictable as they follow a steno theory. Thus, you aren't simply memorizing every single entry in your dictionary.
+Although most steno dictionaries tend to have hundreds of thousands of entries, the majority of these are predictable as they follow the rules governed in a steno theory. Stenographers don't simply just memorize every single entry in their dictionary—that would be insane!
 
-If you run into a word that is not in your dictionary, you'd typically use a fallback technique for letter-by-letter spelling (called fingerspelling). If a word is very common, you are expected to add it to your dictionary according to your theory rules.
+You may be wondering what happens when a stenographer comes across a word that is not defined in their dictionary. In these cases, they will fallback on letter-by-letter input (called fingerspelling), or they will add an outline on the fly according to their theory rules. There is no such thing as a "difficult word" to represent in steno strokes. A good theory will provide a set of rules that makes it very easy to break down a complicated word into simple steno strokes.
 
-However, there is nothing stopping you from adding words that do not adhere to any theory rules. This may be desirable for abbreviated entries (or "briefs"). Briefs are faster to write than than entries that follow theory rules very closely. They are very helpful for building speed and are often used for the most common words in English.
+Another important feature of steno (due in part to its usage of dictionaries) are abbreviated entries, or "briefs". These are outlines that do not 100% follow basic theory rules. They contain fewer strokes and, as a result, are faster to write. This helps for building speed and are often used for the most common words in English.
 
 ### Non-word translations
 
-Steno isn't only for writing words. Because of dictionaries, you could have outlines for symbols, keyboard shortcuts, arrow keys, keyboard commands, and so on. It is a myth that steno can only be used to write prose; there are many systems that easily mesh with English steno theories that can allow you to write anything that a regular keyboard can. These systems do not use the phonetics of English steno theories, but rather shapes and chords that are simple and easy to remember. If you've memorized the locations of keys on a QWERTY keyboard (even just a few), you've easily got the mental flexibility to use steno for non-word translations.
+Steno's usage of dictionaries also allows for non-word translations such as symbols, keyboard shortcuts, arrow keys, commands, and so on. It is a myth that steno can only be used to write English text; there are many systems that easily mesh with English steno theories that can allow you to write anything that a regular keyboard can. These systems do not use the phonetics of English steno theories, but rather shapes and chords that are simple and easy to remember. If you've memorized the locations of keys on a QWERTY keyboard (even just a few), you've easily got the mental flexibility to use steno for non-word translations.
 
-Some are really proficient at steno and can even use [steno for coding](https://www.youtube.com/watch?v=T_kMd7rxYU0)! Of course, that's not to say that everyone should use steno for coding, but it is certainly possible and some people prefer it over using a regular keyboard. This series will focus on writing English prose, but in later chapters I will discuss tools that allow you to use steno for editing text, controlling your computer, and even a little coding!
+Some hobbyists can even use [steno for coding](https://www.youtube.com/watch?v=T_kMd7rxYU0) and [steno with vim](https://www.youtube.com/watch?v=8-oDPhmpN9g)! Of course, that's not to say that everyone should use steno for these purposes, but it is certainly possible and some people prefer it over using a regular keyboard. This series will focus on writing English prose, but in later chapters I will discuss tools that allow you to use steno for editing text, controlling your computer, and even a little coding!
 
 # Conclusion
 
