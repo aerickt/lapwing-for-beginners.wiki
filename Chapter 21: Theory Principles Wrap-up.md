@@ -157,7 +157,7 @@ This is simply just a briefing pattern. These outlines are much shorter than the
 
 # Ambiguous glide vowels
 
-In some words containing glides represented with `KWR` or `W`, the proceeding vowel sound is spelled with two letters. The sound itself is an unstressed schwa (a short vowel) and so the **second** vowel letter is what determines which key to use.
+In some words containing glides represented with `KWR` or `W`, the proceeding vowel sound is spelled with two letters. The sound itself is an unstressed schwa (a "short vowel"), and so the **second** vowel letter is what determines which key to use.
 
 Here are some examples to illustrate:
 
@@ -169,18 +169,19 @@ Here are some examples to illustrate:
 Another way of thinking about this is that the `KWR` or the `W` glide represents the first vowel letter and the second vowel letter is represented by the vowel key in the steno stroke.
 
 # "-ual" words
-These words tend to be quite tricky as it's sometimes quite difficult to accurately reflect their pronunciations via sounds on the steno layout in outlines that aren't too long.
+
+If you were to split these words using regular syllabic splitting, it would be difficult to accurately reflect the glide in the "-ual" sound. For example, if you were write the word "manual" in a way that the second stroke begins with a consonant, you would be left with `PHA/TPHAOU`. You could add a last stroke `WAL` to complete the word, but three strokes for such a short word is not very fast indeed. Instead, we can use `WAL` to represent the entire "-ual" cluster. This allows us to include the "n" consonant in the first stroke: `PHAPB/WAL`.
 
 ## `WAL`
 
-You can use `WAL` to represent the "-ual" cluster like in the following examples:
+You can also think of the `WAL` stroke orthographically: the `W` key represents the "u", and the `AL` represents the "al".
 
+* `AOEBG/WAL` equal
 * `HA/PWEUFP/WAL` habitual
-* `PHAPB/WAL` manual
 * `PER/PEFP/WAL` perpetual
 * `AOURB/WAL` usual
 
-It can also be used a bit more like a suffix:
+It can also be used like a suffix:
 
 * `KOPB/TRABGT/WAL` contractual
 * `KOPB/TEGT/WAL` contextual
@@ -197,6 +198,10 @@ You can also use `TWAL` as the "chwal" cluster like in the following words:
 * `SREUR/TWAL` virtual
 
 I prefer using `TWAL` over `WAL` (when possible) as it more closely resembles the pronunciation it is supposed to represent.
+
+## `KWRAOUL`
+
+You are also free to come up with your own strokes for dealing with these words. In hindsight, `KWRAOUL` would be a better fit to some of these words, however, as I am already accustomed to `WAL`, I am not about to change these around. Furthermore, if `PHA/TPHAOU/WAL` or `PHA/TPHAOUL` do, in fact, make more sense to you, you should absolutely make changes to your dictionary.
 
 # "Improperly" used suffix strokes
 
