@@ -1,1 +1,1 @@
-# [Lapwing for Beginners has moved](https://lapwing.aerick.ca)
+# [Click here to access the chapters (Lapwing for Beginners has moved)](https://lapwing.aerick.ca)
